@@ -1,0 +1,46 @@
+topic,label,j7,match7,j2024,match2024
+0,Fracture reduction and fixation,0.8870967741935484,43.0,0.5458333333333333,42.0
+1,Surgeon surveys and practice variation,0.2215909090909091,28.0,0.3181818181818182,30.0
+2,Rare disorders and skeletal lesions,0.45517241379310347,11.0,0.8541666666666666,13.0
+3,Sports injuries and joint reconstruction,0.6590909090909091,36.0,0.732824427480916,7.0
+4,Limb reconstruction and guided growth,0.5561224489795918,46.0,0.6016260162601627,44.0
+5,Gait in cerebral palsy,0.8738738738738738,15.0,0.8771929824561403,10.0
+6,Developmental dysplasia of the hip,0.4732142857142857,27.0,0.4230769230769231,20.0
+7,Scoliosis instrumentation and fusion,0.41739130434782606,31.0,0.7545454545454545,39.0
+8,Radiographic reliability and classification,0.7446808510638298,22.0,0.851063829787234,35.0
+9,Social factors and clinical risk,0.4166666666666667,37.0,0.46153846153846156,18.0
+10,Fracture care and casting,0.6233766233766234,39.0,0.5789473684210527,31.0
+11,Clinical updates and natural history,0.927536231884058,5.0,0.9558823529411765,9.0
+12,Septic arthritis and osteomyelitis,0.8571428571428571,33.0,0.5275590551181102,17.0
+13,Ponseti treatment of clubfoot,0.9344262295081968,8.0,0.9333333333333333,8.0
+14,Limb lengthening and external fixation,0.7333333333333333,47.0,0.5333333333333333,40.0
+15,Perthes disease and hip preservation,0.9166666666666666,20.0,0.9821428571428571,21.0
+16,Care delivery and patient safety,0.8928571428571429,14.0,0.9090909090909091,23.0
+17,Scoliosis correction during growth,0.22943722943722944,31.0,0.9814814814814815,38.0
+18,Perioperative pain and blood management,0.9411764705882353,9.0,0.9230769230769231,16.0
+19,Mobility and functional outcomes,0.84,25.0,0.875,14.0
+20,Injury patterns and mechanisms,0.5657894736842105,34.0,0.23626373626373626,18.0
+21,Publication and research practices,0.9534883720930233,4.0,0.926829268292683,26.0
+22,Radiographic anatomy and landmarks,0.8409090909090909,21.0,0.8695652173913043,32.0
+23,SCFE and contralateral hip risk,0.5,16.0,0.65,11.0
+24,Elbow trauma and range of motion,0.8717948717948718,41.0,0.8974358974358975,28.0
+25,Fracture reduction techniques,0.9230769230769231,7.0,0.9230769230769231,5.0
+26,Fixation biomechanics and stability,0.8297872340425532,44.0,0.8125,45.0
+27,Cervical spine and spinal fixation,0.5573770491803278,6.0,0.7857142857142857,4.0
+28,Validation of patient-reported measures,0.9459459459459459,24.0,0.9473684210526315,15.0
+29,Skeletal maturity and growth prediction,0.9666666666666667,23.0,0.9333333333333333,34.0
+30,Cast materials and cast saw safety,1.0,0.0,0.9333333333333333,0.0
+31,Hip complications and other risks (mixed),0.90625,3.0,0.8529411764705882,3.0
+32,Physeal growth and implants,0.5675675675675675,45.0,0.59375,46.0
+33,Angular correction and growth modulation,0.8666666666666667,40.0,1.0,33.0
+34,Systematic reviews and meta-analyses,0.9615384615384616,18.0,0.8888888888888888,24.0
+35,Database studies of pediatric surgery,0.3246753246753247,34.0,0.14285714285714285,18.0
+36,Hip reconstruction and dislocation,0.0,,0.2558139534883721,20.0
+37,Fracture displacement and shaft fixation,0.84,2.0,1.0,1.0
+38,Foot deformity correction,0.9166666666666666,13.0,0.9166666666666666,12.0
+39,SCFE realignment and osteotomy,0.84,19.0,0.7037037037037037,19.0
+40,Congenital hand and thumb disorders,0.09595959595959595,46.0,0.32786885245901637,43.0
+41,Early-onset scoliosis and thoracic growth,0.09090909090909091,31.0,0.84,37.0
+42,MRI and diagnostic imaging,0.9166666666666666,32.0,0.1732283464566929,17.0
+43,Spinal deformity surgery outcomes,0.09130434782608696,31.0,0.0,
+44,Osteomyelitis and other diagnoses (mixed),0.5,1.0,0.48717948717948717,2.0
