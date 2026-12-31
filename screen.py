@@ -29,6 +29,9 @@ for file in sorted(P.glob("*.xml")):
         journal = m.findtext("MedlineJournalInfo/NlmUniqueID")
         date = a.find("Journal/JournalIssue/PubDate")
         year = int(date.findtext("Year") or date.findtext("MedlineDate", "0")[:4])
+        vol,issue=[a.findtext("Journal/JournalIssue/"+k,"") for k in ["Volume","Issue"]]
+        pages=a.findtext("Pagination/MedlinePgn","")
+        supp=bool(re.search(r"(?i)suppl",vol+" "+issue))
         types = {x.text for x in a.findall("PublicationTypeList/PublicationType")}
         title = value(a.find("ArticleTitle"))
         abstract = " ".join(
@@ -63,7 +66,7 @@ for file in sorted(P.glob("*.xml")):
         )
         rows.append(
             dict(
-                pmid=pmid,
+                pmid=pmid, volume=vol,issue=issue,pages=pages,supplement=supp,
                 year=year,
                 doi=doi,
                 types="|".join(sorted(types)),
@@ -83,6 +86,9 @@ eligible = d.reason.eq("included")
 key = d.title.str.lower().str.replace(r"\W+", "", regex=True)
 duplicate = d[eligible & d.doi.ne("")].assign(key=key).duplicated(["doi", "key"])
 d.loc[duplicate[duplicate].index, "reason"] = "duplicate"
+d.loc[d.reason.eq("included") & d.supplement,"reason"]="supplement"
+print(d.reason.value_counts(),d[d.supplement].groupby("reason").size())
+print(d.loc[d.pages.str.match(r"^S[0-9]") & ~d.supplement,["pmid","volume","issue","pages"]].head(10))
 print(d[d.reason == "duplicate"][["pmid", "doi"]])
 d.drop(columns=["abstract", "title"]).to_csv(R / "screen.csv", index=False)
 c = d[d.reason == "included"]

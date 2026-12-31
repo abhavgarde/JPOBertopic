@@ -21,7 +21,7 @@ cols={'Emerging':'#2ca02c','Hot':'#e41a1c','Stable':'#4878cf','Cold':'#777777'}
 def legend(fig):
  fig.legend(handles=[Patch(color=v,label=k) for k,v in cols.items()],loc='lower center',ncol=4,title='Research trend',frameon=True,fancybox=False,edgecolor='#cccccc',borderpad=.55,columnspacing=1.9,fontsize=8.4,title_fontsize=8.4)
 def save(fig,i):
- for ext in ('pdf','png'):fig.savefig(f'manuscript/art/Figure_{i}.'+ext,dpi=500,bbox_inches='tight',pad_inches=.045)
+ for ext in ('pdf','png'):fig.savefig(f'manuscript/art/Figure_{i+1}.'+ext,dpi=500,bbox_inches='tight',pad_inches=.045)
  plt.close(fig)
 for i in [1,2,4]:
  a=r.sort_values('n',ascending=False) if i==1 else r.sort_values('slope',ascending=False) if i==2 else r
@@ -59,3 +59,7 @@ ax.set_xticks([2006,2008,2010,2012,2014,2016,2018,2020,2022,2025])
 ax.grid(color='#ebebeb',lw=.55)
 fig.legend(loc='lower center',ncol=2,fontsize=8.3,frameon=True,fancybox=False,columnspacing=1.4)
 save(fig,3)
+from shutil import copyfile
+for ext in ['pdf','png']:
+ for i,f in [(1,'01_flow'),(6,'06_domains')]:
+  copyfile(R/(f+'.'+ext),f'manuscript/art/Figure_{i}.'+ext)

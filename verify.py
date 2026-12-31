@@ -6,7 +6,7 @@ q = json.loads((R / "search.json").read_text())
 assert set(d.pmid) == {int(i) for block in q for i in block["idlist"]}
 assert d.pmid.is_unique and len(d) == 4556
 c = d.query("reason=='included'")
-assert set(c[c.doi.notna() & c.doi.duplicated(False)].pmid)=={17195800,17195806} and len(c)==4095
+assert set(c[c.doi.notna() & c.doi.duplicated(False)].pmid)=={17195800,17195806} and len(c)==3902
 assert c.words.min() >= 50
 assert len(c)==pd.read_csv(R/"annual.csv").eligible.sum()
 a = pd.read_csv(R / "assignments.csv")
@@ -22,7 +22,7 @@ print(
     "Verified screening, year denominators, topic assignments, slopes and adjusted tests."
 )
 dates=pd.read_csv(R/'date_audit.csv')
-assert len(dates)==243 and dates.match.all() and dates.reason.eq('included').sum()==217
+assert len(dates)==243 and dates.match.all() and dates.reason.eq('included').sum()==202
 assert dates.pmid.is_unique and set(dates.pmid)<=set(d.pmid)
 assert c.abstract_flag.sum()==0
 # Flags in the screening ledger include matches with subsequently excluded records.
@@ -30,3 +30,10 @@ docs=pd.read_json('private/corpus.jsonl',lines=True)
 key=docs.title.str.lower().str.replace(r'\W+','',regex=True)
 assert set(docs.loc[key.duplicated(False),'pmid'])=={28430703,30074590}
 print('Verified publisher dates and duplicate audit among included articles.')
+assert not c.supplement.any() and d.supplement.sum()==233 and d.reason.eq('supplement').sum()==193
+assert t['class'].value_counts().to_dict()=={'Stable':27,'Cold':8,'Emerging':4}
+assert (a.topic.eq(0)==a.raw_topic.isin([0,9])).all() and a.topic.eq(0).sum()==338
+assert a.topic.eq(-1).sum()==1328
+assert len(pd.read_csv(R/'sensitivity.csv'))==10
+assert set(pd.read_csv(R/'representatives.csv').pmid)<=set(c.pmid)
+print('Verified supplement exclusions, clinical consolidation and reported classes.')

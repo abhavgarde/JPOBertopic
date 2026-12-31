@@ -3,7 +3,7 @@ import pandas as pd,numpy as np
 from collect import R
 z=pd.read_csv(R/'sensitivity_assignments.csv')
 assert z.shape[1]==12
-ref=z.s42_k10_m20
+ref=pd.read_csv(R/'assignments.csv').topic
 rows=[]
 for k in z.columns[3:]:
  ct=pd.crosstab(ref,z[k])
@@ -17,4 +17,4 @@ a.loc[a.jaccard==0,['match','alternative_slope']]=np.nan
 a['concordant']=a.slope*a.alternative_slope>0
 a['concordant']=a.concordant.where(a.jaccard>0)
 a.to_csv(R/'alternative_matches.csv',index=False)
-print(a.groupby('topic').agg({'jaccard':['min','median'],'concordant':'sum'}).loc[[1,9,7,2,4,5,35,0,31,43,21,29]].round(3))
+print(a.groupby('topic').agg({'jaccard':['min','median'],'concordant':'sum'}).round(3))

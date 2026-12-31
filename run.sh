@@ -4,18 +4,20 @@ export MPLCONFIGDIR="$PWD/private/mpl" NUMBA_CACHE_DIR="$PWD/private/numba" HF_H
 python collect.py
 python screen.py
 python dates.py
-python flow.py
 bash weights.sh
 python embed.py
 python tail_check.py encode
 python model.py
 python trends.py
-python verify.py
-python review.py
 python mesh.py
 python tail_check.py
 python model.py sensitivity
+python consolidate.py
+python trends.py
+python review.py
+python verify.py
 python diagnostics.py
+python flow.py
 python figures.py
 python explorer.py
 python supplement.py

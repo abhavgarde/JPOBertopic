@@ -52,12 +52,12 @@ def save(fig, key):
     fig.text(
         0.04,
         0.15 / h,
-        "JPO     /     2006–2025                                      Exploratory analysis     •     Clinical labels pending independent review",
+        "JPO     /     2006–2025                                      Exploratory analysis     •     Regular issues only",
         fontsize=8,
         color="#526976",
     )
     fig.savefig(R / (key + ".pdf"))
-    fig.savefig(R / (key + ".png"), dpi=160)
+    fig.savefig(R / (key + ".png"), dpi=400 if key=="06_domains" else 160)
     plt.close(fig)
 
 
@@ -174,11 +174,11 @@ ax.stackplot(
     years,
     g.T.to_numpy(),
     labels=g.columns,
-    colors=plt.cm.tab20(np.linspace(0, 1, 20))[::2].tolist() + ["#644C81", "#EFAC76"],
+    colors=plt.cm.tab20(np.linspace(0, 1, 20))[::2].tolist() + ["#644C81", "#EFAC76", "#23495F"],
 )
 ax.set(xlim=(2006, 2025), ylim=(0, 100), ylabel="Clustered publications (%)")
 ticks(ax)
-ax.legend(loc="center left", bbox_to_anchor=(1, 0.5), frameon=False)
+ax.legend(loc="center left", bbox_to_anchor=(1, 0.5), frameon=False, reverse=True)
 save(fig, "06_domains")
 fig, ax = new(
     "Unclustered publications",

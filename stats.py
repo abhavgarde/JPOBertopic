@@ -32,7 +32,7 @@ print(r[['j7','j2024']].median(),r.query("q<.05")[['low','high','nb_class','j7',
 print('curvature',r[r.q_curve<.05].index,'n50',r.q_n50.count(),(r.q_n50<.05).sum(),'ml',d[m].topic.value_counts().to_dict())
 
 checks=[]
-for topic,term in [(1,'survey'),(25,'supracondylar')]:
+for topic,term in [(3,'survey'),(20,'supracondylar')]:
  texts=s[d.topic==topic]
  checks.append(dict(topic=topic,term=term,hits=texts.str.contains(term,case=False).sum(),n=len(texts)))
 pd.DataFrame(checks).to_csv(R/'label_checks.csv',index=False)

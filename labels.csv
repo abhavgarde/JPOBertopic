@@ -1,46 +1,40 @@
 topic,label,domain
-0,Fracture reduction and fixation,Trauma
-1,Surgeon surveys and practice variation,Practice and research
-2,Rare disorders and skeletal lesions,Other conditions
-3,Sports injuries and joint reconstruction,Sports medicine
+0,Fracture management and outcomes,Trauma
+1,Scoliosis and spinal deformity correction,Spine
+2,Hip dysplasia and femoral head disorders,Hip
+3,Surgeon surveys and practice variation,Practice and research
 4,Limb reconstruction and guided growth,Limb deformity
-5,Gait in cerebral palsy,Neuromuscular
-6,Developmental dysplasia of the hip,Hip
-7,Scoliosis instrumentation and fusion,Spine
-8,Radiographic reliability and classification,Measurement
-9,Social factors and clinical risk,Health services
-10,Fracture care and casting,Trauma
-11,Clinical updates and natural history,Practice and research
-12,Septic arthritis and osteomyelitis,Infection
-13,Ponseti treatment of clubfoot,Foot and ankle
-14,Limb lengthening and external fixation,Limb deformity
-15,Perthes disease and hip preservation,Hip
-16,Care delivery and patient safety,Health services
-17,Scoliosis correction during growth,Spine
-18,Perioperative pain and blood management,Perioperative care
-19,Mobility and functional outcomes,Measurement
-20,Injury patterns and mechanisms,Trauma
-21,Publication and research practices,Practice and research
-22,Radiographic anatomy and landmarks,Measurement
-23,SCFE and contralateral hip risk,Hip
-24,Elbow trauma and range of motion,Trauma
-25,Fracture reduction techniques,Trauma
-26,Fixation biomechanics and stability,Trauma
-27,Cervical spine and spinal fixation,Spine
-28,Validation of patient-reported measures,Measurement
-29,Skeletal maturity and growth prediction,Measurement
-30,Cast materials and cast saw safety,Trauma
+5,Sports injuries and joint reconstruction,Sports medicine
+6,Gait in cerebral palsy,Neuromuscular
+7,Social factors and clinical risk,Health services
+8,Injury epidemiology and database studies,Trauma
+9,Septic arthritis and osteomyelitis,Infection
+10,Genetic syndromes and skeletal dysplasia,Other conditions
+11,Classification system reliability,Measurement
+12,Perioperative pain and blood management,Perioperative care
+13,Mobility and functional outcomes,Measurement
+14,Fixation biomechanics and stability,Trauma
+15,Bone and soft tissue lesions,Other conditions
+16,Radiographic anatomy and landmarks,Measurement
+17,Cervical spine and spinal fixation,Spine
+18,Publication and research practices,Practice and research
+19,Angular correction and growth modulation,Limb deformity
+20,Fracture reduction techniques,Trauma
+21,Validation of patient-reported measures,Measurement
+22,Elbow trauma and range of motion,Trauma
+23,Skeletal maturation and joint development,Measurement
+24,Ponseti treatment and clubfoot relapse,Foot and ankle
+25,Hip reconstruction and dislocation,Hip
+26,Polydactyly and digit reconstruction,Other conditions
+27,Cast materials and cast saw safety,Trauma
+28,Skeletal maturity and growth prediction,Measurement
+29,Physeal growth and implants,Limb deformity
+30,Systematic reviews and meta-analyses,Practice and research
 31,Hip complications and other risks (mixed),Other conditions
-32,Physeal growth and implants,Limb deformity
-33,Angular correction and growth modulation,Limb deformity
-34,Systematic reviews and meta-analyses,Practice and research
-35,Database studies of pediatric surgery,Health services
-36,Hip reconstruction and dislocation,Hip
-37,Fracture displacement and shaft fixation,Trauma
-38,Foot deformity correction,Foot and ankle
-39,SCFE realignment and osteotomy,Hip
-40,Congenital hand and thumb disorders,Other conditions
-41,Early-onset scoliosis and thoracic growth,Spine
-42,MRI and diagnostic imaging,Measurement
-43,Spinal deformity surgery outcomes,Spine
-44,Osteomyelitis and other diagnoses (mixed),Infection
+32,Limb lengthening and nonunion,Limb deformity
+33,Clubfoot function and gait,Foot and ankle
+34,Opioid use and perioperative care (mixed),Perioperative care
+35,Clinical literature updates,Practice and research
+36,Radiographic measurement reliability,Measurement
+37,Foot deformity correction,Foot and ankle
+38,MRI and diagnostic imaging,Measurement

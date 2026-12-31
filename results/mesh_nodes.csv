@@ -1,61 +1,61 @@
 descriptor,documents,community
-Radiography,896,1
-Infant,771,1
-Scoliosis,517,0
-Orthopedic Procedures,434,4
-"Range of Motion, Articular",402,3
-Postoperative Complications,399,1
-Osteotomy,368,5
-Femur,334,2
-Spinal Fusion,302,0
-Magnetic Resonance Imaging,292,2
-Cerebral Palsy,280,5
-Tibia,271,2
-Humeral Fractures,262,3
-"Casts, Surgical",252,1
-Hip Joint,251,5
-Knee Joint,246,2
-"Fracture Fixation, Internal",230,3
-Orthopedics,230,4
-Bone Nails,222,3
-Severity of Illness Index,212,1
-"Fractures, Bone",204,3
-Incidence,196,1
-"Hip Dislocation, Congenital",193,5
-"Infant, Newborn",190,1
-"Tomography, X-Ray Computed",179,2
-Hip Dislocation,175,5
-Femur Head,173,5
-Acetabulum,169,5
-Bone Screws,162,2
-"Fracture Fixation, Intramedullary",161,3
-Reoperation,158,1
-Elbow Joint,155,3
-Clubfoot,152,1
-Epiphyses,147,2
-Recurrence,142,1
-Femoral Fractures,138,3
-Joint Instability,138,2
-Thoracic Vertebrae,138,0
-Fracture Fixation,137,3
-Biomechanical Phenomena,133,3
-Tibial Fractures,130,3
-Disease Progression,124,0
-Growth Plate,121,2
-Fracture Healing,116,3
-Gait,116,3
-Quality of Life,113,5
-Kyphosis,112,0
-Pediatrics,111,4
-Bone Plates,110,2
-Pain,109,5
-Postoperative Period,109,1
-Slipped Capital Femoral Epiphyses,108,5
-Radius Fractures,107,1
-Arthroscopy,106,2
-Humerus,104,3
-Spine,104,0
-Legg-Calve-Perthes Disease,103,5
-Recovery of Function,102,3
-Lumbar Vertebrae,99,0
-Observer Variation,98,1
+Radiography,866,3
+Infant,763,0
+Scoliosis,493,1
+Orthopedic Procedures,397,2
+"Range of Motion, Articular",392,6
+Postoperative Complications,386,3
+Osteotomy,342,3
+Femur,329,3
+Spinal Fusion,288,1
+Magnetic Resonance Imaging,286,7
+Cerebral Palsy,274,6
+Tibia,266,3
+Humeral Fractures,256,4
+"Casts, Surgical",243,0
+Knee Joint,242,7
+Hip Joint,224,5
+"Fracture Fixation, Internal",219,4
+Bone Nails,209,4
+Orthopedics,203,2
+Severity of Illness Index,201,6
+"Fractures, Bone",197,4
+Incidence,194,3
+"Hip Dislocation, Congenital",189,5
+"Infant, Newborn",189,0
+"Tomography, X-Ray Computed",176,7
+Hip Dislocation,160,5
+Bone Screws,157,3
+Reoperation,155,3
+Acetabulum,152,5
+Clubfoot,151,0
+Femur Head,151,5
+"Fracture Fixation, Intramedullary",150,4
+Elbow Joint,149,4
+Epiphyses,141,3
+Recurrence,139,0
+Femoral Fractures,134,4
+Thoracic Vertebrae,130,1
+Joint Instability,129,7
+Biomechanical Phenomena,127,6
+Fracture Fixation,126,4
+Tibial Fractures,122,4
+Growth Plate,114,3
+Gait,112,6
+Quality of Life,110,6
+Kyphosis,109,1
+Fracture Healing,108,4
+Postoperative Period,108,3
+Disease Progression,106,1
+Bone Plates,105,3
+Pain,104,6
+Humerus,102,4
+Arthroscopy,101,7
+Radius Fractures,101,0
+Spine,101,1
+Pediatrics,100,2
+Recovery of Function,100,6
+Observer Variation,98,3
+Slipped Capital Femoral Epiphyses,94,5
+Lumbar Vertebrae,93,1
+"Databases, Factual",91,2

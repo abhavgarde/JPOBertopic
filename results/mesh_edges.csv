@@ -1,1419 +1,1425 @@
 source,target,count,cosine
-Acetabulum,Arthroscopy,6,0.044828578262642964
-Acetabulum,Biomechanical Phenomena,5,0.03335038344323538
-Acetabulum,Bone Plates,1,0.00733432760958148
-Acetabulum,Bone Screws,4,0.024174590809796496
-Acetabulum,"Casts, Surgical",4,0.019382793487652678
-Acetabulum,Cerebral Palsy,14,0.06435846357954426
-Acetabulum,Disease Progression,8,0.05526316985439227
-Acetabulum,Epiphyses,5,0.03172254226316625
-Acetabulum,Femoral Fractures,3,0.019644381479048043
-Acetabulum,Femur,20,0.08418087002532043
-Acetabulum,Femur Head,55,0.32165942822949084
-Acetabulum,"Fracture Fixation, Internal",1,0.0050721574876599
-Acetabulum,"Fractures, Bone",3,0.01615707789263088
-Acetabulum,Gait,2,0.014284256782850143
-Acetabulum,Growth Plate,3,0.02097902097902098
-Acetabulum,Hip Dislocation,60,0.34889028277774825
-Acetabulum,"Hip Dislocation, Congenital",73,0.4042042292665746
-Acetabulum,Hip Joint,67,0.32530788467348315
-Acetabulum,Incidence,7,0.038461538461538464
-Acetabulum,Infant,52,0.14405648121312395
-Acetabulum,"Infant, Newborn",8,0.044644692314462255
-Acetabulum,Joint Instability,11,0.07202939875650949
-Acetabulum,Knee Joint,1,0.004904436254333371
-Acetabulum,Legg-Calve-Perthes Disease,18,0.1364302077458252
-Acetabulum,Magnetic Resonance Imaging,26,0.11704114719613055
-Acetabulum,Observer Variation,4,0.03108161675545264
-Acetabulum,Orthopedic Procedures,10,0.03692425851825533
-Acetabulum,Orthopedics,1,0.0050721574876599
-Acetabulum,Osteotomy,55,0.22054409179113676
-Acetabulum,Pain,6,0.04420736701020699
-Acetabulum,Postoperative Complications,10,0.038509705717058376
-Acetabulum,Postoperative Period,5,0.036839472508505826
-Acetabulum,Quality of Life,2,0.014472628744363034
-Acetabulum,Radiography,52,0.1336306209562122
-Acetabulum,"Range of Motion, Articular",12,0.04603889243573691
-Acetabulum,Recovery of Function,1,0.0076165195613590335
-Acetabulum,Recurrence,5,0.032276206088334196
-Acetabulum,Reoperation,5,0.030598357083681926
-Acetabulum,Scoliosis,4,0.013532292219493614
-Acetabulum,Severity of Illness Index,15,0.07924647920116674
-Acetabulum,Slipped Capital Femoral Epiphyses,6,0.04441155916843275
-Acetabulum,Tibia,1,0.004672744147929131
-Acetabulum,"Tomography, X-Ray Computed",25,0.14373751783691074
-Arthroscopy,Bone Nails,3,0.019556531635945597
-Arthroscopy,"Casts, Surgical",2,0.012237051636905872
-Arthroscopy,Disease Progression,2,0.017444809066301296
-Arthroscopy,Elbow Joint,7,0.054610890497456065
-Arthroscopy,Epiphyses,2,0.01602206154548698
-Arthroscopy,Femur,9,0.04783175802786895
-Arthroscopy,Femur Head,5,0.03692274833392665
-Arthroscopy,Fracture Fixation,1,0.008298255143369565
-Arthroscopy,"Fracture Fixation, Internal",3,0.01921340795171304
-Arthroscopy,"Fracture Fixation, Intramedullary",1,0.007654804955566787
-Arthroscopy,"Fractures, Bone",3,0.020401083734352718
-Arthroscopy,Gait,1,0.00901816283385108
-Arthroscopy,Growth Plate,3,0.026489614427925384
-Arthroscopy,Hip Dislocation,4,0.029368923928574094
-Arthroscopy,"Hip Dislocation, Congenital",2,0.013982937244085746
-Arthroscopy,Hip Joint,22,0.13487544402814425
-Arthroscopy,Humeral Fractures,3,0.018001872292082628
-Arthroscopy,Humerus,1,0.00952424147199324
-Arthroscopy,Incidence,6,0.04162653695816846
-Arthroscopy,Infant,5,0.017490002947905266
-Arthroscopy,"Infant, Newborn",2,0.01409289650415634
-Arthroscopy,Joint Instability,18,0.14882641804174754
-Arthroscopy,Knee Joint,30,0.18578077426999037
-Arthroscopy,Legg-Calve-Perthes Disease,1,0.00957036397647666
-Arthroscopy,Magnetic Resonance Imaging,34,0.19325669969565118
-Arthroscopy,Orthopedic Procedures,7,0.03263624935189363
-Arthroscopy,Orthopedics,2,0.01280893863447536
-Arthroscopy,Osteotomy,7,0.03544224293248546
-Arthroscopy,Pain,4,0.03721292517717924
-Arthroscopy,Postoperative Complications,15,0.07293766881670914
-Arthroscopy,Postoperative Period,6,0.05581938776576885
-Arthroscopy,Radiography,15,0.04867257484229672
-Arthroscopy,Radius Fractures,1,0.009389774844349512
-Arthroscopy,"Range of Motion, Articular",24,0.11626400588768691
-Arthroscopy,Recovery of Function,11,0.1057887941155128
-Arthroscopy,Recurrence,7,0.057055949248713794
-Arthroscopy,Reoperation,7,0.05408994799706589
-Arthroscopy,Severity of Illness Index,6,0.04002491214263477
-Arthroscopy,Slipped Capital Femoral Epiphyses,3,0.028038607704602213
-Arthroscopy,Tibia,5,0.029500707140425336
-Arthroscopy,Tibial Fractures,7,0.05963118382339873
-Arthroscopy,"Tomography, X-Ray Computed",7,0.0508181197033752
-Biomechanical Phenomena,Bone Nails,27,0.15713084877729153
-Biomechanical Phenomena,Bone Plates,4,0.03307027666812536
-Biomechanical Phenomena,Bone Screws,16,0.10900254924177169
-Biomechanical Phenomena,"Casts, Surgical",7,0.038235955645093626
-Biomechanical Phenomena,Cerebral Palsy,26,0.1347313035918593
-Biomechanical Phenomena,Clubfoot,8,0.05626552461314198
-Biomechanical Phenomena,Disease Progression,2,0.015573754796680717
-Biomechanical Phenomena,Elbow Joint,8,0.055718359024466396
-Biomechanical Phenomena,Epiphyses,3,0.021455407470932525
-Biomechanical Phenomena,Femoral Fractures,13,0.09595729317764545
-Biomechanical Phenomena,Femur,21,0.09963690779156137
-Biomechanical Phenomena,Femur Head,7,0.04614760514152543
-Biomechanical Phenomena,Fracture Fixation,6,0.044449322552728744
-Biomechanical Phenomena,"Fracture Fixation, Internal",13,0.07432819968483269
-Biomechanical Phenomena,"Fracture Fixation, Intramedullary",12,0.08200540684027541
-Biomechanical Phenomena,Fracture Healing,3,0.02415274185412119
-Biomechanical Phenomena,"Fractures, Bone",4,0.024283936419735197
-Biomechanical Phenomena,Gait,40,0.3220365580549492
-Biomechanical Phenomena,Growth Plate,5,0.03941408952382364
-Biomechanical Phenomena,Hip Dislocation,4,0.026218941013778488
-Biomechanical Phenomena,Hip Joint,22,0.12040929111946487
-Biomechanical Phenomena,Humeral Fractures,16,0.08571237251303743
-Biomechanical Phenomena,Humerus,6,0.05101627678885768
-Biomechanical Phenomena,Infant,7,0.021859741931031178
-Biomechanical Phenomena,"Infant, Newborn",1,0.0062906768912336505
-Biomechanical Phenomena,Joint Instability,6,0.0442879814666056
-Biomechanical Phenomena,Knee Joint,26,0.14374077230074636
-Biomechanical Phenomena,Legg-Calve-Perthes Disease,2,0.017087776807205267
-Biomechanical Phenomena,Magnetic Resonance Imaging,4,0.020297509115660965
-Biomechanical Phenomena,Observer Variation,1,0.008759133421213797
-Biomechanical Phenomena,Orthopedic Procedures,15,0.062433915723006966
-Biomechanical Phenomena,Osteotomy,13,0.058761601345970194
-Biomechanical Phenomena,Pain,2,0.016610814419750274
-Biomechanical Phenomena,Postoperative Complications,7,0.0303868562731382
-Biomechanical Phenomena,Postoperative Period,4,0.03322162883950055
-Biomechanical Phenomena,Quality of Life,1,0.008157084435148046
-Biomechanical Phenomena,Radiography,18,0.05214259964917368
-Biomechanical Phenomena,Radius Fractures,3,0.025148005426627203
-Biomechanical Phenomena,"Range of Motion, Articular",34,0.14704154930549349
-Biomechanical Phenomena,Recovery of Function,3,0.02575700417444659
-Biomechanical Phenomena,Recurrence,3,0.021829875660535552
-Biomechanical Phenomena,Scoliosis,4,0.015254181142247572
-Biomechanical Phenomena,Severity of Illness Index,7,0.04168735004677729
-Biomechanical Phenomena,Slipped Capital Femoral Epiphyses,5,0.041718847860146575
-Biomechanical Phenomena,Spinal Fusion,3,0.01496897154274311
-Biomechanical Phenomena,Spine,1,0.008502712798142947
-Biomechanical Phenomena,Thoracic Vertebrae,1,0.007381330244434266
-Biomechanical Phenomena,Tibia,15,0.07900976919624436
-Biomechanical Phenomena,Tibial Fractures,4,0.030420230095688124
-Biomechanical Phenomena,"Tomography, X-Ray Computed",3,0.019443252614921667
-Bone Nails,Bone Plates,18,0.11518599423459984
-Bone Nails,Bone Screws,11,0.0580040997404305
-Bone Nails,"Casts, Surgical",9,0.038050971707388075
-Bone Nails,Cerebral Palsy,1,0.004010924592599079
-Bone Nails,Disease Progression,1,0.006027159300190682
-Bone Nails,Elbow Joint,15,0.08086282743867856
-Bone Nails,Epiphyses,6,0.033213611069662655
-Bone Nails,Femoral Fractures,52,0.2970895070827931
-Bone Nails,Femur,30,0.1101720762688232
-Bone Nails,Femur Head,1,0.005102704997541358
-Bone Nails,Fracture Fixation,30,0.17202219458852247
-Bone Nails,"Fracture Fixation, Internal",47,0.207997182782452
-Bone Nails,"Fracture Fixation, Intramedullary",102,0.5395239727510481
-Bone Nails,Fracture Healing,33,0.20564040856019816
-Bone Nails,"Fractures, Bone",9,0.04229129058259507
-Bone Nails,Gait,1,0.006231527532127217
-Bone Nails,Growth Plate,3,0.01830425605129157
-Bone Nails,Hip Dislocation,1,0.00507346289431841
-Bone Nails,"Hip Dislocation, Congenital",2,0.009662173995068303
-Bone Nails,Hip Joint,1,0.0042362994565629235
-Bone Nails,Humeral Fractures,82,0.3400061084334996
-Bone Nails,Humerus,27,0.17769311769127155
-Bone Nails,Incidence,8,0.03835177458365853
-Bone Nails,Infant,30,0.07251328474426011
-Bone Nails,"Infant, Newborn",2,0.009738155563505966
-Bone Nails,Joint Instability,6,0.03427955850955305
-Bone Nails,Knee Joint,2,0.00855826943271828
-Bone Nails,Magnetic Resonance Imaging,3,0.011782931197481843
-Bone Nails,Observer Variation,1,0.006779699969660708
-Bone Nails,Orthopedic Procedures,9,0.02899486943591365
-Bone Nails,Orthopedics,3,0.013276415922284169
-Bone Nails,Osteotomy,14,0.048980999057833506
-Bone Nails,Pain,4,0.025714036446773236
-Bone Nails,Pediatrics,1,0.006370331362040969
-Bone Nails,Postoperative Complications,47,0.15791919549849967
-Bone Nails,Postoperative Period,10,0.06428509111693309
-Bone Nails,Radiography,66,0.14798355068767366
-Bone Nails,Radius Fractures,20,0.12976620968386868
-Bone Nails,"Range of Motion, Articular",26,0.0870329760379507
-Bone Nails,Recovery of Function,5,0.03322717595120416
-Bone Nails,Recurrence,3,0.01689664950130658
-Bone Nails,Reoperation,15,0.08009146328162482
-Bone Nails,Scoliosis,2,0.005903481911625198
-Bone Nails,Severity of Illness Index,2,0.009219037424177585
-Bone Nails,Slipped Capital Femoral Epiphyses,4,0.025832808609737617
-Bone Nails,Spinal Fusion,1,0.0038620691124687445
-Bone Nails,Spine,1,0.006581226581158205
-Bone Nails,Thoracic Vertebrae,1,0.005713259751592174
-Bone Nails,Tibia,13,0.0530007749459902
-Bone Nails,Tibial Fractures,21,0.12361498809070558
-Bone Nails,"Tomography, X-Ray Computed",3,0.015049367651397529
-Bone Plates,Bone Screws,30,0.22473328748774737
-Bone Plates,"Casts, Surgical",3,0.01801874925391118
-Bone Plates,Cerebral Palsy,1,0.005698028822981898
-Bone Plates,Clubfoot,2,0.015467205622243648
-Bone Plates,Disease Progression,3,0.025687040446902815
-Bone Plates,Elbow Joint,2,0.015316791621349673
-Bone Plates,Epiphyses,14,0.11009637651263605
-Bone Plates,Femoral Fractures,19,0.15421183862659676
-Bone Plates,Femur,28,0.14607922474470542
-Bone Plates,Femur Head,2,0.01449808366121568
-Bone Plates,Fracture Fixation,4,0.0325839225787369
-Bone Plates,"Fracture Fixation, Internal",33,0.2074692224424374
-Bone Plates,"Fracture Fixation, Intramedullary",16,0.12022940616706056
-Bone Plates,Fracture Healing,10,0.08852677897456387
-Bone Plates,"Fractures, Bone",5,0.033377866864659544
-Bone Plates,Gait,1,0.008852677897456388
-Bone Plates,Growth Plate,13,0.11268194236538819
-Bone Plates,Hip Dislocation,2,0.014414999403128943
-Bone Plates,"Hip Dislocation, Congenital",1,0.006863173894886101
-Bone Plates,Hip Joint,2,0.01203640499789915
-Bone Plates,Humeral Fractures,4,0.02356204619337794
-Bone Plates,Humerus,2,0.018698939800169144
-Bone Plates,Incidence,2,0.01362089413207989
-Bone Plates,Infant,4,0.01373524655750742
-Bone Plates,Joint Instability,3,0.0243492376778837
-Bone Plates,Knee Joint,11,0.0668696098048071
-Bone Plates,Lumbar Vertebrae,1,0.009582659576267817
-Bone Plates,Orthopedic Procedures,12,0.054921202647151376
-Bone Plates,Osteotomy,21,0.10437561388899018
-Bone Plates,Pain,1,0.009132515299544461
-Bone Plates,Postoperative Complications,20,0.0954656656825879
-Bone Plates,Postoperative Period,1,0.009132515299544461
-Bone Plates,Radiography,40,0.1274117978594064
-Bone Plates,Radius Fractures,7,0.06452229531745701
-Bone Plates,"Range of Motion, Articular",7,0.03328807420406424
-Bone Plates,Recovery of Function,3,0.028322059201851036
-Bone Plates,Recurrence,6,0.048007681843691655
-Bone Plates,Reoperation,6,0.045512046483802984
-Bone Plates,Scoliosis,1,0.004193323672858568
-Bone Plates,Severity of Illness Index,1,0.006548407948137589
-Bone Plates,Spinal Fusion,1,0.005486560669776894
-Bone Plates,Thoracic Vertebrae,1,0.008116412559294567
-Bone Plates,Tibia,33,0.19113180089575135
-Bone Plates,Tibial Fractures,7,0.05853694070049635
-Bone Plates,"Tomography, X-Ray Computed",1,0.007126513988282803
-Bone Screws,"Casts, Surgical",1,0.004949282257637489
-Bone Screws,Cerebral Palsy,9,0.042257712736425826
-Bone Screws,Clubfoot,1,0.006372659274182271
-Bone Screws,Disease Progression,3,0.021166687833365085
-Bone Screws,Elbow Joint,9,0.05679618342470648
-Bone Screws,Epiphyses,29,0.18792381624527027
-Bone Screws,Femoral Fractures,7,0.0468167206444658
-Bone Screws,Femur,25,0.10747544896307457
-Bone Screws,Femur Head,11,0.06570707373639083
-Bone Screws,Fracture Fixation,3,0.0201374031110059
-Bone Screws,"Fracture Fixation, Internal",40,0.20722329072006973
-Bone Screws,"Fracture Fixation, Intramedullary",3,0.018575940419178427
-Bone Screws,Fracture Healing,9,0.06565321642986127
-Bone Screws,"Fractures, Bone",8,0.04400655746562997
-Bone Screws,Growth Plate,16,0.1142798838281289
-Bone Screws,Hip Dislocation,4,0.023756554836659945
-Bone Screws,"Hip Dislocation, Congenital",1,0.005655406650658751
-Bone Screws,Hip Joint,8,0.03967305268244016
-Bone Screws,Humeral Fractures,15,0.07280867138841983
-Bone Screws,Humerus,5,0.038520846960085356
-Bone Screws,Incidence,2,0.011223917161691232
-Bone Screws,Infant,6,0.016977219123278736
-Bone Screws,Joint Instability,7,0.0468167206444658
-Bone Screws,Knee Joint,14,0.07012986047413362
-Bone Screws,Kyphosis,6,0.0445435403187374
-Bone Screws,Lumbar Vertebrae,8,0.06317058262388457
-Bone Screws,Magnetic Resonance Imaging,6,0.027586862953412266
-Bone Screws,Observer Variation,2,0.015873015873015872
-Bone Screws,Orthopedic Procedures,35,0.13199748980874762
-Bone Screws,Osteotomy,18,0.07372097807744857
-Bone Screws,Postoperative Complications,32,0.12586530229418466
-Bone Screws,Postoperative Period,4,0.030101576065715396
-Bone Screws,Radiography,45,0.1181138978153835
-Bone Screws,"Range of Motion, Articular",9,0.035267280792929914
-Bone Screws,Recovery of Function,1,0.0077793338001556096
-Bone Screws,Recurrence,4,0.026372925737641186
-Bone Screws,Reoperation,8,0.05000390670782329
-Bone Screws,Scoliosis,17,0.058741650170606056
-Bone Screws,Severity of Illness Index,2,0.010792065137302935
-Bone Screws,Slipped Capital Femoral Epiphyses,16,0.1209624564337372
-Bone Screws,Spinal Fusion,23,0.10398408084298148
-Bone Screws,Thoracic Vertebrae,15,0.100321544238141
-Bone Screws,Tibia,19,0.09067998680181774
-Bone Screws,Tibial Fractures,10,0.06890818588289359
-Bone Screws,"Tomography, X-Ray Computed",20,0.11744809390704221
-"Casts, Surgical",Cerebral Palsy,4,0.015058465048420854
-"Casts, Surgical",Clubfoot,81,0.4138690541523519
-"Casts, Surgical",Disease Progression,10,0.05657035277517755
-"Casts, Surgical",Elbow Joint,5,0.02529903086328818
-"Casts, Surgical",Epiphyses,1,0.005195664053237914
-"Casts, Surgical",Femoral Fractures,15,0.08043618151097336
-"Casts, Surgical",Femur,9,0.031021943722164023
-"Casts, Surgical",Femur Head,6,0.028736106756903905
-"Casts, Surgical",Fracture Fixation,19,0.10225699992243255
-"Casts, Surgical","Fracture Fixation, Internal",14,0.05815189173257646
-"Casts, Surgical","Fracture Fixation, Intramedullary",6,0.029787773436724965
-"Casts, Surgical",Fracture Healing,9,0.05263968047576973
-"Casts, Surgical","Fractures, Bone",17,0.07497795090353644
-"Casts, Surgical",Gait,8,0.0467908270895731
-"Casts, Surgical",Growth Plate,2,0.011453468879067492
-"Casts, Surgical",Hip Dislocation,1,0.004761904761904762
-"Casts, Surgical","Hip Dislocation, Congenital",8,0.03627530411939621
-"Casts, Surgical",Hip Joint,6,0.02385690599332349
-"Casts, Surgical",Humeral Fractures,19,0.0739439565615982
-"Casts, Surgical",Humerus,2,0.012354155277685021
-"Casts, Surgical",Incidence,6,0.026997462357801944
-"Casts, Surgical",Infant,108,0.24501704402376914
-"Casts, Surgical","Infant, Newborn",36,0.16452254913212455
-"Casts, Surgical",Joint Instability,4,0.02144964840292623
-"Casts, Surgical",Knee Joint,7,0.028114490408192992
-"Casts, Surgical",Kyphosis,3,0.017857142857142856
-"Casts, Surgical",Legg-Calve-Perthes Disease,4,0.02482796409079529
-"Casts, Surgical",Lumbar Vertebrae,1,0.006331143136646553
-"Casts, Surgical",Magnetic Resonance Imaging,7,0.025805147386888844
-"Casts, Surgical",Observer Variation,1,0.006363362902676771
-"Casts, Surgical",Orthopedic Procedures,31,0.09373818897633109
-"Casts, Surgical",Orthopedics,11,0.04569077207559579
-"Casts, Surgical",Osteotomy,8,0.02627034687463669
-"Casts, Surgical",Pain,2,0.012067476904266608
-"Casts, Surgical",Pediatrics,4,0.023916533444472508
-"Casts, Surgical",Postoperative Complications,12,0.037843781630429826
-"Casts, Surgical",Postoperative Period,6,0.03620243071279982
-"Casts, Surgical",Quality of Life,2,0.011851968908912965
-"Casts, Surgical",Radiography,55,0.11574664572994083
-"Casts, Surgical",Radius Fractures,30,0.1826960238104674
-"Casts, Surgical","Range of Motion, Articular",23,0.07226275902087691
-"Casts, Surgical",Recovery of Function,5,0.031186716190213324
-"Casts, Surgical",Recurrence,40,0.21145382656518372
-"Casts, Surgical",Reoperation,5,0.025057699138510987
-"Casts, Surgical",Scoliosis,25,0.06926191048491771
-"Casts, Surgical",Severity of Illness Index,20,0.08652902194186084
-"Casts, Surgical",Spinal Fusion,6,0.021749411414517784
-"Casts, Surgical",Spine,3,0.01853123291652753
-"Casts, Surgical",Thoracic Vertebrae,7,0.037536884705120906
-"Casts, Surgical",Tibia,6,0.0229597066319268
-"Casts, Surgical",Tibial Fractures,10,0.05524946201098299
-"Casts, Surgical","Tomography, X-Ray Computed",4,0.018833594062705888
-Cerebral Palsy,Clubfoot,3,0.014541876268677775
-Cerebral Palsy,Disease Progression,11,0.05903408372690013
-Cerebral Palsy,Elbow Joint,1,0.004800153607373193
-Cerebral Palsy,Epiphyses,2,0.00985807941917649
-Cerebral Palsy,Femoral Fractures,2,0.010174461594455996
-Cerebral Palsy,Femur,44,0.14387999942448002
-Cerebral Palsy,Femur Head,12,0.054522929062542504
-Cerebral Palsy,Fracture Fixation,1,0.0051057635755349705
-Cerebral Palsy,"Fractures, Bone",1,0.004184137043778615
-Cerebral Palsy,Gait,55,0.30517902361270177
-Cerebral Palsy,Growth Plate,1,0.005432857315156334
-Cerebral Palsy,Hip Dislocation,61,0.2755699103861016
-Cerebral Palsy,"Hip Dislocation, Congenital",11,0.04731894083093951
-Cerebral Palsy,Hip Joint,26,0.09807480912245119
-Cerebral Palsy,Humerus,1,0.005860090386731192
-Cerebral Palsy,Incidence,13,0.05549275686195399
-Cerebral Palsy,Infant,14,0.030131574848544458
-Cerebral Palsy,Joint Instability,4,0.02034892318891199
-Cerebral Palsy,Knee Joint,31,0.11811773885529658
-Cerebral Palsy,Kyphosis,2,0.011293848786315641
-Cerebral Palsy,Legg-Calve-Perthes Disease,1,0.00588846871438385
-Cerebral Palsy,Lumbar Vertebrae,2,0.012012499502607453
-Cerebral Palsy,Magnetic Resonance Imaging,4,0.013989092759813318
-Cerebral Palsy,Observer Variation,7,0.04225771273642583
-Cerebral Palsy,Orthopedic Procedures,42,0.12048289933537483
-Cerebral Palsy,Orthopedics,11,0.043346072343150535
-Cerebral Palsy,Osteotomy,56,0.1744556751977294
-Cerebral Palsy,Pain,9,0.05151696204909623
-Cerebral Palsy,Pediatrics,2,0.011344607913018797
-Cerebral Palsy,Postoperative Complications,30,0.08975440891964905
-Cerebral Palsy,Postoperative Period,19,0.10875803099253648
-Cerebral Palsy,Quality of Life,23,0.12930329695834655
-Cerebral Palsy,Radiography,48,0.09583148474999098
-Cerebral Palsy,"Range of Motion, Articular",52,0.15499272055722005
-Cerebral Palsy,Recovery of Function,7,0.0414208434789757
-Cerebral Palsy,Recurrence,11,0.05516574623209646
-Cerebral Palsy,Reoperation,11,0.052298005452616265
-Cerebral Palsy,Scoliosis,29,0.07622083649500899
-Cerebral Palsy,Severity of Illness Index,35,0.14365511634755718
-Cerebral Palsy,Spinal Fusion,21,0.07221656172983777
-Cerebral Palsy,Spine,3,0.01758027116019358
-Cerebral Palsy,Thoracic Vertebrae,3,0.015261692391683995
-Cerebral Palsy,Tibia,9,0.03267223531477285
-Cerebral Palsy,"Tomography, X-Ray Computed",8,0.0357342322591048
-Clubfoot,Epiphyses,1,0.0066898986541549564
-Clubfoot,Gait,14,0.10543316579753614
-Clubfoot,Hip Dislocation,1,0.006131393394849659
-Clubfoot,"Hip Dislocation, Congenital",3,0.017515430105814
-Clubfoot,Hip Joint,2,0.010239325308030902
-Clubfoot,Incidence,2,0.011587244366483038
-Clubfoot,Infant,89,0.2599806490485758
-Clubfoot,"Infant, Newborn",42,0.2471443554078715
-Clubfoot,Knee Joint,3,0.015514290070952272
-Clubfoot,Legg-Calve-Perthes Disease,1,0.007992075789278004
-Clubfoot,Magnetic Resonance Imaging,3,0.014239935921698296
-Clubfoot,Observer Variation,1,0.008193419066805777
-Clubfoot,Orthopedic Procedures,29,0.1129097222759352
-Clubfoot,Orthopedics,2,0.010696563746013953
-Clubfoot,Osteotomy,7,0.029597316502763555
-Clubfoot,Pain,4,0.031075988236994853
-Clubfoot,Postoperative Complications,8,0.03248491578149303
-Clubfoot,Quality of Life,2,0.015260507615655219
-Clubfoot,Radiography,12,0.032516623857154495
-Clubfoot,"Range of Motion, Articular",21,0.08495412559965643
-Clubfoot,Recovery of Function,4,0.03212462831016178
-Clubfoot,Recurrence,45,0.3062996831909982
-Clubfoot,Reoperation,5,0.03226410830747921
-Clubfoot,Scoliosis,3,0.010701734915639699
-Clubfoot,Severity of Illness Index,19,0.10584342298262678
-Clubfoot,Spine,1,0.007953559537197221
-Clubfoot,Tibia,4,0.01970849910269546
-Disease Progression,Elbow Joint,3,0.021639367524191513
-Disease Progression,Epiphyses,4,0.029627191278012152
-Disease Progression,Femur,6,0.02948269464226
-Disease Progression,Femur Head,7,0.04779298388072259
-Disease Progression,Growth Plate,4,0.03265550945941362
-Disease Progression,Hip Dislocation,7,0.04751909633114915
-Disease Progression,"Hip Dislocation, Congenital",4,0.0258565450633698
-Disease Progression,Hip Joint,10,0.056682930702995425
-Disease Progression,Humeral Fractures,1,0.005548026307826672
-Disease Progression,Incidence,3,0.019243425217154452
-Disease Progression,Infant,18,0.058214942588694495
-Disease Progression,"Infant, Newborn",3,0.019544907152139107
-Disease Progression,Joint Instability,3,0.022933527946378447
-Disease Progression,Knee Joint,2,0.011451215811497927
-Disease Progression,Kyphosis,22,0.18668216415808594
-Disease Progression,Legg-Calve-Perthes Disease,2,0.017697036260052198
-Disease Progression,Lumbar Vertebrae,11,0.09928056619687843
-Disease Progression,Magnetic Resonance Imaging,6,0.031531815887581874
-Disease Progression,Observer Variation,1,0.00907143764287075
-Disease Progression,Orthopedic Procedures,17,0.07328130826630991
-Disease Progression,Orthopedics,1,0.005921411453740407
-Disease Progression,Osteotomy,8,0.03745029431365691
-Disease Progression,Pain,3,0.02580460188694931
-Disease Progression,Pediatrics,1,0.008523690424912796
-Disease Progression,Postoperative Complications,10,0.04495755762078418
-Disease Progression,Postoperative Period,3,0.02580460188694931
-Disease Progression,Quality of Life,2,0.016895845568892596
-Disease Progression,Radiography,34,0.10200326415668035
-Disease Progression,Radius Fractures,1,0.008681549954767519
-Disease Progression,"Range of Motion, Articular",9,0.040310542256881306
-Disease Progression,Recovery of Function,1,0.008891787425369734
-Disease Progression,Recurrence,3,0.022608213196817408
-Disease Progression,Reoperation,5,0.0357215765759957
-Disease Progression,Scoliosis,72,0.284365157450017
-Disease Progression,Severity of Illness Index,13,0.08017972811736036
-Disease Progression,Slipped Capital Femoral Epiphyses,6,0.05184758473652126
-Disease Progression,Spinal Fusion,34,0.1756971039458851
-Disease Progression,Spine,11,0.0968646186304977
-Disease Progression,Thoracic Vertebrae,19,0.14524567699373014
-Disease Progression,Tibia,4,0.021820490223549066
-Disease Progression,Tibial Fractures,1,0.007876213522632198
-Disease Progression,"Tomography, X-Ray Computed",5,0.03356082639478049
-Elbow Joint,Epiphyses,13,0.08612293778403125
-Elbow Joint,Fracture Fixation,12,0.08234839013687612
-Elbow Joint,"Fracture Fixation, Internal",48,0.2542210278395405
-Elbow Joint,"Fracture Fixation, Intramedullary",8,0.050642040928035696
-Elbow Joint,Fracture Healing,11,0.08203474670099178
-Elbow Joint,"Fractures, Bone",7,0.039365621027897944
-Elbow Joint,Gait,1,0.007457704245544709
-Elbow Joint,Growth Plate,6,0.04381196339468176
-Elbow Joint,Humeral Fractures,81,0.4019467524743467
-Elbow Joint,Humerus,26,0.20478155158843714
-Elbow Joint,Incidence,7,0.04016096644512494
-Elbow Joint,Infant,24,0.06942537009843651
-Elbow Joint,Joint Instability,14,0.0957243979103876
-Elbow Joint,Knee Joint,1,0.005121139395905957
-Elbow Joint,Magnetic Resonance Imaging,12,0.05640582702291275
-Elbow Joint,Observer Variation,6,0.0486824429354627
-Elbow Joint,Orthopedic Procedures,6,0.023133456954859234
-Elbow Joint,Orthopedics,2,0.010592542826647521
-Elbow Joint,Osteotomy,22,0.09211554424898175
-Elbow Joint,Pain,2,0.015386891720410132
-Elbow Joint,Pediatrics,2,0.01524764096741526
-Elbow Joint,Postoperative Complications,20,0.08042252395394972
-Elbow Joint,Postoperative Period,4,0.030773783440820265
-Elbow Joint,Radiography,62,0.1663687814121731
-Elbow Joint,Radius Fractures,11,0.08541515773524974
-Elbow Joint,"Range of Motion, Articular",79,0.3164814179113283
-Elbow Joint,Recovery of Function,13,0.10338973384794373
-Elbow Joint,Reoperation,4,0.02556027951596498
-Elbow Joint,"Tomography, X-Ray Computed",7,0.04202480195188709
-Epiphyses,Femoral Fractures,5,0.03510522765592789
-Epiphyses,Femur,41,0.18503417834192215
-Epiphyses,Femur Head,17,0.10660245403149286
-Epiphyses,Fracture Fixation,5,0.03523311597621358
-Epiphyses,"Fracture Fixation, Internal",15,0.08157717724573725
-Epiphyses,"Fracture Fixation, Intramedullary",5,0.03250112537094929
-Epiphyses,Fracture Healing,10,0.0765794667741282
-Epiphyses,"Fractures, Bone",7,0.040422604172722164
-Epiphyses,Gait,1,0.00765794667741282
-Epiphyses,Growth Plate,29,0.21744360787661227
-Epiphyses,Hip Dislocation,3,0.01870439059165649
-Epiphyses,"Hip Dislocation, Congenital",3,0.017810820748358203
-Epiphyses,Hip Joint,11,0.057266040627635996
-Epiphyses,Humeral Fractures,6,0.030573273214560926
-Epiphyses,Humerus,7,0.05661385170722979
-Epiphyses,Incidence,3,0.01767398783233548
-Epiphyses,Infant,12,0.03564473494581744
-Epiphyses,"Infant, Newborn",3,0.01795088178392981
-Epiphyses,Joint Instability,4,0.02808418212474231
-Epiphyses,Knee Joint,22,0.11569017017364876
-Epiphyses,Legg-Calve-Perthes Disease,12,0.09752230696946988
-Epiphyses,Lumbar Vertebrae,1,0.008289412188366563
-Epiphyses,Magnetic Resonance Imaging,14,0.06757373783994859
-Epiphyses,Observer Variation,6,0.0499895865874118
-Epiphyses,Orthopedic Procedures,20,0.07918199935338475
-Epiphyses,Orthopedics,2,0.0108769569660983
-Epiphyses,Osteotomy,17,0.07309141080207415
-Epiphyses,Pain,1,0.007900018051561871
-Epiphyses,Pediatrics,1,0.007828523205017014
-Epiphyses,Postoperative Complications,25,0.1032273773243
-Epiphyses,Postoperative Period,2,0.015800036103123742
-Epiphyses,Radiography,65,0.17910210263457096
-Epiphyses,Radius Fractures,4,0.031894032696339863
-Epiphyses,"Range of Motion, Articular",16,0.06581854671096077
-Epiphyses,Recovery of Function,3,0.024499797877501263
-Epiphyses,Recurrence,5,0.03460725593653637
-Epiphyses,Reoperation,3,0.0196849376646268
-Epiphyses,Scoliosis,3,0.01088221534540769
-Epiphyses,Severity of Illness Index,4,0.02265861673480412
-Epiphyses,Slipped Capital Femoral Epiphyses,11,0.0873015873015873
-Epiphyses,Thoracic Vertebrae,1,0.007021045531185577
-Epiphyses,Tibia,39,0.19539853092459916
-Epiphyses,Tibial Fractures,7,0.05063696835418333
-Epiphyses,"Tomography, X-Ray Computed",11,0.06781214817175905
-Femoral Fractures,Femur,34,0.15836752897655634
-Femoral Fractures,Femur Head,2,0.012943967114495372
-Femoral Fractures,Fracture Fixation,13,0.09454607964556824
-Femoral Fractures,"Fracture Fixation, Internal",28,0.15716454158522852
-Femoral Fractures,"Fracture Fixation, Intramedullary",62,0.41594816076737817
-Femoral Fractures,Fracture Healing,19,0.1501706508869363
-Femoral Fractures,"Fractures, Bone",7,0.04171991482470884
-Femoral Fractures,Gait,1,0.00790371846773349
-Femoral Fractures,Growth Plate,7,0.0541708701391931
-Femoral Fractures,Hip Dislocation,3,0.019304683562633606
-Femoral Fractures,Hip Joint,2,0.0107461671563075
-Femoral Fractures,Humeral Fractures,4,0.021036321641127256
-Femoral Fractures,Incidence,12,0.07296484549360702
-Femoral Fractures,Infant,29,0.08890603981232763
-Femoral Fractures,"Infant, Newborn",9,0.05558097562348633
-Femoral Fractures,Knee Joint,1,0.005427413408548635
-Femoral Fractures,Magnetic Resonance Imaging,4,0.01992640818364043
-Femoral Fractures,Observer Variation,1,0.008598989506126371
-Femoral Fractures,Orthopedic Procedures,5,0.020430810534607984
-Femoral Fractures,Orthopedics,2,0.01122603868465918
-Femoral Fractures,Osteotomy,8,0.03549985134468374
-Femoral Fractures,Pain,2,0.01630711761253794
-Femoral Fractures,Pediatrics,2,0.016159538852123987
-Femoral Fractures,Postoperative Complications,24,0.1022787120864396
-Femoral Fractures,Quality of Life,1,0.008007947828325784
-Femoral Fractures,Radiography,46,0.1308170296180709
-Femoral Fractures,Radius Fractures,2,0.016458814996458092
-Femoral Fractures,"Range of Motion, Articular",2,0.00849136336854446
-Femoral Fractures,Recurrence,3,0.02143075835223162
-Femoral Fractures,Reoperation,7,0.047405633362309865
-Femoral Fractures,Tibia,1,0.005171015164236216
-Femoral Fractures,Tibial Fractures,12,0.08959216401473294
-Femoral Fractures,"Tomography, X-Ray Computed",8,0.050900720321868514
-Femur,Femur Head,19,0.0790418899458003
-Femur,Fracture Fixation,10,0.0467483711106047
-Femur,"Fracture Fixation, Internal",11,0.03968766367863798
-Femur,"Fracture Fixation, Intramedullary",29,0.12505810008401258
-Femur,Fracture Healing,3,0.015241195249205568
-Femur,"Fractures, Bone",5,0.019154979309798585
-Femur,Gait,16,0.08128637466242969
-Femur,Growth Plate,30,0.1492297241357953
-Femur,Hip Dislocation,32,0.13236029321456652
-Femur,"Hip Dislocation, Congenital",18,0.07089581790246653
-Femur,Hip Joint,40,0.1381496844205033
-Femur,Humerus,6,0.03219299241977451
-Femur,Incidence,7,0.02735878275822914
-Femur,Infant,40,0.07882419948849552
-Femur,"Infant, Newborn",5,0.01984814712301452
-Femur,Joint Instability,9,0.04192081649379433
-Femur,Knee Joint,62,0.2162972025266303
-Femur,Legg-Calve-Perthes Disease,11,0.05930630126656318
-Femur,Lumbar Vertebrae,1,0.0054993222502964035
-Femur,Magnetic Resonance Imaging,32,0.10246730623721138
-Femur,Observer Variation,7,0.03869116162670684
-Femur,Orthopedic Procedures,34,0.08930192463017213
-Femur,Orthopedics,2,0.007215938850661451
-Femur,Osteotomy,87,0.24815447419239228
-Femur,Pain,6,0.03144595350898453
-Femur,Postoperative Complications,42,0.11505079106935977
-Femur,Postoperative Period,9,0.04716893026347679
-Femur,Quality of Life,6,0.030884373449087406
-Femur,Radiography,108,0.19742244094376668
-Femur,"Range of Motion, Articular",25,0.06822660306468525
-Femur,Recovery of Function,5,0.027089231526893184
-Femur,Recurrence,12,0.055101553143347436
-Femur,Reoperation,21,0.09141501141986036
-Femur,Scoliosis,2,0.004812951559702003
-Femur,Severity of Illness Index,12,0.045096213943440294
-Femur,Slipped Capital Femoral Epiphyses,16,0.08424320314754179
-Femur,Spinal Fusion,2,0.0062972841576527175
-Femur,Spine,2,0.010730997473258171
-Femur,Tibia,103,0.34235710545092946
-Femur,Tibial Fractures,3,0.014397143889950252
-Femur,"Tomography, X-Ray Computed",17,0.06952630871682201
-Femur Head,Fracture Fixation,2,0.012991121977820307
-Femur Head,"Fracture Fixation, Internal",4,0.02005270762731882
-Femur Head,"Fracture Fixation, Intramedullary",1,0.005991892462697365
-Femur Head,"Fractures, Bone",2,0.01064613233720856
-Femur Head,Gait,1,0.007059077563071469
-Femur Head,Growth Plate,9,0.06220521174024863
-Femur Head,Hip Dislocation,29,0.16666941919004266
-Femur Head,"Hip Dislocation, Congenital",33,0.18059770779679726
-Femur Head,Hip Joint,49,0.23514522694715262
-Femur Head,Humerus,1,0.007455216823969416
-Femur Head,Incidence,7,0.038014296063485276
-Femur Head,Infant,27,0.07392877731044457
-Femur Head,"Infant, Newborn",6,0.03309416275045089
-Femur Head,Joint Instability,7,0.0453038849007338
-Femur Head,Knee Joint,3,0.014542217960144125
-Femur Head,Legg-Calve-Perthes Disease,49,0.36707466922154525
-Femur Head,Magnetic Resonance Imaging,18,0.080086262780226
-Femur Head,Observer Variation,8,0.061440380636625186
-Femur Head,Orthopedic Procedures,22,0.08028876256759222
-Femur Head,Orthopedics,2,0.01002635381365941
-Femur Head,Osteotomy,45,0.17834689506307042
-Femur Head,Pain,6,0.043693310380542166
-Femur Head,Postoperative Complications,8,0.03044952257247573
-Femur Head,Postoperative Period,5,0.03641109198378514
-Femur Head,Quality of Life,3,0.021456504962299817
-Femur Head,Radiography,52,0.1320767236925976
-Femur Head,"Range of Motion, Articular",17,0.06446334588910654
-Femur Head,Recurrence,2,0.012760355442099223
-Femur Head,Reoperation,3,0.018145530081671093
-Femur Head,Severity of Illness Index,19,0.09921163776246257
-Femur Head,Slipped Capital Femoral Epiphyses,22,0.16094880314558727
-Femur Head,Tibia,2,0.009236816132351404
-Femur Head,"Tomography, X-Ray Computed",15,0.085239656712332
-Fracture Fixation,"Fracture Fixation, Internal",6,0.03380080540767562
-Fracture Fixation,"Fracture Fixation, Intramedullary",5,0.03366640803483215
-Fracture Fixation,Fracture Healing,18,0.14278521075648107
-Fracture Fixation,"Fractures, Bone",23,0.13757910146482397
-Fracture Fixation,Growth Plate,3,0.0233006633922753
-Fracture Fixation,Hip Dislocation,1,0.006458336837206266
-Fracture Fixation,Hip Joint,1,0.0053926577179456816
-Fracture Fixation,Humeral Fractures,51,0.2691902010671782
-Fracture Fixation,Humerus,12,0.1005319931142736
-Fracture Fixation,Incidence,8,0.04882043758381491
-Fracture Fixation,Infant,19,0.0584609849873775
-Fracture Fixation,"Infant, Newborn",7,0.043387133284119
-Fracture Fixation,Joint Instability,1,0.007272775357351403
-Fracture Fixation,Knee Joint,1,0.00544718547187545
-Fracture Fixation,Kyphosis,1,0.008072921046507833
-Fracture Fixation,Lumbar Vertebrae,1,0.008586617537616312
-Fracture Fixation,Magnetic Resonance Imaging,1,0.0049997500187484376
-Fracture Fixation,Orthopedic Procedures,3,0.012303143978028066
-Fracture Fixation,Orthopedics,7,0.039434272975621555
-Fracture Fixation,Osteotomy,10,0.04453647159849631
-Fracture Fixation,Pain,1,0.00818326221541089
-Fracture Fixation,Pediatrics,3,0.02432761206162721
-Fracture Fixation,Postoperative Complications,22,0.09409703725075297
-Fracture Fixation,Postoperative Period,3,0.024549786646232672
-Fracture Fixation,Radiography,44,0.12558517875132433
-Fracture Fixation,Radius Fractures,16,0.13215019558566052
-Fracture Fixation,"Range of Motion, Articular",11,0.046872635697113516
-Fracture Fixation,Recovery of Function,3,0.025378204068346722
-Fracture Fixation,Recurrence,1,0.007169610196739293
-Fracture Fixation,Reoperation,9,0.06117214120990959
-Fracture Fixation,Scoliosis,2,0.0075149213647204526
-Fracture Fixation,Severity of Illness Index,3,0.0176032574516783
-Fracture Fixation,Slipped Capital Femoral Epiphyses,3,0.024663181183349505
-Fracture Fixation,Spinal Fusion,1,0.004916275872407712
-Fracture Fixation,Spine,2,0.016755332185712266
-Fracture Fixation,Thoracic Vertebrae,1,0.007272775357351403
-Fracture Fixation,Tibia,5,0.025949265844673823
-Fracture Fixation,Tibial Fractures,11,0.08242533585625407
-Fracture Fixation,"Tomography, X-Ray Computed",4,0.025543075805554157
-"Fracture Fixation, Internal","Fracture Fixation, Intramedullary",14,0.07275304578557178
-"Fracture Fixation, Internal",Fracture Healing,45,0.27549872998779423
-"Fracture Fixation, Internal","Fractures, Bone",31,0.14311418842742762
-"Fracture Fixation, Internal",Growth Plate,12,0.07193241527954039
-"Fracture Fixation, Internal",Hip Dislocation,2,0.009968895725584537
-"Fracture Fixation, Internal",Hip Joint,1,0.004161972643194007
-"Fracture Fixation, Internal",Humeral Fractures,82,0.334040625864349
-"Fracture Fixation, Internal",Humerus,15,0.09698636252097595
-"Fracture Fixation, Internal",Incidence,4,0.018839442097022485
-"Fracture Fixation, Internal",Infant,24,0.05699281846682459
-"Fracture Fixation, Internal","Infant, Newborn",5,0.023918243661746996
-"Fracture Fixation, Internal",Joint Instability,4,0.02245207736931836
-"Fracture Fixation, Internal",Knee Joint,2,0.008408112697716678
-"Fracture Fixation, Internal",Lumbar Vertebrae,2,0.013254046208125734
-"Fracture Fixation, Internal",Magnetic Resonance Imaging,2,0.0077174647044970564
-"Fracture Fixation, Internal",Orthopedic Procedures,3,0.009495382674006693
-"Fracture Fixation, Internal",Orthopedics,4,0.017391304347826087
-"Fracture Fixation, Internal",Osteotomy,12,0.041247099915239734
-"Fracture Fixation, Internal",Pain,3,0.018947158481401525
-"Fracture Fixation, Internal",Pediatrics,5,0.03129281242833396
-"Fracture Fixation, Internal",Postoperative Complications,42,0.13864331200381333
-"Fracture Fixation, Internal",Postoperative Period,4,0.025262877975202037
-"Fracture Fixation, Internal",Radiography,72,0.1586041597913043
-"Fracture Fixation, Internal",Radius Fractures,19,0.12111496112122304
-"Fracture Fixation, Internal","Range of Motion, Articular",59,0.1940327625865136
-"Fracture Fixation, Internal",Recovery of Function,17,0.11099027245533793
-"Fracture Fixation, Internal",Recurrence,3,0.01660019403895771
-"Fracture Fixation, Internal",Reoperation,15,0.07868624079798893
-"Fracture Fixation, Internal",Scoliosis,1,0.002899952006191443
-"Fracture Fixation, Internal",Severity of Illness Index,2,0.009057287368239884
-"Fracture Fixation, Internal",Slipped Capital Femoral Epiphyses,1,0.0063448915635573415
-"Fracture Fixation, Internal",Spinal Fusion,1,0.003794308253472902
-"Fracture Fixation, Internal",Tibia,10,0.040054511228145746
-"Fracture Fixation, Internal",Tibial Fractures,26,0.15036188231122247
-"Fracture Fixation, Internal","Tomography, X-Ray Computed",13,0.06406973368788141
-"Fracture Fixation, Intramedullary",Fracture Healing,34,0.24879232829262
-"Fracture Fixation, Intramedullary","Fractures, Bone",12,0.06621451835231021
-"Fracture Fixation, Intramedullary",Gait,1,0.007317421420371176
-"Fracture Fixation, Intramedullary",Growth Plate,4,0.028658560226876385
-"Fracture Fixation, Intramedullary",Humeral Fractures,28,0.13633094580445146
-"Fracture Fixation, Intramedullary",Humerus,14,0.1081928168536576
-"Fracture Fixation, Intramedullary",Incidence,8,0.045034880356520035
-"Fracture Fixation, Intramedullary",Infant,21,0.05960451626338151
-"Fracture Fixation, Intramedullary","Infant, Newborn",2,0.011435107643820415
-"Fracture Fixation, Intramedullary",Joint Instability,3,0.020126523908098944
-"Fracture Fixation, Intramedullary",Magnetic Resonance Imaging,1,0.0046120673031716415
-"Fracture Fixation, Intramedullary",Observer Variation,1,0.00796111732250504
-"Fracture Fixation, Intramedullary",Orthopedics,1,0.005196646127540842
-"Fracture Fixation, Intramedullary",Osteotomy,5,0.020541547446153652
-"Fracture Fixation, Intramedullary",Pain,2,0.015097457255042605
-"Fracture Fixation, Intramedullary",Pediatrics,1,0.0074804129361759255
-"Fracture Fixation, Intramedullary",Postoperative Complications,37,0.14598301811889985
-"Fracture Fixation, Intramedullary",Postoperative Period,2,0.015097457255042605
-"Fracture Fixation, Intramedullary",Quality of Life,1,0.007413919057393963
-"Fracture Fixation, Intramedullary",Radiography,53,0.13954327993231336
-"Fracture Fixation, Intramedullary",Radius Fractures,16,0.12190321393727038
-"Fracture Fixation, Intramedullary","Range of Motion, Articular",15,0.05896106160803116
-"Fracture Fixation, Intramedullary",Recovery of Function,5,0.039017279116599704
-"Fracture Fixation, Intramedullary",Recurrence,4,0.026454702447819358
-"Fracture Fixation, Intramedullary",Reoperation,14,0.08777817641854943
-"Fracture Fixation, Intramedullary",Severity of Illness Index,1,0.005412764492741664
-"Fracture Fixation, Intramedullary",Slipped Capital Femoral Epiphyses,3,0.022750787759664506
-"Fracture Fixation, Intramedullary",Tibia,13,0.062236587078621154
-"Fracture Fixation, Intramedullary",Tibial Fractures,27,0.18662900901065743
-Fracture Healing,"Fractures, Bone",23,0.14951465315404883
-Fracture Healing,Gait,1,0.008620689655172414
-Fracture Healing,Growth Plate,6,0.05064418313919596
-Fracture Healing,Hip Dislocation,1,0.007018624063435964
-Fracture Healing,Humeral Fractures,21,0.1204591112079913
-Fracture Healing,Humerus,1,0.009104463009115372
-Fracture Healing,Incidence,2,0.013263952726932276
-Fracture Healing,Infant,8,0.026750616995467172
-Fracture Healing,"Infant, Newborn",1,0.006735877880179904
-Fracture Healing,Joint Instability,1,0.00790371846773349
-Fracture Healing,Knee Joint,1,0.005919751167305488
-Fracture Healing,Kyphosis,1,0.008773280079294956
-Fracture Healing,Lumbar Vertebrae,1,0.009331541849264238
-Fracture Healing,Observer Variation,2,0.018758061837103223
-Fracture Healing,Orthopedic Procedures,1,0.0044568307371148025
-Fracture Healing,Orthopedics,1,0.0061221939997287604
-Fracture Healing,Osteotomy,6,0.02904011597483874
-Fracture Healing,Pain,3,0.02667958139235166
-Fracture Healing,Pediatrics,1,0.008812710750235653
-Fracture Healing,Postoperative Complications,22,0.102260341415059
-Fracture Healing,Postoperative Period,1,0.008893193797450552
-Fracture Healing,Radiography,57,0.17680390636357193
-Fracture Healing,Radius Fractures,12,0.10771107555685819
-Fracture Healing,"Range of Motion, Articular",20,0.09261641675163669
-Fracture Healing,Recovery of Function,8,0.07354631313529221
-Fracture Healing,Recurrence,2,0.015583206612078142
-Fracture Healing,Reoperation,4,0.029546255784845828
-Fracture Healing,Severity of Illness Index,3,0.019130412280981775
-Fracture Healing,Spinal Fusion,1,0.005342782981182618
-Fracture Healing,Thoracic Vertebrae,1,0.00790371846773349
-Fracture Healing,Tibia,7,0.03948065961678657
-Fracture Healing,Tibial Fractures,29,0.2361550989693654
-Fracture Healing,"Tomography, X-Ray Computed",5,0.03469880307849171
-"Fractures, Bone",Growth Plate,3,0.019094728418563772
-"Fractures, Bone",Hip Dislocation,2,0.010585122480499264
-"Fractures, Bone",Hip Joint,2,0.008838489518078013
-"Fractures, Bone",Humeral Fractures,4,0.017301918499833594
-"Fractures, Bone",Humerus,3,0.020596313864290866
-"Fractures, Bone",Incidence,22,0.11002200660220077
-"Fractures, Bone",Infant,41,0.10338120357916997
-"Fractures, Bone","Infant, Newborn",12,0.06095219666786236
-"Fractures, Bone",Joint Instability,4,0.02383995132840505
-"Fractures, Bone",Knee Joint,1,0.004463929866713168
-"Fractures, Bone",Lumbar Vertebrae,2,0.01407334436402497
-"Fractures, Bone",Magnetic Resonance Imaging,4,0.01638903874305324
-"Fractures, Bone",Observer Variation,3,0.021217447349500165
-"Fractures, Bone",Orthopedic Procedures,15,0.050411696225099174
-"Fractures, Bone",Orthopedics,10,0.04616586723465407
-"Fractures, Bone",Osteotomy,3,0.010949196796383447
-"Fractures, Bone",Pain,4,0.026824501423074208
-"Fractures, Bone",Pediatrics,6,0.039872611141445
-"Fractures, Bone",Postoperative Complications,12,0.042061011686753615
-"Fractures, Bone",Postoperative Period,1,0.006706125355768552
-"Fractures, Bone",Quality of Life,5,0.03293181741567715
-"Fractures, Bone",Radiography,44,0.10291616342770396
-"Fractures, Bone",Radius Fractures,6,0.04061105556341415
-"Fractures, Bone","Range of Motion, Articular",12,0.04190377370950561
-"Fractures, Bone",Recovery of Function,7,0.04852693596378267
-"Fractures, Bone",Recurrence,4,0.023501778858208543
-"Fractures, Bone",Reoperation,6,0.03342009062204059
-"Fractures, Bone",Scoliosis,4,0.012316849536032666
-"Fractures, Bone",Severity of Illness Index,3,0.014425744652115382
-"Fractures, Bone",Spinal Fusion,1,0.0040288532147751905
-"Fractures, Bone",Spine,1,0.006865437954763622
-"Fractures, Bone",Tibia,5,0.021265239346336683
-"Fractures, Bone",Tibial Fractures,6,0.036843806309180605
-"Fractures, Bone","Tomography, X-Ray Computed",9,0.047097831351787384
-Gait,Hip Dislocation,2,0.014037248126871928
-Gait,"Hip Dislocation, Congenital",3,0.020049964389067098
-Gait,Hip Joint,17,0.0996283794179026
-Gait,Infant,11,0.03678209836876736
-Gait,Joint Instability,2,0.01580743693546698
-Gait,Knee Joint,28,0.16575303268455369
-Gait,Legg-Calve-Perthes Disease,4,0.03659421070489376
-Gait,Magnetic Resonance Imaging,2,0.010866997704607785
-Gait,Observer Variation,1,0.009379030918551612
-Gait,Orthopedic Procedures,26,0.11587759916498487
-Gait,Orthopedics,2,0.012244387999457521
-Gait,Osteotomy,17,0.08228032859537643
-Gait,Pain,3,0.02667958139235166
-Gait,Postoperative Period,8,0.07114555037960442
-Gait,Quality of Life,2,0.0174687479784702
-Gait,Radiography,14,0.043425520861228195
-Gait,"Range of Motion, Articular",42,0.19449447517843707
-Gait,Recovery of Function,6,0.05515973485146916
-Gait,Recurrence,4,0.031166413224156284
-Gait,Reoperation,1,0.007386563946211457
-Gait,Scoliosis,2,0.008166871635031051
-Gait,Severity of Illness Index,8,0.05101443274928473
-Gait,Slipped Capital Femoral Epiphyses,1,0.00893427112364829
-Gait,Tibia,10,0.0564009423096951
-Gait,"Tomography, X-Ray Computed",1,0.0069397606156983436
-Growth Plate,"Hip Dislocation, Congenital",2,0.01308755910452172
-Growth Plate,Hip Joint,7,0.04016691656076929
-Growth Plate,Humeral Fractures,3,0.016849147178596785
-Growth Plate,Humerus,4,0.03565747911603346
-Growth Plate,Incidence,1,0.006493506493506494
-Growth Plate,Infant,10,0.03274010936661908
-Growth Plate,Joint Instability,3,0.023216087202511327
-Growth Plate,Knee Joint,17,0.09853458292797047
-Growth Plate,Legg-Calve-Perthes Disease,2,0.01791507778480533
-Growth Plate,Lumbar Vertebrae,1,0.009136707411447382
-Growth Plate,Magnetic Resonance Imaging,18,0.09576093861501592
-Growth Plate,Observer Variation,1,0.009183204950474644
-Growth Plate,Orthopedic Procedures,10,0.04363776006702903
-Growth Plate,Osteotomy,11,0.05212860351426869
-Growth Plate,Pain,1,0.00870751168382865
-Growth Plate,Postoperative Complications,10,0.04551147039288717
-Growth Plate,Postoperative Period,4,0.0348300467353146
-Growth Plate,Radiography,53,0.16096415706089195
-Growth Plate,Radius Fractures,6,0.05273108122067256
-Growth Plate,"Range of Motion, Articular",3,0.013602400037831358
-Growth Plate,Recovery of Function,2,0.0180026825995759
-Growth Plate,Recurrence,3,0.02288676431718243
-Growth Plate,Reoperation,2,0.014464677894104182
-Growth Plate,Scoliosis,2,0.007996354493337136
-Growth Plate,Slipped Capital Femoral Epiphyses,13,0.11372050756765356
-Growth Plate,Spinal Fusion,1,0.005231230342258509
-Growth Plate,Spine,1,0.008914369779008365
-Growth Plate,Thoracic Vertebrae,1,0.007738695734170443
-Growth Plate,Tibia,26,0.143580683818186
-Growth Plate,Tibial Fractures,9,0.07175929248875693
-Growth Plate,"Tomography, X-Ray Computed",6,0.04076918687737832
-Hip Dislocation,"Hip Dislocation, Congenital",31,0.16868016415519238
-Hip Dislocation,Hip Joint,42,0.20039801034391733
-Hip Dislocation,Humerus,1,0.0074124931666110115
-Hip Dislocation,Incidence,15,0.08099238707340584
-Hip Dislocation,Infant,42,0.11434128721109227
-Hip Dislocation,"Infant, Newborn",9,0.04935676473963736
-Hip Dislocation,Joint Instability,8,0.05147915616702295
-Hip Dislocation,Knee Joint,2,0.009639253854237598
-Hip Dislocation,Legg-Calve-Perthes Disease,6,0.04469033536343152
-Hip Dislocation,Lumbar Vertebrae,2,0.015194743527951724
-Hip Dislocation,Magnetic Resonance Imaging,10,0.04423739552038088
-Hip Dislocation,Observer Variation,5,0.038180177416060626
-Hip Dislocation,Orthopedic Procedures,16,0.058057200914372796
-Hip Dislocation,Orthopedics,5,0.024922239313961342
-Hip Dislocation,Osteotomy,63,0.2482547779653167
-Hip Dislocation,Pain,5,0.03620243071279983
-Hip Dislocation,Pediatrics,2,0.014349920066683506
-Hip Dislocation,Postoperative Complications,14,0.05298129428260175
-Hip Dislocation,Postoperative Period,7,0.050683402997919756
-Hip Dislocation,Quality of Life,6,0.042667088072086676
-Hip Dislocation,Radiography,56,0.1414213562373095
-Hip Dislocation,"Range of Motion, Articular",12,0.04524277086524467
-Hip Dislocation,Recurrence,7,0.04440530357868858
-Hip Dislocation,Reoperation,6,0.036083086759455825
-Hip Dislocation,Scoliosis,13,0.04321943214258865
-Hip Dislocation,Severity of Illness Index,12,0.062300895798139806
-Hip Dislocation,Slipped Capital Femoral Epiphyses,7,0.05091750772173156
-Hip Dislocation,Spinal Fusion,3,0.013049646848710671
-Hip Dislocation,Thoracic Vertebrae,1,0.006434894520877869
-Hip Dislocation,Tibia,1,0.004591941326385359
-Hip Dislocation,"Tomography, X-Ray Computed",12,0.06780093862574119
-"Hip Dislocation, Congenital",Hip Joint,42,0.1908243427163721
-"Hip Dislocation, Congenital",Incidence,14,0.07198157507486945
-"Hip Dislocation, Congenital",Infant,121,0.3136747256282861
-"Hip Dislocation, Congenital","Infant, Newborn",35,0.18277323106815002
-"Hip Dislocation, Congenital",Joint Instability,12,0.07352974305214054
-"Hip Dislocation, Congenital",Knee Joint,1,0.004589377603735718
-"Hip Dislocation, Congenital",Legg-Calve-Perthes Disease,3,0.021277666022894996
-"Hip Dislocation, Congenital",Magnetic Resonance Imaging,19,0.08003565817559763
-"Hip Dislocation, Congenital",Observer Variation,6,0.04362742273365323
-"Hip Dislocation, Congenital",Orthopedic Procedures,24,0.08292542814240934
-"Hip Dislocation, Congenital",Orthopedics,5,0.0237316225243209
-"Hip Dislocation, Congenital",Osteotomy,48,0.1801103513957009
-"Hip Dislocation, Congenital",Pain,4,0.027578337863331855
-"Hip Dislocation, Congenital",Pediatrics,2,0.013664377505834227
-"Hip Dislocation, Congenital",Postoperative Complications,16,0.05765737688221819
-"Hip Dislocation, Congenital",Postoperative Period,8,0.05515667572666371
-"Hip Dislocation, Congenital",Quality of Life,2,0.01354291396241006
-"Hip Dislocation, Congenital",Radiography,39,0.09378469010294485
-"Hip Dislocation, Congenital","Range of Motion, Articular",12,0.04308137589894886
-"Hip Dislocation, Congenital",Recovery of Function,3,0.021381713909991905
-"Hip Dislocation, Congenital",Recurrence,4,0.024162238377465617
-"Hip Dislocation, Congenital",Reoperation,6,0.034359279826352736
-"Hip Dislocation, Congenital",Scoliosis,4,0.01266298420832317
-"Hip Dislocation, Congenital",Severity of Illness Index,10,0.04943714873099483
-"Hip Dislocation, Congenital",Slipped Capital Femoral Epiphyses,2,0.013852860582056379
-"Hip Dislocation, Congenital","Tomography, X-Ray Computed",11,0.05918171076676704
-Hip Joint,Incidence,5,0.02254265725349297
-Hip Joint,Infant,57,0.1295718936571549
-Hip Joint,"Infant, Newborn",11,0.05037082035148035
-Hip Joint,Joint Instability,18,0.0967155044067675
-Hip Joint,Knee Joint,20,0.08048697056621464
-Hip Joint,Legg-Calve-Perthes Disease,31,0.19279964093156707
-Hip Joint,Lumbar Vertebrae,1,0.006343742438932586
-Hip Joint,Magnetic Resonance Imaging,31,0.11450736141563281
-Hip Joint,Observer Variation,8,0.05100821059170877
-Hip Joint,Orthopedic Procedures,26,0.07877558236557591
-Hip Joint,Orthopedics,4,0.016647890572776027
-Hip Joint,Osteotomy,54,0.1776777270093587
-Hip Joint,Pain,12,0.0725489508445861
-Hip Joint,Postoperative Complications,15,0.0473988658914239
-Hip Joint,Postoperative Period,11,0.06650320494087059
-Hip Joint,Quality of Life,2,0.011875554940020636
-Hip Joint,Radiography,62,0.13073769504656998
-Hip Joint,"Range of Motion, Articular",44,0.1385169081975675
-Hip Joint,Recovery of Function,2,0.012499511747358366
-Hip Joint,Recurrence,9,0.04767179188867941
-Hip Joint,Reoperation,8,0.040172104409232745
-Hip Joint,Scoliosis,2,0.0055519796215184065
-Hip Joint,Severity of Illness Index,20,0.0867012191707704
-Hip Joint,Slipped Capital Femoral Epiphyses,29,0.17613645829409255
-Hip Joint,Spine,1,0.006189370342819709
-Hip Joint,Thoracic Vertebrae,1,0.00537308357815375
-Hip Joint,Tibia,7,0.026839630574856017
-Hip Joint,"Tomography, X-Ray Computed",19,0.08963760097254277
-Humeral Fractures,Humerus,67,0.40588919227584974
-Humeral Fractures,Incidence,14,0.06178020632152155
-Humeral Fractures,Infant,50,0.11124798914123987
-Humeral Fractures,"Infant, Newborn",8,0.03585605793052823
-Humeral Fractures,Joint Instability,9,0.047331723692536326
-Humeral Fractures,Magnetic Resonance Imaging,3,0.01084623933282678
-Humeral Fractures,Observer Variation,11,0.06864817588051013
-Humeral Fractures,Orthopedic Procedures,13,0.03855208243100654
-Humeral Fractures,Orthopedics,12,0.04888399402892912
-Humeral Fractures,Osteotomy,17,0.054748769966193316
-Humeral Fractures,Pain,3,0.017752411656341782
-Humeral Fractures,Pediatrics,6,0.035183506085586756
-Humeral Fractures,Postoperative Complications,43,0.13299378986007476
-Humeral Fractures,Postoperative Period,14,0.08284458772959498
-Humeral Fractures,Radiography,83,0.17130634217111748
-Humeral Fractures,Radius Fractures,8,0.04778014380142757
-Humeral Fractures,"Range of Motion, Articular",63,0.19412294766597665
-Humeral Fractures,Recovery of Function,12,0.07340582339261588
-Humeral Fractures,Recurrence,1,0.005184479745674415
-Humeral Fractures,Reoperation,17,0.08355447836684211
-Humeral Fractures,Severity of Illness Index,2,0.008486163981190563
-Humeral Fractures,Tibial Fractures,2,0.01083696507774666
-Humeral Fractures,"Tomography, X-Ray Computed",5,0.023088347121080096
-Humerus,Infant,16,0.05650360067424857
-Humerus,"Infant, Newborn",4,0.02845551966122361
-Humerus,Joint Instability,4,0.033389028164708894
-Humerus,Magnetic Resonance Imaging,6,0.03443048616036665
-Humerus,Observer Variation,6,0.05943216388127455
-Humerus,Orthopedic Procedures,1,0.004706937867738213
-Humerus,Orthopedics,3,0.01939727250419519
-Humerus,Osteotomy,12,0.061339561508214804
-Humerus,Pain,2,0.018784518919133613
-Humerus,Postoperative Complications,9,0.044181391705649165
-Humerus,Postoperative Period,7,0.06574581621696765
-Humerus,Radiography,34,0.11138026390170383
-Humerus,"Range of Motion, Articular",15,0.07336037841063178
-Humerus,Recovery of Function,2,0.019418390934515434
-Humerus,Recurrence,1,0.008228850233457916
-Humerus,Reoperation,4,0.031204323970714827
-Humerus,Tibia,2,0.011913206796158564
-Humerus,"Tomography, X-Ray Computed",4,0.029316816331431954
-Incidence,Infant,58,0.1492013555421641
-Incidence,"Infant, Newborn",21,0.10882143751650175
-Incidence,Joint Instability,3,0.018241211373401754
-Incidence,Knee Joint,8,0.03643295503219076
-Incidence,Kyphosis,3,0.020248096768351456
-Incidence,Legg-Calve-Perthes Disease,1,0.007038066272602094
-Incidence,Lumbar Vertebrae,3,0.0215365246126974
-Incidence,Magnetic Resonance Imaging,13,0.05434053262677491
-Incidence,Observer Variation,1,0.007215375318230076
-Incidence,Orthopedic Procedures,27,0.09257439099934016
-Incidence,Orthopedics,4,0.018839442097022485
-Incidence,Osteotomy,13,0.04840513183467807
-Incidence,Pain,3,0.02052484896902467
-Incidence,Pediatrics,2,0.013559399939321416
-Incidence,Postoperative Complications,33,0.11800474109012889
-Incidence,Postoperative Period,6,0.04104969793804934
-Incidence,Quality of Life,1,0.006719434774168552
-Incidence,Radiography,34,0.08113287700912883
-Incidence,Radius Fractures,7,0.04833682445228318
-Incidence,"Range of Motion, Articular",3,0.010687600029724638
-Incidence,Recovery of Function,3,0.021217447349500165
-Incidence,Recurrence,2,0.01198830511852413
-Incidence,Reoperation,8,0.04546041623861315
-Incidence,Scoliosis,19,0.05968707461098076
-Incidence,Severity of Illness Index,12,0.058868813120866725
-Incidence,Slipped Capital Femoral Epiphyses,3,0.020619652471058063
-Incidence,Spinal Fusion,10,0.04110252411774543
-Incidence,Spine,7,0.049029033784546004
-Incidence,Thoracic Vertebrae,2,0.012160807582267837
-Incidence,Tibia,2,0.008677953417582672
-Incidence,Tibial Fractures,8,0.05011760110325881
-Incidence,"Tomography, X-Ray Computed",6,0.03203293254651154
-Infant,"Infant, Newborn",150,0.3919108342295269
-Infant,Joint Instability,19,0.05824878470462845
-Infant,Knee Joint,31,0.07118146978518394
-Infant,Kyphosis,14,0.047642203004621776
-Infant,Legg-Calve-Perthes Disease,7,0.024840037013507708
-Infant,Lumbar Vertebrae,10,0.03619555278809195
-Infant,Magnetic Resonance Imaging,76,0.16017509031110766
-Infant,Observer Variation,18,0.0654835594755037
-Infant,Orthopedic Procedures,80,0.13829864759213312
-Infant,Orthopedics,8,0.018997606155608193
-Infant,Osteotomy,53,0.09950038730486016
-Infant,Pain,16,0.05519243370495884
-Infant,Pediatrics,5,0.017091545122925784
-Infant,Postoperative Complications,51,0.09195101747187523
-Infant,Postoperative Period,14,0.048293379491838984
-Infant,Quality of Life,7,0.023715464168041687
-Infant,Radiography,167,0.20092560157657524
-Infant,Radius Fractures,11,0.03829778063986821
-Infant,"Range of Motion, Articular",70,0.12573547431979185
-Infant,Recovery of Function,14,0.04992300982306404
-Infant,Recurrence,51,0.15413412980923533
-Infant,Reoperation,38,0.10887492381373372
-Infant,Scoliosis,57,0.09028225439481233
-Infant,Severity of Illness Index,46,0.11377915712441598
-Infant,Spinal Fusion,21,0.043519974701342765
-Infant,Spine,14,0.0494406505899675
-Infant,Thoracic Vertebrae,17,0.05211733368308861
-Infant,Tibia,32,0.07000646427422832
-Infant,Tibial Fractures,13,0.04106241492636489
-Infant,"Tomography, X-Ray Computed",19,0.05114461296359818
-"Infant, Newborn",Joint Instability,5,0.03087831979082574
-"Infant, Newborn",Knee Joint,7,0.032378273406546025
-"Infant, Newborn",Kyphosis,1,0.006855106213838521
-"Infant, Newborn",Legg-Calve-Perthes Disease,1,0.00714832989846236
-"Infant, Newborn",Lumbar Vertebrae,1,0.007291310654330118
-"Infant, Newborn",Magnetic Resonance Imaging,10,0.04245528628821136
-"Infant, Newborn",Observer Variation,1,0.007328416800608244
-"Infant, Newborn",Orthopedic Procedures,10,0.0348239743902915
-"Infant, Newborn",Orthopedics,4,0.019134594929397595
-"Infant, Newborn",Osteotomy,3,0.011345419140300968
-"Infant, Newborn",Pain,5,0.03474401108295217
-"Infant, Newborn",Pediatrics,5,0.03442957917602287
-"Infant, Newborn",Postoperative Complications,8,0.029055391972309653
-"Infant, Newborn",Postoperative Period,7,0.04864161551613304
-"Infant, Newborn",Quality of Life,2,0.01364941295990332
-"Infant, Newborn",Radiography,29,0.07028573529860924
-"Infant, Newborn",Radius Fractures,2,0.014026887258347326
-"Infant, Newborn","Range of Motion, Articular",17,0.06151189327177289
-"Infant, Newborn",Recovery of Function,3,0.02154985579603078
-"Infant, Newborn",Recurrence,20,0.12176122899586163
-"Infant, Newborn",Reoperation,6,0.034629474916290814
-"Infant, Newborn",Scoliosis,10,0.03190640899807112
-"Infant, Newborn",Severity of Illness Index,21,0.10463441818881594
-"Infant, Newborn",Spinal Fusion,2,0.008349293418759516
-"Infant, Newborn",Spine,2,0.014227759830611805
-"Infant, Newborn",Thoracic Vertebrae,1,0.0061756639581651476
-"Infant, Newborn",Tibia,6,0.026441726236872395
-"Infant, Newborn","Tomography, X-Ray Computed",4,0.021689856331612127
-Joint Instability,Knee Joint,22,0.11940309498806996
-Joint Instability,Legg-Calve-Perthes Disease,1,0.008387679829851582
-Joint Instability,Lumbar Vertebrae,1,0.008555450038989089
-Joint Instability,Magnetic Resonance Imaging,29,0.1444664593313931
-Joint Instability,Observer Variation,3,0.025796968518379114
-Joint Instability,Orthopedic Procedures,15,0.06129243160382395
-Joint Instability,Osteotomy,21,0.09318710977979482
-Joint Instability,Pain,4,0.03261423522507588
-Joint Instability,Pediatrics,1,0.008079769426061994
-Joint Instability,Postoperative Complications,15,0.06392419505402475
-Joint Instability,Postoperative Period,6,0.04892135283761382
-Joint Instability,Quality of Life,4,0.03203179131330314
-Joint Instability,Radiography,24,0.0682523632789935
-Joint Instability,Radius Fractures,1,0.008229407498229046
-Joint Instability,"Range of Motion, Articular",32,0.13586181389671137
-Joint Instability,Recovery of Function,6,0.05057217374241736
-Joint Instability,Recurrence,22,0.1571588945830319
-Joint Instability,Reoperation,5,0.03386116668736419
-Joint Instability,Scoliosis,2,0.0074876438831868305
-Joint Instability,Severity of Illness Index,9,0.052618084708511814
-Joint Instability,Slipped Capital Femoral Epiphyses,3,0.024573659359149524
-Joint Instability,Spinal Fusion,7,0.03428901624418177
-Joint Instability,Thoracic Vertebrae,2,0.014492753623188406
-Joint Instability,Tibia,14,0.07239421229930702
-Joint Instability,Tibial Fractures,1,0.007466013667894412
-Joint Instability,"Tomography, X-Ray Computed",10,0.06362590040233565
-Knee Joint,Magnetic Resonance Imaging,52,0.1940190457984253
-Knee Joint,Observer Variation,3,0.01932149217144498
-Knee Joint,Orthopedic Procedures,24,0.07345118782051505
-Knee Joint,Orthopedics,4,0.016816225395433357
-Knee Joint,Osteotomy,18,0.05982477063337695
-Knee Joint,Pain,10,0.06106877346169693
-Knee Joint,Pediatrics,1,0.006051610351096643
-Knee Joint,Postoperative Complications,26,0.08298877358136061
-Knee Joint,Postoperative Period,10,0.06106877346169693
-Knee Joint,Quality of Life,4,0.02399126876696413
-Knee Joint,Radiography,45,0.09584974358310895
-Knee Joint,"Range of Motion, Articular",60,0.19079661712964918
-Knee Joint,Recovery of Function,10,0.06312950158988084
-Knee Joint,Recurrence,16,0.0856067987338929
-Knee Joint,Reoperation,10,0.05072287982983581
-Knee Joint,Severity of Illness Index,12,0.05254673812015898
-Knee Joint,Slipped Capital Femoral Epiphyses,1,0.0061350847819359195
-Knee Joint,Spine,1,0.006251954041004442
-Knee Joint,Tibia,61,0.23625316538743255
-Knee Joint,Tibial Fractures,10,0.05591917691156176
-Knee Joint,"Tomography, X-Ray Computed",7,0.03335830467654795
-Kyphosis,Lumbar Vertebrae,22,0.20892772350933625
-Kyphosis,Magnetic Resonance Imaging,2,0.01105934888009522
-Kyphosis,Observer Variation,1,0.009545044354015157
-Kyphosis,Orthopedic Procedures,11,0.04989290703578912
-Kyphosis,Osteotomy,6,0.029554140233966273
-Kyphosis,Pain,5,0.045253038390999784
-Kyphosis,Postoperative Complications,15,0.07095709055705592
-Kyphosis,Postoperative Period,9,0.08145546910379961
-Kyphosis,Quality of Life,7,0.06222283677179307
-Kyphosis,Radiography,33,0.10417198115694673
-Kyphosis,Reoperation,6,0.04510385844931978
-Kyphosis,Scoliosis,98,0.4072600336513162
-Kyphosis,Severity of Illness Index,7,0.04542773651947694
-Kyphosis,Spinal Fusion,64,0.34799058263228455
-Kyphosis,Spine,17,0.157515479790484
-Kyphosis,Thoracic Vertebrae,43,0.3458755804971854
-Kyphosis,"Tomography, X-Ray Computed",4,0.02825039109405883
-Legg-Calve-Perthes Disease,Magnetic Resonance Imaging,10,0.057662034541142056
-Legg-Calve-Perthes Disease,Observer Variation,5,0.049766643877972694
-Legg-Calve-Perthes Disease,Orthopedic Procedures,12,0.056756782668369074
-Legg-Calve-Perthes Disease,Orthopedics,3,0.01949120657660102
-Legg-Calve-Perthes Disease,Osteotomy,29,0.1489551338900383
-Legg-Calve-Perthes Disease,Pain,3,0.028313228466712304
-Legg-Calve-Perthes Disease,Postoperative Complications,1,0.004932816269746103
-Legg-Calve-Perthes Disease,Postoperative Period,3,0.028313228466712304
-Legg-Calve-Perthes Disease,Quality of Life,3,0.027807594425954908
-Legg-Calve-Perthes Disease,Radiography,28,0.09216911430120157
-Legg-Calve-Perthes Disease,"Range of Motion, Articular",15,0.0737156365581808
-Legg-Calve-Perthes Disease,Recurrence,1,0.008268699620194078
-Legg-Calve-Perthes Disease,Scoliosis,1,0.004333473210476125
-Legg-Calve-Perthes Disease,Severity of Illness Index,15,0.10150903899285149
-Legg-Calve-Perthes Disease,Slipped Capital Femoral Epiphyses,7,0.066369347798667
-Legg-Calve-Perthes Disease,"Tomography, X-Ray Computed",3,0.022094090412477792
-Lumbar Vertebrae,Magnetic Resonance Imaging,15,0.08822308415507318
-Lumbar Vertebrae,Observer Variation,5,0.05076207532276439
-Lumbar Vertebrae,Orthopedic Procedures,9,0.043419023050166816
-Lumbar Vertebrae,Orthopedics,3,0.019881069312188603
-Lumbar Vertebrae,Osteotomy,1,0.005239121778849429
-Lumbar Vertebrae,Pediatrics,1,0.009539396783869041
-Lumbar Vertebrae,Postoperative Complications,11,0.055346306015210976
-Lumbar Vertebrae,Postoperative Period,3,0.02887954911289539
-Lumbar Vertebrae,Quality of Life,1,0.009454600463289994
-Lumbar Vertebrae,Radiography,33,0.11080065755348979
-Lumbar Vertebrae,"Range of Motion, Articular",6,0.03007603811586847
-Lumbar Vertebrae,Recovery of Function,1,0.009951357233775535
-Lumbar Vertebrae,Recurrence,1,0.008434089989487624
-Lumbar Vertebrae,Reoperation,5,0.03997825774007639
-Lumbar Vertebrae,Scoliosis,56,0.24752847042066956
-Lumbar Vertebrae,Severity of Illness Index,6,0.04141576832812911
-Lumbar Vertebrae,Spinal Fusion,46,0.26603376630364034
-Lumbar Vertebrae,Spine,2,0.01971041319963609
-Lumbar Vertebrae,Thoracic Vertebrae,56,0.47910520218338903
-Lumbar Vertebrae,"Tomography, X-Ray Computed",14,0.1051680745734461
-Magnetic Resonance Imaging,Observer Variation,8,0.04729176506299246
-Magnetic Resonance Imaging,Orthopedic Procedures,19,0.05337247106783729
-Magnetic Resonance Imaging,Orthopedics,5,0.019293661761242642
-Magnetic Resonance Imaging,Osteotomy,11,0.033556553563732376
-Magnetic Resonance Imaging,Pain,8,0.04484203489475668
-Magnetic Resonance Imaging,Pediatrics,5,0.027772635173313128
-Magnetic Resonance Imaging,Postoperative Complications,9,0.026367237791562914
-Magnetic Resonance Imaging,Postoperative Period,6,0.033631526171067516
-Magnetic Resonance Imaging,Quality of Life,3,0.016515457444043456
-Magnetic Resonance Imaging,Radiography,52,0.10166182765210134
-Magnetic Resonance Imaging,"Range of Motion, Articular",24,0.07004978222213278
-Magnetic Resonance Imaging,Recovery of Function,5,0.028972001080854987
-Magnetic Resonance Imaging,Recurrence,10,0.04910937444032579
-Magnetic Resonance Imaging,Reoperation,5,0.023278234300041372
-Magnetic Resonance Imaging,Scoliosis,17,0.04375344202867248
-Magnetic Resonance Imaging,Severity of Illness Index,12,0.04823051395218605
-Magnetic Resonance Imaging,Slipped Capital Femoral Epiphyses,4,0.022524579279982866
-Magnetic Resonance Imaging,Spinal Fusion,10,0.03367480602778284
-Magnetic Resonance Imaging,Spine,3,0.017215243080183323
-Magnetic Resonance Imaging,Thoracic Vertebrae,10,0.04981602045910107
-Magnetic Resonance Imaging,Tibia,24,0.08531692035791046
-Magnetic Resonance Imaging,Tibial Fractures,11,0.0564585322054934
-Magnetic Resonance Imaging,"Tomography, X-Ray Computed",43,0.18808342052721558
-Observer Variation,Orthopedic Procedures,4,0.019395549522918016
-Observer Variation,Orthopedics,11,0.07326823493316752
-Observer Variation,Osteotomy,4,0.02106313659355673
-Observer Variation,Pediatrics,4,0.03835177458365853
-Observer Variation,Postoperative Complications,1,0.005057088038605634
-Observer Variation,Postoperative Period,1,0.009675506592551376
-Observer Variation,Radiography,55,0.18560755370988835
-Observer Variation,Radius Fractures,2,0.01953102648641895
-Observer Variation,"Range of Motion, Articular",6,0.030229097822511354
-Observer Variation,Reoperation,1,0.0080363421494716
-Observer Variation,Scoliosis,16,0.07108233297955689
-Observer Variation,Severity of Illness Index,7,0.04856429311786321
-Observer Variation,Slipped Capital Femoral Epiphyses,2,0.019440394783993478
-Observer Variation,Spinal Fusion,3,0.017438324116524843
-Observer Variation,Spine,4,0.03962144258751637
-Observer Variation,Thoracic Vertebrae,4,0.034395958024505485
-Observer Variation,Tibia,7,0.04295367795875577
-Observer Variation,Tibial Fractures,4,0.0354384955969167
-Observer Variation,"Tomography, X-Ray Computed",7,0.052851642258169
-Orthopedic Procedures,Orthopedics,43,0.13610048499409594
-Orthopedic Procedures,Osteotomy,24,0.06005407300952251
-Orthopedic Procedures,Pain,4,0.018390853192964702
-Orthopedic Procedures,Pediatrics,18,0.08200987519101242
-Orthopedic Procedures,Postoperative Complications,53,0.12736337444064968
-Orthopedic Procedures,Postoperative Period,19,0.08735655266658232
-Orthopedic Procedures,Quality of Life,11,0.04967165136893044
-Orthopedic Procedures,Radiography,83,0.13310035775198498
-Orthopedic Procedures,Radius Fractures,2,0.009280967290543675
-Orthopedic Procedures,"Range of Motion, Articular",57,0.13646364408600656
-Orthopedic Procedures,Recovery of Function,17,0.08079862510427017
-Orthopedic Procedures,Recurrence,20,0.08056398848536377
-Orthopedic Procedures,Reoperation,17,0.06491955184763856
-Orthopedic Procedures,Scoliosis,49,0.10344415199163802
-Orthopedic Procedures,Severity of Illness Index,27,0.08901249388413063
-Orthopedic Procedures,Slipped Capital Femoral Epiphyses,26,0.12009269901930021
-Orthopedic Procedures,Spinal Fusion,13,0.035908314153700965
-Orthopedic Procedures,Spine,19,0.08943181948702605
-Orthopedic Procedures,Thoracic Vertebrae,17,0.06946475581766715
-Orthopedic Procedures,Tibia,21,0.0612335988209782
-Orthopedic Procedures,Tibial Fractures,1,0.0042100132152522235
-Orthopedic Procedures,"Tomography, X-Ray Computed",12,0.04305363908100627
-Orthopedics,Osteotomy,2,0.006874516652539956
-Orthopedics,Pain,4,0.025262877975202037
-Orthopedics,Pediatrics,80,0.5006849988533434
-Orthopedics,Postoperative Complications,3,0.009903093714558095
-Orthopedics,Quality of Life,5,0.03101464857640361
-Orthopedics,Radiography,22,0.048462382158454095
-Orthopedics,Radius Fractures,9,0.057370244741631965
-Orthopedics,"Range of Motion, Articular",1,0.003288690891296841
-Orthopedics,Recurrence,2,0.011066796025971808
-Orthopedics,Reoperation,4,0.02098299754613038
-Orthopedics,Scoliosis,9,0.02609956805572299
-Orthopedics,Slipped Capital Femoral Epiphyses,3,0.019034674690672024
-Orthopedics,Spinal Fusion,2,0.007588616506945804
-Orthopedics,Spine,4,0.025863030005593587
-Orthopedics,Thoracic Vertebrae,1,0.00561301934232959
-Orthopedics,Tibia,2,0.00801090224562915
-Orthopedics,Tibial Fractures,4,0.023132597278649608
-Orthopedics,"Tomography, X-Ray Computed",4,0.019713764211655816
-Osteotomy,Pain,7,0.03495110266048677
-Osteotomy,Postoperative Complications,59,0.15397196576549638
-Osteotomy,Postoperative Period,23,0.11483933731302794
-Osteotomy,Quality of Life,7,0.03432692561589696
-Osteotomy,Radiography,111,0.1933058799870755
-Osteotomy,Radius Fractures,6,0.03023677388414253
-Osteotomy,"Range of Motion, Articular",52,0.13519679857771408
-Osteotomy,Recovery of Function,16,0.0825840139015334
-Osteotomy,Recurrence,25,0.1093633807580339
-Osteotomy,Reoperation,29,0.12026674169508654
-Osteotomy,Scoliosis,11,0.025218746973034105
-Osteotomy,Severity of Illness Index,26,0.09308538689550828
-Osteotomy,Slipped Capital Femoral Epiphyses,14,0.0702250809666987
-Osteotomy,Spinal Fusion,10,0.029996640564374653
-Osteotomy,Spine,5,0.025558150628422836
-Osteotomy,Thoracic Vertebrae,1,0.004437481418085467
-Osteotomy,Tibia,54,0.1709957061617339
-Osteotomy,Tibial Fractures,5,0.02285990487373297
-Osteotomy,"Tomography, X-Ray Computed",20,0.07792549520543261
-Pain,Postoperative Complications,6,0.028770774530105212
-Pain,Postoperative Period,2,0.01834862385321101
-Pain,Quality of Life,17,0.15317801971495904
-Pain,Radiography,19,0.060797587599585125
-Pain,Radius Fractures,2,0.018519312401806924
-Pain,"Range of Motion, Articular",19,0.09076686287835214
-Pain,Recovery of Function,1,0.009483893429101983
-Pain,Recurrence,2,0.016075799260883157
-Pain,Reoperation,4,0.030480227127306695
-Pain,Scoliosis,12,0.05055018222978617
-Pain,Severity of Illness Index,5,0.032891889675713805
-Pain,Slipped Capital Femoral Epiphyses,1,0.009216687726822183
-Pain,Spinal Fusion,10,0.05511670918447804
-Pain,Thoracic Vertebrae,1,0.00815355880626897
-Pain,Tibia,3,0.01745514095909935
-Pain,Tibial Fractures,2,0.016801384491125455
-Pain,"Tomography, X-Ray Computed",2,0.014318259566690267
-Pediatrics,Postoperative Complications,2,0.009503466724809636
-Pediatrics,Quality of Life,1,0.008928927339975256
-Pediatrics,Radiography,9,0.028538228780541054
-Pediatrics,Radius Fractures,7,0.06423099678543728
-Pediatrics,"Range of Motion, Articular",4,0.018935879244086535
-Pediatrics,Recovery of Function,1,0.009398064573910016
-Pediatrics,Scoliosis,3,0.012523176276966903
-Pediatrics,Spinal Fusion,1,0.00546179051767552
-Pediatrics,Spine,1,0.00930725988812425
-Pediatrics,Thoracic Vertebrae,1,0.008079769426061994
-Pediatrics,Tibia,2,0.011531448422292844
-Pediatrics,Tibial Fractures,4,0.03329866527056466
-Pediatrics,"Tomography, X-Ray Computed",3,0.021283019837745318
-Postoperative Complications,Postoperative Period,15,0.07192693632526304
-Postoperative Complications,Quality of Life,5,0.023547474472176158
-Postoperative Complications,Radiography,103,0.17226489034449013
-Postoperative Complications,Radius Fractures,10,0.04839735900881795
-Postoperative Complications,"Range of Motion, Articular",43,0.10736654579894737
-Postoperative Complications,Recovery of Function,15,0.07435406646817527
-Postoperative Complications,Recurrence,12,0.050413938355945036
-Postoperative Complications,Reoperation,52,0.20710393580796613
-Postoperative Complications,Scoliosis,61,0.13430683522834522
-Postoperative Complications,Severity of Illness Index,18,0.061889664269080345
-Postoperative Complications,Slipped Capital Femoral Epiphyses,12,0.057807331301608
-Postoperative Complications,Spinal Fusion,58,0.16708523516076193
-Postoperative Complications,Spine,17,0.08345373988844842
-Postoperative Complications,Thoracic Vertebrae,14,0.0596625820504231
-Postoperative Complications,Tibia,38,0.11556132250229009
-Postoperative Complications,Tibial Fractures,23,0.1009879861986964
-Postoperative Complications,"Tomography, X-Ray Computed",9,0.03367670139344076
-Postoperative Period,Quality of Life,5,0.045052358739693835
-Postoperative Period,Radiography,44,0.14079441338851292
-Postoperative Period,"Range of Motion, Articular",20,0.0955440661877391
-Postoperative Period,Recovery of Function,3,0.028451680287305946
-Postoperative Period,Recurrence,6,0.048227397782649464
-Postoperative Period,Reoperation,8,0.06096045425461339
-Postoperative Period,Scoliosis,23,0.09688784927375682
-Postoperative Period,Severity of Illness Index,2,0.013156755870285523
-Postoperative Period,Slipped Capital Femoral Epiphyses,4,0.036866750907288734
-Postoperative Period,Spinal Fusion,23,0.1267684311242995
-Postoperative Period,Spine,3,0.02817677837870042
-Postoperative Period,Thoracic Vertebrae,10,0.08153558806268969
-Postoperative Period,Tibia,7,0.040728662237898484
-Postoperative Period,"Tomography, X-Ray Computed",6,0.042954778700070806
-Quality of Life,Radiography,13,0.04085546198128436
-Quality of Life,"Range of Motion, Articular",8,0.03753511395535672
-Quality of Life,Recovery of Function,5,0.04657262282284511
-Quality of Life,Recurrence,1,0.00789435416108188
-Quality of Life,Reoperation,3,0.022451920176560673
-Quality of Life,Scoliosis,41,0.16962871159183554
-Quality of Life,Severity of Illness Index,13,0.0839916668496564
-Quality of Life,Slipped Capital Femoral Epiphyses,1,0.009052090776559473
-Quality of Life,Spinal Fusion,16,0.08661184488499923
-Quality of Life,Spine,1,0.009224527047561371
-Quality of Life,Thoracic Vertebrae,3,0.024023843484977353
-Quality of Life,Tibia,6,0.03428683387407926
-Quality of Life,Tibial Fractures,1,0.008250667815453064
-Quality of Life,"Tomography, X-Ray Computed",1,0.007031277895139757
-Radiography,Radius Fractures,49,0.15825235673194557
-Radiography,"Range of Motion, Articular",97,0.16162357279233938
-Radiography,Recovery of Function,31,0.1025433740298366
-Radiography,Recurrence,35,0.09812278525355612
-Radiography,Reoperation,44,0.11694189527970462
-Radiography,Scoliosis,124,0.18218910768437394
-Radiography,Severity of Illness Index,55,0.1261945950055918
-Radiography,Slipped Capital Femoral Epiphyses,29,0.0932249406020972
-Radiography,Spinal Fusion,65,0.1249556449214257
-Radiography,Spine,32,0.10482848367219183
-Radiography,Thoracic Vertebrae,52,0.14788012043781928
-Radiography,Tibia,90,0.18264334785175335
-Radiography,Tibial Fractures,38,0.11134171734789267
-Radiography,"Tomography, X-Ray Computed",22,0.054934118562897885
-Radius Fractures,"Range of Motion, Articular",18,0.08678958060410674
-Radius Fractures,Recovery of Function,4,0.038288470373378417
-Radius Fractures,Recurrence,7,0.05678870679946186
-Radius Fractures,Reoperation,2,0.01538188511477497
-Radius Fractures,Severity of Illness Index,1,0.006639573466254399
-Radius Fractures,Tibial Fractures,5,0.04239419951371107
-"Range of Motion, Articular",Recovery of Function,44,0.21728991201351858
-"Range of Motion, Articular",Recurrence,16,0.06696729916707456
-"Range of Motion, Articular",Reoperation,17,0.06745394456176654
-"Range of Motion, Articular",Scoliosis,7,0.015354643654215275
-"Range of Motion, Articular",Severity of Illness Index,34,0.11646567820905282
-"Range of Motion, Articular",Slipped Capital Femoral Epiphyses,6,0.028795614186045336
-"Range of Motion, Articular",Spinal Fusion,5,0.014350053040764074
-"Range of Motion, Articular",Spine,1,0.004890691894042119
-"Range of Motion, Articular",Thoracic Vertebrae,4,0.01698272673708892
-"Range of Motion, Articular",Tibia,8,0.024237750746568393
-"Range of Motion, Articular",Tibial Fractures,10,0.043743678128341505
-"Range of Motion, Articular","Tomography, X-Ray Computed",16,0.05964587865236244
-Recovery of Function,Recurrence,1,0.008309133600292949
-Recovery of Function,Reoperation,7,0.05514033631566565
-Recovery of Function,Scoliosis,2,0.00870932782978308
-Recovery of Function,Severity of Illness Index,8,0.054402889958273914
-Recovery of Function,Spinal Fusion,2,0.011395317714291038
-Recovery of Function,Tibia,6,0.03608830786883917
-Recovery of Function,Tibial Fractures,4,0.03473667371459374
-Recovery of Function,"Tomography, X-Ray Computed",5,0.037003551031143604
-Recurrence,Reoperation,15,0.10014252635061212
-Recurrence,Severity of Illness Index,12,0.06916225477851605
-Recurrence,Tibia,15,0.07646495573012542
-Recurrence,Tibial Fractures,1,0.007360107399470766
-Recurrence,"Tomography, X-Ray Computed",4,0.02508934385496725
-Reoperation,Scoliosis,24,0.08397256644513908
-Reoperation,Severity of Illness Index,5,0.027319549301966433
-Reoperation,Slipped Capital Femoral Epiphyses,2,0.01531050707248751
-Reoperation,Spinal Fusion,20,0.0915583548876668
-Reoperation,Spine,6,0.04680648595607224
-Reoperation,Thoracic Vertebrae,7,0.047405633362309865
-Reoperation,Tibia,16,0.07732266139467033
-Reoperation,Tibial Fractures,7,0.04884249271331116
-Reoperation,"Tomography, X-Ray Computed",6,0.0356776459492419
-Scoliosis,Severity of Illness Index,47,0.1419661013339411
-Scoliosis,Slipped Capital Femoral Epiphyses,2,0.008463945268650427
-Scoliosis,Spinal Fusion,236,0.5972597662283395
-Scoliosis,Spine,77,0.3320693438121567
-Scoliosis,Thoracic Vertebrae,115,0.43053952328324274
-Scoliosis,Tibia,1,0.0026715916844408157
-Scoliosis,"Tomography, X-Ray Computed",27,0.0887548260417113
-Severity of Illness Index,Slipped Capital Femoral Epiphyses,10,0.06608763214317867
-Severity of Illness Index,Spinal Fusion,17,0.06718580412108444
-Severity of Illness Index,Spine,7,0.04714259011353197
-Severity of Illness Index,Thoracic Vertebrae,9,0.052618084708511814
-Severity of Illness Index,Tibia,6,0.02503218008255179
-Severity of Illness Index,"Tomography, X-Ray Computed",15,0.07700107939158495
-Slipped Capital Femoral Epiphyses,Tibia,1,0.0058452551985991195
-Slipped Capital Femoral Epiphyses,"Tomography, X-Ray Computed",7,0.05034538273357869
-Spinal Fusion,Spine,31,0.1749208393843982
-Spinal Fusion,Thoracic Vertebrae,81,0.3967729022541034
-Spinal Fusion,"Tomography, X-Ray Computed",20,0.08602011299360006
-Spine,Thoracic Vertebrae,4,0.033389028164708894
-Spine,Tibia,1,0.005956603398079282
-Spine,"Tomography, X-Ray Computed",6,0.043975224497147934
-Thoracic Vertebrae,"Tomography, X-Ray Computed",17,0.1081640306839706
-Tibia,Tibial Fractures,33,0.175815685493072
-Tibia,"Tomography, X-Ray Computed",10,0.045403448422975175
-Tibial Fractures,"Tomography, X-Ray Computed",11,0.07210983362105364
+Acetabulum,Arthroscopy,5,0.040354086768456324
+Acetabulum,Biomechanical Phenomena,4,0.028789646801422968
+Acetabulum,Bone Plates,1,0.007915594835766294
+Acetabulum,Bone Screws,4,0.02589335771683207
+Acetabulum,"Casts, Surgical",3,0.015609763526361566
+Acetabulum,Cerebral Palsy,14,0.06860108116155872
+Acetabulum,"Databases, Factual",4,0.03401085119257179
+Acetabulum,Disease Progression,8,0.06302534916632545
+Acetabulum,Epiphyses,4,0.02732301628868249
+Acetabulum,Femoral Fractures,3,0.021020694550170395
+Acetabulum,Femur,19,0.08496378631394925
+Acetabulum,Femur Head,46,0.30363201664784206
+Acetabulum,"Fracture Fixation, Internal",1,0.005480953891757022
+Acetabulum,"Fractures, Bone",3,0.01733669655061977
+Acetabulum,Gait,2,0.015328483487124145
+Acetabulum,Growth Plate,2,0.0151934281365691
+Acetabulum,Hip Dislocation,54,0.3462676938287395
+Acetabulum,"Hip Dislocation, Congenital",70,0.41299552315279336
+Acetabulum,Hip Joint,60,0.325166238571545
+Acetabulum,Incidence,7,0.040763867481188217
+Acetabulum,Infant,50,0.1468202439654588
+Acetabulum,"Infant, Newborn",8,0.047199488360319244
+Acetabulum,Joint Instability,9,0.06427259876700477
+Acetabulum,Knee Joint,1,0.005213993951603676
+Acetabulum,Magnetic Resonance Imaging,24,0.11510824465150223
+Acetabulum,Observer Variation,4,0.032773676267223106
+Acetabulum,Orthopedic Procedures,10,0.04070829871150539
+Acetabulum,Orthopedics,1,0.005692855849765747
+Acetabulum,Osteotomy,48,0.21052631578947367
+Acetabulum,Pain,5,0.03976779768598611
+Acetabulum,Postoperative Complications,10,0.04128426467740028
+Acetabulum,Postoperative Period,5,0.03902440881590392
+Acetabulum,Quality of Life,2,0.015467205622243648
+Acetabulum,Radiography,48,0.1323001989879177
+Acetabulum,"Range of Motion, Articular",11,0.04506380486743178
+Acetabulum,Recovery of Function,1,0.008111071056538128
+Acetabulum,Recurrence,5,0.034398603390016325
+Acetabulum,Reoperation,5,0.03257484525356518
+Acetabulum,Scoliosis,4,0.014612170723579856
+Acetabulum,Severity of Illness Index,13,0.07437440932540758
+Acetabulum,Slipped Capital Femoral Epiphyses,6,0.0501955861057691
+Acetabulum,Tibia,1,0.00497321675012141
+Acetabulum,"Tomography, X-Ray Computed",25,0.15284874626391204
+Arthroscopy,Bone Nails,3,0.02064844849658724
+Arthroscopy,"Casts, Surgical",1,0.006383166551349178
+Arthroscopy,"Databases, Factual",2,0.020861647969430297
+Arthroscopy,Disease Progression,2,0.019329311107413167
+Arthroscopy,Elbow Joint,7,0.057061635982651945
+Arthroscopy,Epiphyses,2,0.01675944962535947
+Arthroscopy,Femur,8,0.043886540865148045
+Arthroscopy,Femur Head,4,0.03238999125763888
+Arthroscopy,"Fracture Fixation, Internal",3,0.02017151466967466
+Arthroscopy,"Fracture Fixation, Intramedullary",1,0.008124444637023874
+Arthroscopy,"Fractures, Bone",3,0.021268039329216077
+Arthroscopy,Gait,1,0.00940221768055752
+Arthroscopy,Growth Plate,3,0.02795813143040373
+Arthroscopy,Hip Dislocation,2,0.015732919388188816
+Arthroscopy,"Hip Dislocation, Congenital",2,0.014475661090264911
+Arthroscopy,Hip Joint,19,0.1263190657221712
+Arthroscopy,Humeral Fractures,3,0.018656947316437297
+Arthroscopy,Humerus,1,0.009852336290568343
+Arthroscopy,Incidence,6,0.04286370413035991
+Arthroscopy,Infant,5,0.018011382467618076
+Arthroscopy,"Infant, Newborn",2,0.014475661090264911
+Arthroscopy,Joint Instability,18,0.15769465127065568
+Arthroscopy,Knee Joint,29,0.18549389815616787
+Arthroscopy,Magnetic Resonance Imaging,33,0.19416468226363334
+Arthroscopy,Orthopedic Procedures,5,0.024969742519684982
+Arthroscopy,Orthopedics,2,0.013967583934443075
+Arthroscopy,Osteotomy,5,0.02690272451230422
+Arthroscopy,Pain,3,0.029271427209411175
+Arthroscopy,Postoperative Complications,15,0.07596908923274598
+Arthroscopy,Postoperative Period,6,0.05744849896214261
+Arthroscopy,Radiography,14,0.04733783622372322
+Arthroscopy,Radius Fractures,1,0.009900990099009901
+Arthroscopy,"Range of Motion, Articular",23,0.11559102520569081
+Arthroscopy,Recovery of Function,11,0.10945409092309881
+Arthroscopy,Recurrence,7,0.05907856705491834
+Arthroscopy,Reoperation,7,0.055946317290744695
+Arthroscopy,Severity of Illness Index,5,0.035092255986543704
+Arthroscopy,Slipped Capital Femoral Epiphyses,2,0.020526049976004702
+Arthroscopy,Tibia,5,0.030504822278416454
+Arthroscopy,Tibial Fractures,6,0.05405186061342767
+Arthroscopy,"Tomography, X-Ray Computed",7,0.05250262519689141
+Biomechanical Phenomena,Bone Nails,27,0.16572527968558642
+Biomechanical Phenomena,Bone Plates,4,0.03463885129082164
+Biomechanical Phenomena,Bone Screws,16,0.11331001472191528
+Biomechanical Phenomena,"Casts, Surgical",7,0.039846762633888
+Biomechanical Phenomena,Cerebral Palsy,26,0.1393786347196416
+Biomechanical Phenomena,Clubfoot,8,0.05776963889426361
+Biomechanical Phenomena,Disease Progression,1,0.008618768324665618
+Biomechanical Phenomena,Elbow Joint,7,0.05088655441758244
+Biomechanical Phenomena,Epiphyses,3,0.022418669672269825
+Biomechanical Phenomena,Femoral Fractures,13,0.09965270519342703
+Biomechanical Phenomena,Femur,21,0.1027352507533873
+Biomechanical Phenomena,Femur Head,6,0.04332722917069771
+Biomechanical Phenomena,Fracture Fixation,6,0.047431200545124896
+Biomechanical Phenomena,"Fracture Fixation, Internal",13,0.07795059497921325
+Biomechanical Phenomena,"Fracture Fixation, Intramedullary",12,0.08694282672026621
+Biomechanical Phenomena,Fracture Healing,3,0.025615775978927998
+Biomechanical Phenomena,"Fractures, Bone",3,0.018966460075040062
+Biomechanical Phenomena,Gait,38,0.3186197736801304
+Biomechanical Phenomena,Growth Plate,5,0.041554275826689496
+Biomechanical Phenomena,Hip Dislocation,2,0.014030338331657843
+Biomechanical Phenomena,Hip Joint,20,0.11857800136281224
+Biomechanical Phenomena,Humeral Fractures,16,0.08873565094161139
+Biomechanical Phenomena,Humerus,6,0.052716832052563396
+Biomechanical Phenomena,Infant,7,0.022487123784782133
+Biomechanical Phenomena,"Infant, Newborn",1,0.006454568845731962
+Biomechanical Phenomena,Joint Instability,5,0.039063692147467965
+Biomechanical Phenomena,Knee Joint,24,0.13689944839378004
+Biomechanical Phenomena,Magnetic Resonance Imaging,3,0.015741147110380535
+Biomechanical Phenomena,Observer Variation,1,0.00896365435911655
+Biomechanical Phenomena,Orthopedic Procedures,15,0.06680271988209054
+Biomechanical Phenomena,Osteotomy,11,0.05278101913594211
+Biomechanical Phenomena,Pain,2,0.017402492911639783
+Biomechanical Phenomena,Postoperative Complications,7,0.03161568000060051
+Biomechanical Phenomena,Postoperative Period,4,0.034154367971904
+Biomechanical Phenomena,Quality of Life,1,0.008460612350518187
+Biomechanical Phenomena,Radiography,17,0.051261122841679205
+Biomechanical Phenomena,Radius Fractures,3,0.026488581835318607
+Biomechanical Phenomena,"Range of Motion, Articular",33,0.14790029692542309
+Biomechanical Phenomena,Recovery of Function,3,0.02662069528248341
+Biomechanical Phenomena,Recurrence,2,0.015052919359324173
+Biomechanical Phenomena,Scoliosis,4,0.015985810897090374
+Biomechanical Phenomena,Severity of Illness Index,7,0.04381251165341714
+Biomechanical Phenomena,Slipped Capital Femoral Epiphyses,5,0.045761917840891043
+Biomechanical Phenomena,Spinal Fusion,3,0.015686395128453965
+Biomechanical Phenomena,Spine,1,0.008829527278439536
+Biomechanical Phenomena,Thoracic Vertebrae,1,0.007782631425676959
+Biomechanical Phenomena,Tibia,15,0.08161097761066212
+Biomechanical Phenomena,Tibial Fractures,4,0.03213499343426919
+Biomechanical Phenomena,"Tomography, X-Ray Computed",3,0.020066104070541258
+Bone Nails,Bone Plates,15,0.10125662936196866
+Bone Nails,Bone Screws,10,0.05520482414080671
+Bone Nails,"Casts, Surgical",8,0.035498802836927634
+Bone Nails,Cerebral Palsy,1,0.004178799898975341
+Bone Nails,Disease Progression,1,0.00671852479541153
+Bone Nails,Elbow Joint,14,0.07933443961573239
+Bone Nails,Epiphyses,5,0.029126433228715602
+Bone Nails,Femoral Fractures,52,0.31072614812295707
+Bone Nails,Femur,30,0.1144063585668568
+Bone Nails,Femur Head,1,0.0056290924745929175
+Bone Nails,Fracture Fixation,28,0.17254390221752497
+Bone Nails,"Fracture Fixation, Internal",43,0.20098944691796292
+Bone Nails,"Fracture Fixation, Intramedullary",96,0.5421911949359088
+Bone Nails,Fracture Healing,33,0.2196488425534897
+Bone Nails,"Fractures, Bone",9,0.044354353485983704
+Bone Nails,Gait,1,0.006536087320200026
+Bone Nails,Growth Plate,3,0.019435498575684114
+Bone Nails,Hip Dislocation,1,0.005468482990747589
+Bone Nails,"Hip Dislocation, Congenital",2,0.01006296473003836
+Bone Nails,Hip Joint,1,0.004621711666540847
+Bone Nails,Humeral Fractures,79,0.34153401653387433
+Bone Nails,Humerus,26,0.17807383797798954
+Bone Nails,Incidence,8,0.039729763421323436
+Bone Nails,Infant,30,0.07512523485345915
+Bone Nails,"Infant, Newborn",2,0.01006296473003836
+Bone Nails,Joint Instability,4,0.024360825065177137
+Bone Nails,Knee Joint,2,0.00889301796444579
+Bone Nails,Magnetic Resonance Imaging,3,0.01227058010906857
+Bone Nails,Observer Variation,1,0.0069873712577788365
+Bone Nails,Orthopedic Procedures,8,0.027772923030115595
+Bone Nails,Orthopedics,3,0.014564651343351415
+Bone Nails,Osteotomy,12,0.044884361338023246
+Bone Nails,Pain,4,0.027131273454519125
+Bone Nails,Pediatrics,1,0.006917144638660746
+Bone Nails,Postoperative Complications,45,0.15843302646185456
+Bone Nails,Postoperative Period,10,0.06656025531923931
+Bone Nails,Radiography,65,0.1527851931569917
+Bone Nails,Radius Fractures,16,0.11012505864846528
+Bone Nails,"Range of Motion, Articular",24,0.08384845509334603
+Bone Nails,Recovery of Function,4,0.027668578554642984
+Bone Nails,Recurrence,3,0.017601136522521623
+Bone Nails,Reoperation,15,0.08333976411879904
+Bone Nails,Scoliosis,2,0.006230650531555408
+Bone Nails,Severity of Illness Index,2,0.009757955290278331
+Bone Nails,Slipped Capital Femoral Epiphyses,3,0.021403469831279397
+Bone Nails,Spinal Fusion,1,0.004075966567037654
+Bone Nails,Spine,1,0.00688281616552908
+Bone Nails,Thoracic Vertebrae,1,0.00606673717604403
+Bone Nails,Tibia,11,0.04665290844357465
+Bone Nails,Tibial Fractures,19,0.11898728156558
+Bone Nails,"Tomography, X-Ray Computed",3,0.01564198185481103
+Bone Plates,Bone Screws,30,0.23365591463136598
+Bone Plates,"Casts, Surgical",3,0.018781205660633703
+Bone Plates,Cerebral Palsy,1,0.005895627949507403
+Bone Plates,Clubfoot,2,0.01588352432558898
+Bone Plates,Disease Progression,3,0.02843633831784999
+Bone Plates,Elbow Joint,2,0.015989769819925972
+Bone Plates,Epiphyses,14,0.11505985696835885
+Bone Plates,Femoral Fractures,17,0.14331837412227325
+Bone Plates,Femur,26,0.13988809290016033
+Bone Plates,Femur Head,2,0.01588352432558898
+Bone Plates,Fracture Fixation,4,0.034776035397153404
+Bone Plates,"Fracture Fixation, Internal",29,0.1912411254934916
+Bone Plates,"Fracture Fixation, Intramedullary",14,0.11155467020454342
+Bone Plates,Fracture Healing,10,0.0939060283031685
+Bone Plates,"Fractures, Bone",5,0.034765000640284406
+Bone Plates,Gait,1,0.00922138891954147
+Bone Plates,Growth Plate,13,0.11882184103986772
+Bone Plates,Hip Dislocation,2,0.015430334996209192
+Bone Plates,"Hip Dislocation, Congenital",1,0.007098628499999333
+Bone Plates,Hip Joint,2,0.013041013273932527
+Bone Plates,Humeral Fractures,4,0.024397501823713332
+Bone Plates,Humerus,2,0.019325701188414948
+Bone Plates,Incidence,2,0.014013108387380903
+Bone Plates,Infant,4,0.014131981909414226
+Bone Plates,Joint Instability,3,0.025776963111323353
+Bone Plates,Knee Joint,11,0.06900655593423542
+Bone Plates,Lumbar Vertebrae,1,0.010119612345315271
+Bone Plates,Orthopedic Procedures,12,0.058774824787380976
+Bone Plates,Osteotomy,21,0.11081832770072812
+Bone Plates,Pain,1,0.009569487529386909
+Bone Plates,Postoperative Complications,18,0.0894096105594902
+Bone Plates,Postoperative Period,1,0.00939060283031685
+Bone Plates,Radiography,38,0.12601725088284693
+Bone Plates,Radius Fractures,5,0.04855284332562159
+Bone Plates,"Range of Motion, Articular",6,0.029574238257529466
+Bone Plates,Recovery of Function,2,0.019518001458970664
+Bone Plates,Recurrence,6,0.049664858300929315
+Bone Plates,Reoperation,6,0.04703170810017723
+Bone Plates,Scoliosis,1,0.0043952328785183585
+Bone Plates,Severity of Illness Index,1,0.006883468379703342
+Bone Plates,Spinal Fusion,1,0.005750546327852952
+Bone Plates,Thoracic Vertebrae,1,0.008559209850218259
+Bone Plates,Tibia,32,0.19147607236191796
+Bone Plates,Tibial Fractures,6,0.05301230470040622
+Bone Plates,"Tomography, X-Ray Computed",1,0.0073561235792062455
+Bone Screws,"Casts, Surgical",1,0.0051197297509343485
+Bone Screws,Cerebral Palsy,9,0.04339277273735451
+Bone Screws,Clubfoot,1,0.006494738956763826
+Bone Screws,"Databases, Factual",4,0.03346489517496183
+Bone Screws,Disease Progression,3,0.023255115234484702
+Bone Screws,Elbow Joint,9,0.05884364259931209
+Bone Screws,Epiphyses,28,0.18819091282107225
+Bone Screws,Femoral Fractures,7,0.04826094422535243
+Bone Screws,Femur,25,0.10999988560017847
+Bone Screws,Femur Head,11,0.07144212852440208
+Bone Screws,Fracture Fixation,3,0.021329769189683427
+Bone Screws,"Fracture Fixation, Internal",39,0.21032588422761414
+Bone Screws,"Fracture Fixation, Intramedullary",3,0.01954905637353224
+Bone Screws,Fracture Healing,9,0.06911635163761372
+Bone Screws,"Fractures, Bone",8,0.04548906892188779
+Bone Screws,Growth Plate,15,0.11212152786027203
+Bone Screws,Hip Dislocation,3,0.01892829244219008
+Bone Screws,"Hip Dislocation, Congenital",1,0.00580522787178469
+Bone Screws,Hip Joint,6,0.03199465378452514
+Bone Screws,Humeral Fractures,15,0.07482064541883958
+Bone Screws,Humerus,5,0.03951118838687625
+Bone Screws,Incidence,2,0.01145985979978683
+Bone Screws,Infant,6,0.01733561108264002
+Bone Screws,Joint Instability,7,0.049187342452927794
+Bone Screws,Knee Joint,14,0.07182415519784914
+Bone Screws,Kyphosis,6,0.04586571575000068
+Bone Screws,Lumbar Vertebrae,8,0.06620620379126607
+Bone Screws,Magnetic Resonance Imaging,6,0.02831512007172071
+Bone Screws,Observer Variation,2,0.016123789942374293
+Bone Screws,Orthopedic Procedures,31,0.12416998088040214
+Bone Screws,Osteotomy,15,0.06473339429208018
+Bone Screws,Postoperative Complications,32,0.12998896917758532
+Bone Screws,Postoperative Period,4,0.030718378505606096
+Bone Screws,Radiography,44,0.11932842384767722
+Bone Screws,"Range of Motion, Articular",9,0.036278527370342165
+Bone Screws,Recovery of Function,1,0.007980868844676222
+Bone Screws,Recurrence,4,0.0270771384131286
+Bone Screws,Reoperation,8,0.05128310493983757
+Bone Screws,Scoliosis,16,0.05751044086189128
+Bone Screws,Severity of Illness Index,2,0.011258541700669698
+Bone Screws,Slipped Capital Femoral Epiphyses,14,0.11524292766005495
+Bone Screws,Spinal Fusion,22,0.1034609854635684
+Bone Screws,Thoracic Vertebrae,14,0.09799559029765269
+Bone Screws,Tibia,19,0.09297430838687748
+Bone Screws,Tibial Fractures,9,0.06502985234282291
+Bone Screws,"Tomography, X-Ray Computed",20,0.12031612481285553
+"Casts, Surgical",Cerebral Palsy,4,0.015501780142559016
+"Casts, Surgical",Clubfoot,81,0.4228568871614456
+"Casts, Surgical","Databases, Factual",1,0.006724750362986694
+"Casts, Surgical",Disease Progression,9,0.05607721540920442
+"Casts, Surgical",Elbow Joint,5,0.026276876102244565
+"Casts, Surgical",Epiphyses,1,0.005402407092514614
+"Casts, Surgical",Femoral Fractures,14,0.07758405947503812
+"Casts, Surgical",Femur,8,0.02829364507018801
+"Casts, Surgical",Femur Head,5,0.02610227698527442
+"Casts, Surgical",Fracture Fixation,18,0.10286889997472795
+"Casts, Surgical","Fracture Fixation, Internal",13,0.056353144946285086
+"Casts, Surgical","Fracture Fixation, Intramedullary",4,0.020951312035156964
+"Casts, Surgical",Fracture Healing,8,0.04938271604938271
+"Casts, Surgical","Fractures, Bone",17,0.077698506591252
+"Casts, Surgical",Gait,8,0.048492864496887195
+"Casts, Surgical",Hip Dislocation,1,0.005071505162084871
+"Casts, Surgical","Hip Dislocation, Congenital",8,0.03732982449473849
+"Casts, Surgical",Hip Joint,4,0.017144816662454657
+"Casts, Surgical",Humeral Fractures,19,0.07617816051807562
+"Casts, Surgical",Humerus,2,0.0127035988994451
+"Casts, Surgical",Incidence,6,0.027634222409655945
+"Casts, Surgical",Infant,108,0.25081779740824506
+"Casts, Surgical","Infant, Newborn",36,0.1679842102263232
+"Casts, Surgical",Joint Instability,4,0.022592380790015507
+"Casts, Surgical",Knee Joint,7,0.028866040739869103
+"Casts, Surgical",Kyphosis,3,0.018433375453644367
+"Casts, Surgical",Lumbar Vertebrae,1,0.006652048223213885
+"Casts, Surgical",Magnetic Resonance Imaging,7,0.02655289552218018
+"Casts, Surgical",Observer Variation,1,0.006480131594664492
+"Casts, Surgical",Orthopedic Procedures,29,0.09336833358995887
+"Casts, Surgical",Orthopedics,11,0.04952694379557881
+"Casts, Surgical",Osteotomy,7,0.024281854374340214
+"Casts, Surgical",Pain,2,0.012580855934939952
+"Casts, Surgical",Pediatrics,3,0.019245008972987525
+"Casts, Surgical",Postoperative Complications,12,0.03918180662561556
+"Casts, Surgical",Postoperative Period,6,0.037037037037037035
+"Casts, Surgical",Quality of Life,2,0.012232930723626228
+"Casts, Surgical",Radiography,53,0.11553505802426771
+"Casts, Surgical",Radius Fractures,29,0.18511182998912618
+"Casts, Surgical","Range of Motion, Articular",23,0.07452151333864165
+"Casts, Surgical",Recovery of Function,5,0.032075014954979206
+"Casts, Surgical",Recurrence,40,0.217645380833063
+"Casts, Surgical",Reoperation,4,0.02061061758934081
+"Casts, Surgical",Scoliosis,23,0.06645095695735503
+"Casts, Surgical",Severity of Illness Index,20,0.09049588470837425
+"Casts, Surgical",Spinal Fusion,4,0.01512030705421715
+"Casts, Surgical",Spine,3,0.019149499654047535
+"Casts, Surgical",Thoracic Vertebrae,7,0.03938430871992037
+"Casts, Surgical",Tibia,5,0.019666453483466354
+"Casts, Surgical",Tibial Fractures,8,0.04646296653238371
+"Casts, Surgical","Tomography, X-Ray Computed",4,0.019341961772855316
+Cerebral Palsy,Clubfoot,3,0.014748827617223138
+Cerebral Palsy,"Databases, Factual",2,0.01266584059933456
+Cerebral Palsy,Disease Progression,11,0.06454527732282042
+Cerebral Palsy,Elbow Joint,1,0.004949161027468639
+Cerebral Palsy,Epiphyses,2,0.010175251629134708
+Cerebral Palsy,Femoral Fractures,2,0.01043764003248111
+Cerebral Palsy,Femur,44,0.14654784824658793
+Cerebral Palsy,Femur Head,12,0.05899531046889255
+Cerebral Palsy,Fracture Fixation,1,0.005381947364338555
+Cerebral Palsy,"Fractures, Bone",1,0.004304191698229574
+Cerebral Palsy,Gait,54,0.3082545296623415
+Cerebral Palsy,Growth Plate,1,0.005658121810760757
+Cerebral Palsy,Hip Dislocation,58,0.27700826096406544
+Cerebral Palsy,"Hip Dislocation, Congenital",10,0.04394341621715417
+Cerebral Palsy,Hip Joint,25,0.10091151308134791
+Cerebral Palsy,Humerus,1,0.005981700063687999
+Cerebral Palsy,Incidence,12,0.05204812628491526
+Cerebral Palsy,Infant,14,0.030618963516200248
+Cerebral Palsy,Joint Instability,4,0.021275993784155497
+Cerebral Palsy,Knee Joint,31,0.12038676086008904
+Cerebral Palsy,Kyphosis,2,0.011572880409489382
+Cerebral Palsy,Lumbar Vertebrae,2,0.012528908570056382
+Cerebral Palsy,Magnetic Resonance Imaging,4,0.014288995299080285
+Cerebral Palsy,Observer Variation,7,0.04271788288583805
+Cerebral Palsy,Orthopedic Procedures,40,0.12128007491035932
+Cerebral Palsy,Orthopedics,11,0.04664116447650536
+Cerebral Palsy,Osteotomy,56,0.18293621643082328
+Cerebral Palsy,Pain,9,0.053315140542976626
+Cerebral Palsy,Pediatrics,2,0.012082441866603538
+Cerebral Palsy,Postoperative Complications,30,0.09224701481959297
+Cerebral Palsy,Postoperative Period,18,0.10463701596227337
+Cerebral Palsy,Quality of Life,21,0.12096164121868216
+Cerebral Palsy,Radiography,47,0.09648585074756233
+Cerebral Palsy,"Range of Motion, Articular",52,0.15866642214739846
+Cerebral Palsy,Recovery of Function,7,0.042288546533112384
+Cerebral Palsy,Recurrence,11,0.05636506389115209
+Cerebral Palsy,Reoperation,11,0.053376679661782125
+Cerebral Palsy,Scoliosis,29,0.07890404301070351
+Cerebral Palsy,Severity of Illness Index,35,0.14914020449081572
+Cerebral Palsy,Spinal Fusion,21,0.07475629505021658
+Cerebral Palsy,Spine,3,0.018033718508731082
+Cerebral Palsy,Thoracic Vertebrae,3,0.015895503797873436
+Cerebral Palsy,Tibia,9,0.03333699191454656
+Cerebral Palsy,"Tomography, X-Ray Computed",8,0.036429932929822974
+Clubfoot,"Databases, Factual",1,0.008530821016291065
+Clubfoot,Epiphyses,1,0.006853335138958935
+Clubfoot,Gait,14,0.10765409408615137
+Clubfoot,Hip Dislocation,1,0.006433562658187234
+Clubfoot,"Hip Dislocation, Congenital",3,0.017758320057144228
+Clubfoot,Hip Joint,1,0.005437352853629446
+Clubfoot,Incidence,2,0.011685321267274174
+Clubfoot,Infant,88,0.2592578585831437
+Clubfoot,"Infant, Newborn",42,0.2486164808000192
+Clubfoot,Knee Joint,2,0.010462460684517018
+Clubfoot,Magnetic Resonance Imaging,3,0.014436096101527112
+Clubfoot,Observer Variation,1,0.008220504823549087
+Clubfoot,Orthopedic Procedures,29,0.11844432870390435
+Clubfoot,Orthopedics,2,0.01142335051855545
+Clubfoot,Osteotomy,7,0.030803248065723102
+Clubfoot,Pain,4,0.031919409470851846
+Clubfoot,Postoperative Complications,8,0.033136593566139
+Clubfoot,Quality of Life,2,0.015518337019962592
+Clubfoot,Radiography,12,0.033184389052636196
+Clubfoot,"Range of Motion, Articular",21,0.0863153006472654
+Clubfoot,Recovery of Function,4,0.03255153835084638
+Clubfoot,Recurrence,45,0.3106108628239603
+Clubfoot,Reoperation,5,0.03268253098613848
+Clubfoot,Scoliosis,3,0.01099535666395553
+Clubfoot,Severity of Illness Index,19,0.10906040310980696
+Clubfoot,Spine,1,0.00809749781440972
+Clubfoot,Tibia,4,0.01995862872365748
+"Databases, Factual",Disease Progression,4,0.040727369665259694
+"Databases, Factual",Elbow Joint,2,0.01717576800077372
+"Databases, Factual",Epiphyses,1,0.008828150890702656
+"Databases, Factual",Femoral Fractures,4,0.03622320685839107
+"Databases, Factual",Femur,4,0.02311752554464957
+"Databases, Factual",Femur Head,1,0.008530821016291065
+"Databases, Factual",Fracture Fixation,4,0.037355454312035054
+"Databases, Factual","Fracture Fixation, Internal",2,0.014167304947648044
+"Databases, Factual",Fracture Healing,1,0.01008712554448004
+"Databases, Factual","Fractures, Bone",13,0.09709336281254247
+"Databases, Factual",Hip Dislocation,4,0.033149677206589796
+"Databases, Factual","Hip Dislocation, Congenital",5,0.03812575090597313
+"Databases, Factual",Hip Joint,3,0.021012443050519716
+"Databases, Factual",Humeral Fractures,3,0.019655340688535968
+"Databases, Factual",Incidence,15,0.1128936976619647
+"Databases, Factual",Infant,22,0.08349101017114864
+"Databases, Factual","Infant, Newborn",15,0.11437725271791939
+"Databases, Factual",Joint Instability,2,0.01845926669158443
+"Databases, Factual",Knee Joint,3,0.020215890454393665
+"Databases, Factual",Kyphosis,4,0.04016299084044065
+"Databases, Factual",Lumbar Vertebrae,3,0.032610622139970014
+"Databases, Factual",Magnetic Resonance Imaging,1,0.006198638184810618
+"Databases, Factual",Observer Variation,3,0.03176782785690434
+"Databases, Factual",Orthopedic Procedures,18,0.09470143406093641
+"Databases, Factual",Orthopedics,12,0.08829020616421795
+"Databases, Factual",Osteotomy,7,0.03967932639133376
+"Databases, Factual",Pain,3,0.030837835605279737
+"Databases, Factual",Pediatrics,11,0.11531133203941102
+"Databases, Factual",Postoperative Complications,15,0.08003444000465511
+"Databases, Factual",Postoperative Period,1,0.01008712554448004
+"Databases, Factual",Quality of Life,2,0.019990007493755464
+"Databases, Factual",Radiography,9,0.03205995196124565
+"Databases, Factual",Radius Fractures,2,0.020861647969430297
+"Databases, Factual","Range of Motion, Articular",1,0.005294637976150723
+"Databases, Factual",Recovery of Function,1,0.010482848367219183
+"Databases, Factual",Recurrence,1,0.00889143593658907
+"Databases, Factual",Reoperation,6,0.050520158583026685
+"Databases, Factual",Scoliosis,21,0.09914598663398565
+"Databases, Factual",Severity of Illness Index,7,0.05175821796269961
+"Databases, Factual",Slipped Capital Femoral Epiphyses,2,0.021624465054518333
+"Databases, Factual",Spinal Fusion,10,0.061770776388425104
+"Databases, Factual",Spine,5,0.05215411992357574
+"Databases, Factual",Thoracic Vertebrae,4,0.03677626490259673
+"Databases, Factual",Tibia,1,0.006427446723797823
+"Databases, Factual",Tibial Fractures,2,0.01898144995153572
+"Databases, Factual","Tomography, X-Ray Computed",3,0.023705232796538023
+Disease Progression,Elbow Joint,3,0.023871251471758018
+Disease Progression,Epiphyses,3,0.024539107646667616
+Disease Progression,Femur,6,0.03212923379357829
+Disease Progression,Femur Head,6,0.04742527349723607
+Disease Progression,Growth Plate,3,0.027290776730211113
+Disease Progression,Hip Dislocation,7,0.05375082272297073
+Disease Progression,"Hip Dislocation, Congenital",4,0.028260260226619826
+Disease Progression,Hip Joint,8,0.0519174131651165
+Disease Progression,Humeral Fractures,1,0.006070536639732901
+Disease Progression,Incidence,3,0.020920278276883898
+Disease Progression,Infant,18,0.06329323644175959
+Disease Progression,"Infant, Newborn",3,0.02119519516996487
+Disease Progression,Joint Instability,3,0.02565508553441155
+Disease Progression,Knee Joint,2,0.012487323995335366
+Disease Progression,Kyphosis,21,0.19536785718019098
+Disease Progression,Lumbar Vertebrae,9,0.09064588689351609
+Disease Progression,Magnetic Resonance Imaging,6,0.03446000222764777
+Disease Progression,Observer Variation,1,0.009811468853477787
+Disease Progression,Orthopedic Procedures,14,0.06824641609090812
+Disease Progression,Osteotomy,7,0.03676478701368984
+Disease Progression,Pain,2,0.01904848294398648
+Disease Progression,Postoperative Complications,8,0.03954971898479586
+Disease Progression,Postoperative Period,3,0.028038607704602213
+Disease Progression,Quality of Life,2,0.018521694664415903
+Disease Progression,Radiography,32,0.10561803898917942
+Disease Progression,Radius Fractures,1,0.009664655553706583
+Disease Progression,"Range of Motion, Articular",9,0.044151609840650044
+Disease Progression,Recovery of Function,1,0.009712858623572641
+Disease Progression,Recurrence,3,0.024715017480182865
+Disease Progression,Reoperation,5,0.03900777892675433
+Disease Progression,Scoliosis,60,0.2624670911505
+Disease Progression,Severity of Illness Index,12,0.0822110669710961
+Disease Progression,Slipped Capital Femoral Epiphyses,4,0.04007219498504305
+Disease Progression,Spinal Fusion,31,0.17742406176705666
+Disease Progression,Spine,10,0.09664655553706585
+Disease Progression,Thoracic Vertebrae,17,0.14481858928539693
+Disease Progression,Tibia,4,0.023821342883872734
+Disease Progression,Tibial Fractures,1,0.008793609016906588
+Disease Progression,"Tomography, X-Ray Computed",5,0.03660671329108892
+Elbow Joint,Epiphyses,13,0.08968930563633609
+Elbow Joint,Fracture Fixation,12,0.08757957619688772
+Elbow Joint,"Fracture Fixation, Internal",47,0.26018524622817485
+Elbow Joint,"Fracture Fixation, Intramedullary",7,0.04682300434634558
+Elbow Joint,Fracture Healing,10,0.0788306283067337
+Elbow Joint,"Fractures, Bone",6,0.035020714555746776
+Elbow Joint,Gait,1,0.007741014027782906
+Elbow Joint,Growth Plate,6,0.04603685958917732
+Elbow Joint,Humeral Fractures,78,0.39937556125303225
+Elbow Joint,Humerus,26,0.2109017230397974
+Elbow Joint,Incidence,7,0.04117219687957065
+Elbow Joint,Infant,23,0.06821382973270035
+Elbow Joint,Joint Instability,9,0.06491641382206836
+Elbow Joint,Knee Joint,1,0.005266222239668112
+Elbow Joint,Magnetic Resonance Imaging,11,0.05328641887721367
+Elbow Joint,Observer Variation,6,0.04965295254544219
+Elbow Joint,Orthopedic Procedures,6,0.024669642888363406
+Elbow Joint,Orthopedics,2,0.011499761741779593
+Elbow Joint,Osteotomy,20,0.08859797758818842
+Elbow Joint,Pain,2,0.01606645980340262
+Elbow Joint,Pediatrics,2,0.01638463841038081
+Elbow Joint,Postoperative Complications,20,0.08339561373123582
+Elbow Joint,Postoperative Period,4,0.03153225132269347
+Elbow Joint,Radiography,60,0.16703180342403273
+Elbow Joint,Radius Fractures,11,0.08966828511559591
+Elbow Joint,"Range of Motion, Articular",76,0.3144686994544672
+Elbow Joint,Recovery of Function,13,0.10650014966747526
+Elbow Joint,Reoperation,4,0.02632091653659236
+Elbow Joint,"Tomography, X-Ray Computed",7,0.043226350628425905
+Epiphyses,Femoral Fractures,5,0.03637542270760258
+Epiphyses,Femur,41,0.1903602872271423
+Epiphyses,Femur Head,14,0.0959466919454251
+Epiphyses,Fracture Fixation,5,0.03751242805052864
+Epiphyses,"Fracture Fixation, Internal",15,0.08536102970333705
+Epiphyses,"Fracture Fixation, Intramedullary",5,0.034380708208626445
+Epiphyses,Fracture Healing,9,0.07293249574894728
+Epiphyses,"Fractures, Bone",6,0.036000504010584244
+Epiphyses,Gait,1,0.007957587675990379
+Epiphyses,Growth Plate,26,0.20507436052146377
+Epiphyses,Hip Dislocation,3,0.01997338654842403
+Epiphyses,"Hip Dislocation, Congenital",3,0.018377261547332376
+Epiphyses,Hip Joint,10,0.05626864207579296
+Epiphyses,Humeral Fractures,6,0.031580697039994464
+Epiphyses,Humerus,7,0.058369825881996996
+Epiphyses,Incidence,3,0.01813889527575926
+Epiphyses,Infant,12,0.036585535886474306
+Epiphyses,"Infant, Newborn",3,0.018377261547332376
+Epiphyses,Joint Instability,4,0.029658936886675275
+Epiphyses,Knee Joint,22,0.11909826683508273
+Epiphyses,Lumbar Vertebrae,1,0.008732708617704102
+Epiphyses,Magnetic Resonance Imaging,14,0.0697164818325713
+Epiphyses,Observer Variation,6,0.0510421143578926
+Epiphyses,Orthopedic Procedures,19,0.08030614733384484
+Epiphyses,Orthopedics,2,0.011821495476532589
+Epiphyses,Osteotomy,14,0.06375370467359248
+Epiphyses,Pain,1,0.008257978997938136
+Epiphyses,Pediatrics,1,0.008421519210665189
+Epiphyses,Postoperative Complications,24,0.10287457002571611
+Epiphyses,Postoperative Period,2,0.01620722127754384
+Epiphyses,Radiography,61,0.1745666720900715
+Epiphyses,Radius Fractures,4,0.03351889925071894
+Epiphyses,"Range of Motion, Articular",15,0.06380264294736575
+Epiphyses,Recovery of Function,3,0.02526455763199557
+Epiphyses,Recurrence,5,0.0357151968278671
+Epiphyses,Reoperation,3,0.020292981026189986
+Epiphyses,Scoliosis,3,0.011378584492761384
+Epiphyses,Severity of Illness Index,4,0.023760326616446618
+Epiphyses,Slipped Capital Femoral Epiphyses,10,0.08686133839656661
+Epiphyses,Thoracic Vertebrae,1,0.007386160958462108
+Epiphyses,Tibia,38,0.1962154595989138
+Epiphyses,Tibial Fractures,6,0.04574691147293848
+Epiphyses,"Tomography, X-Ray Computed",11,0.06982754846636602
+Femoral Fractures,Femur,32,0.15240514559415252
+Femoral Fractures,Femur Head,2,0.014060123092698463
+Femoral Fractures,Fracture Fixation,13,0.10004737091691553
+Femoral Fractures,"Fracture Fixation, Internal",26,0.15177452814795434
+Femoral Fractures,"Fracture Fixation, Intramedullary",60,0.42320736951515897
+Femoral Fractures,Fracture Healing,17,0.141313822615248
+Femoral Fractures,"Fractures, Bone",7,0.043083653830260374
+Femoral Fractures,Gait,1,0.008162789355604239
+Femoral Fractures,Growth Plate,6,0.048545214628375105
+Femoral Fractures,Hip Dislocation,3,0.02048843867655574
+Femoral Fractures,Hip Joint,2,0.011543927413490255
+Femoral Fractures,Humeral Fractures,4,0.021596710639534004
+Femoral Fractures,Incidence,12,0.07442656609420774
+Femoral Fractures,Infant,29,0.09069499678404552
+Femoral Fractures,"Infant, Newborn",9,0.056553463581555836
+Femoral Fractures,Knee Joint,1,0.005553156561650238
+Femoral Fractures,Magnetic Resonance Imaging,4,0.020432644341993222
+Femoral Fractures,Observer Variation,1,0.00872638888259323
+Femoral Fractures,Orthopedic Procedures,5,0.021678156726081796
+Femoral Fractures,Orthopedics,2,0.012126335438855749
+Femoral Fractures,Osteotomy,8,0.037370123644747365
+Femoral Fractures,Pain,2,0.01694185368929243
+Femoral Fractures,Pediatrics,2,0.017277368511627204
+Femoral Fractures,Postoperative Complications,22,0.09673343933867318
+Femoral Fractures,Quality of Life,1,0.008236662258223169
+Femoral Fractures,Radiography,42,0.1232928651854289
+Femoral Fractures,Radius Fractures,2,0.017191624218032074
+Femoral Fractures,"Range of Motion, Articular",2,0.00872638888259323
+Femoral Fractures,Recurrence,3,0.021981709058345265
+Femoral Fractures,Reoperation,7,0.04857130719388628
+Femoral Fractures,Tibia,1,0.005296717158628724
+Femoral Fractures,Tibial Fractures,12,0.0938531668711012
+Femoral Fractures,"Tomography, X-Ray Computed",8,0.052093226107062324
+Femur,Femur Head,18,0.08075809809560577
+Femur,Fracture Fixation,10,0.04911529744089493
+Femur,"Fracture Fixation, Internal",10,0.03725460762046818
+Femur,"Fracture Fixation, Intramedullary",28,0.12604175824977623
+Femur,Fracture Healing,3,0.015915175351980757
+Femur,"Fractures, Bone",5,0.019639885081555192
+Femur,Gait,16,0.08335142371308261
+Femur,Growth Plate,30,0.15490694178861616
+Femur,Hip Dislocation,32,0.13947360875088133
+Femur,"Hip Dislocation, Congenital",18,0.0721844503771302
+Femur,Hip Joint,38,0.13997859770655052
+Femur,Humerus,6,0.03275316066191556
+Femur,Incidence,7,0.027707620208014566
+Femur,Infant,40,0.0798361845429961
+Femur,"Infant, Newborn",5,0.0200512362158695
+Femur,Joint Instability,9,0.04368674677985593
+Femur,Knee Joint,62,0.21972833130135422
+Femur,Lumbar Vertebrae,1,0.005716899751803175
+Femur,Magnetic Resonance Imaging,32,0.10432034454980296
+Femur,Observer Variation,7,0.038984058779272523
+Femur,Orthopedic Procedures,34,0.09407748844766228
+Femur,Orthopedics,2,0.007738985406969807
+Femur,Osteotomy,85,0.2534007661994978
+Femur,Pain,6,0.0324366975817775
+Femur,Postoperative Complications,40,0.11224535814973315
+Femur,Postoperative Period,9,0.047745526055942275
+Femur,Quality of Life,6,0.03153965648069338
+Femur,Radiography,106,0.19858615643780916
+Femur,"Range of Motion, Articular",25,0.06961439067727236
+Femur,Recovery of Function,5,0.027565892320998566
+Femur,Recurrence,12,0.05611460328821064
+Femur,Reoperation,21,0.09299412162881825
+Femur,Scoliosis,2,0.004966021403764738
+Femur,Severity of Illness Index,12,0.04666435511003168
+Femur,Slipped Capital Femoral Epiphyses,15,0.08529614103588012
+Femur,Spinal Fusion,2,0.0064973431298787545
+Femur,Spine,2,0.010971635216287011
+Femur,Tibia,103,0.3481757000062214
+Femur,Tibial Fractures,3,0.014974191759656025
+Femur,"Tomography, X-Ray Computed",17,0.07064714869461608
+Femur Head,Fracture Fixation,1,0.007249803804839262
+Femur Head,"Fracture Fixation, Internal",4,0.021996291188071258
+Femur Head,"Fracture Fixation, Intramedullary",1,0.006644554941850954
+Femur Head,"Fractures, Bone",2,0.01159600540033055
+Femur Head,Gait,1,0.007689578149010812
+Femur Head,Growth Plate,8,0.060974617929120185
+Femur Head,Hip Dislocation,25,0.16083906645468085
+Femur Head,"Hip Dislocation, Congenital",32,0.18942208060953844
+Femur Head,Hip Joint,41,0.22293146699880728
+Femur Head,Humerus,1,0.008057706429550381
+Femur Head,Incidence,7,0.04089862443545961
+Femur Head,Infant,25,0.07365280073384764
+Femur Head,"Infant, Newborn",6,0.035516640114288456
+Femur Head,Joint Instability,6,0.04299004716494399
+Femur Head,Knee Joint,2,0.010462460684517018
+Femur Head,Magnetic Resonance Imaging,17,0.0818045445753203
+Femur Head,Observer Variation,8,0.06576403858839269
+Femur Head,Orthopedic Procedures,20,0.08168574393372714
+Femur Head,Orthopedics,1,0.005711675259277725
+Femur Head,Osteotomy,35,0.15401624032861552
+Femur Head,Pain,5,0.039899261838564806
+Femur Head,Postoperative Complications,8,0.033136593566139
+Femur Head,Postoperative Period,5,0.03915341547791163
+Femur Head,Quality of Life,3,0.023277505529943888
+Femur Head,Radiography,48,0.13273755621054478
+Femur Head,"Range of Motion, Articular",16,0.06576403858839269
+Femur Head,Recurrence,1,0.006902463618310229
+Femur Head,Reoperation,3,0.019609518591683087
+Femur Head,Severity of Illness Index,15,0.08610031824458445
+Femur Head,Slipped Capital Femoral Epiphyses,20,0.16787174126735438
+Femur Head,Tibia,2,0.00997931436182874
+Femur Head,"Tomography, X-Ray Computed",15,0.09201241965223433
+Fracture Fixation,"Fracture Fixation, Internal",6,0.036119682191538494
+Fracture Fixation,"Fracture Fixation, Intramedullary",5,0.036369648372665396
+Fracture Fixation,Fracture Healing,18,0.1543033499620919
+Fracture Fixation,"Fractures, Bone",20,0.1269438337491021
+Fracture Fixation,Growth Plate,3,0.025031308716087945
+Fracture Fixation,Hip Dislocation,1,0.007042952122737638
+Fracture Fixation,Hip Joint,1,0.005952380952380952
+Fracture Fixation,Humeral Fractures,49,0.27282918445226656
+Fracture Fixation,Humerus,11,0.09703028940457657
+Fracture Fixation,Incidence,8,0.05116863709688908
+Fracture Fixation,Infant,19,0.06127820841949205
+Fracture Fixation,"Infant, Newborn",7,0.045360921162651446
+Fracture Fixation,Joint Instability,1,0.007843680088916862
+Fracture Fixation,Kyphosis,1,0.008532994750818965
+Fracture Fixation,Lumbar Vertebrae,1,0.009237899924561555
+Fracture Fixation,Orthopedic Procedures,3,0.013413457228942641
+Fracture Fixation,Orthopedics,5,0.03126343639517204
+Fracture Fixation,Osteotomy,10,0.04817277608467333
+Fracture Fixation,Pain,1,0.008735706972682653
+Fracture Fixation,Pediatrics,3,0.026726124191242435
+Fracture Fixation,Postoperative Complications,22,0.09975708632833959
+Fracture Fixation,Postoperative Period,3,0.025717224993681988
+Fracture Fixation,Radiography,41,0.12411939160860727
+Fracture Fixation,Radius Fractures,15,0.13296743760228547
+Fracture Fixation,"Range of Motion, Articular",11,0.04949534765597023
+Fracture Fixation,Recovery of Function,3,0.026726124191242435
+Fracture Fixation,Recurrence,1,0.0075562675574213
+Fracture Fixation,Reoperation,9,0.06440081861116377
+Fracture Fixation,Scoliosis,2,0.00802456064350956
+Fracture Fixation,Severity of Illness Index,3,0.01885115452718528
+Fracture Fixation,Slipped Capital Femoral Epiphyses,1,0.009188630773666188
+Fracture Fixation,Spinal Fusion,1,0.0052495065695726
+Fracture Fixation,Spine,2,0.01772899168030473
+Fracture Fixation,Thoracic Vertebrae,1,0.007813453848974923
+Fracture Fixation,Tibia,4,0.021849117511482073
+Fracture Fixation,Tibial Fractures,9,0.07259008777437409
+Fracture Fixation,"Tomography, X-Ray Computed",3,0.020145574100634507
+"Fracture Fixation, Internal","Fracture Fixation, Intramedullary",13,0.07172584367887189
+"Fracture Fixation, Internal",Fracture Healing,40,0.26009143821362346
+"Fracture Fixation, Internal","Fractures, Bone",29,0.13961845485482885
+"Fracture Fixation, Internal",Growth Plate,10,0.06328860409643688
+"Fracture Fixation, Internal",Hip Dislocation,2,0.010684346079267205
+"Fracture Fixation, Internal",Hip Joint,1,0.004514960273942312
+"Fracture Fixation, Internal",Humeral Fractures,80,0.33786868919974294
+"Fracture Fixation, Internal",Humerus,15,0.10036195573796253
+"Fracture Fixation, Internal",Incidence,4,0.019406046556194906
+"Fracture Fixation, Internal",Infant,24,0.05871200549173533
+"Fracture Fixation, Internal","Infant, Newborn",5,0.024576330844656043
+"Fracture Fixation, Internal",Joint Instability,3,0.017848607617497854
+"Fracture Fixation, Internal",Knee Joint,2,0.008687608773954483
+"Fracture Fixation, Internal",Lumbar Vertebrae,2,0.014014140394480831
+"Fracture Fixation, Internal",Magnetic Resonance Imaging,2,0.007991437765615629
+"Fracture Fixation, Internal",Orthopedic Procedures,3,0.01017428605618326
+"Fracture Fixation, Internal",Orthopedics,4,0.018970986498391063
+"Fracture Fixation, Internal",Osteotomy,12,0.04384763113405618
+"Fracture Fixation, Internal",Pain,3,0.01987845045301737
+"Fracture Fixation, Internal",Pediatrics,4,0.02702949513597944
+"Fracture Fixation, Internal",Postoperative Complications,41,0.14101592059787907
+"Fracture Fixation, Internal",Postoperative Period,4,0.026009143821362348
+"Fracture Fixation, Internal",Radiography,66,0.15155243971931867
+"Fracture Fixation, Internal",Radius Fractures,16,0.10758141157159819
+"Fracture Fixation, Internal","Range of Motion, Articular",56,0.1911273930269986
+"Fracture Fixation, Internal",Recovery of Function,16,0.10811798054391776
+"Fracture Fixation, Internal",Recurrence,3,0.017194588911882285
+"Fracture Fixation, Internal",Reoperation,15,0.08141479853885535
+"Fracture Fixation, Internal",Scoliosis,1,0.0030433680917880757
+"Fracture Fixation, Internal",Severity of Illness Index,2,0.009532567946517202
+"Fracture Fixation, Internal",Slipped Capital Femoral Epiphyses,1,0.006969698889724476
+"Fracture Fixation, Internal",Spinal Fusion,1,0.003981820688062471
+"Fracture Fixation, Internal",Tibia,9,0.03728890528714469
+"Fracture Fixation, Internal",Tibial Fractures,24,0.14682813043731147
+"Fracture Fixation, Internal","Tomography, X-Ray Computed",13,0.06621630780137167
+"Fracture Fixation, Intramedullary",Fracture Healing,32,0.2514157444218836
+"Fracture Fixation, Intramedullary","Fractures, Bone",12,0.06980756725957801
+"Fracture Fixation, Intramedullary",Gait,1,0.007715167498104596
+"Fracture Fixation, Intramedullary",Growth Plate,4,0.030588764516074902
+"Fracture Fixation, Intramedullary",Humeral Fractures,27,0.13778379803155377
+"Fracture Fixation, Intramedullary",Humerus,13,0.10509877084907762
+"Fracture Fixation, Intramedullary",Incidence,8,0.04689683054084394
+"Fracture Fixation, Intramedullary",Infant,21,0.06207423788637531
+"Fracture Fixation, Intramedullary","Infant, Newborn",2,0.011878277418329973
+"Fracture Fixation, Intramedullary",Joint Instability,1,0.007188851546895894
+"Fracture Fixation, Intramedullary",Magnetic Resonance Imaging,1,0.004828045495852676
+"Fracture Fixation, Intramedullary",Observer Variation,1,0.008247860988423226
+"Fracture Fixation, Intramedullary",Orthopedics,1,0.005730682550612528
+"Fracture Fixation, Intramedullary",Osteotomy,5,0.022075539284417398
+"Fracture Fixation, Intramedullary",Pain,2,0.016012815380508715
+"Fracture Fixation, Intramedullary",Postoperative Complications,34,0.14129917793697508
+"Fracture Fixation, Intramedullary",Postoperative Period,2,0.015713484026367724
+"Fracture Fixation, Intramedullary",Quality of Life,1,0.007784989441615229
+"Fracture Fixation, Intramedullary",Radiography,48,0.1331792797482871
+"Fracture Fixation, Intramedullary",Radius Fractures,14,0.11374222491833426
+"Fracture Fixation, Intramedullary","Range of Motion, Articular",14,0.05773502691896258
+"Fracture Fixation, Intramedullary",Recovery of Function,4,0.03265986323710904
+"Fracture Fixation, Intramedullary",Recurrence,4,0.027701734442577747
+"Fracture Fixation, Intramedullary",Reoperation,13,0.08525735865191389
+"Fracture Fixation, Intramedullary",Severity of Illness Index,1,0.005759122837209068
+"Fracture Fixation, Intramedullary",Slipped Capital Femoral Epiphyses,3,0.02526455763199557
+"Fracture Fixation, Intramedullary",Tibia,11,0.05506887917539348
+"Fracture Fixation, Intramedullary",Tibial Fractures,24,0.1774131050290975
+Fracture Healing,"Fractures, Bone",20,0.13711501163162118
+Fracture Healing,Gait,1,0.009092412093166349
+Fracture Healing,Growth Plate,4,0.03604920469572501
+Fracture Healing,Hip Dislocation,1,0.007607257743127307
+Fracture Healing,Humeral Fractures,20,0.12028130608117203
+Fracture Healing,Humerus,1,0.009527699174583824
+Fracture Healing,Incidence,2,0.01381711120482797
+Fracture Healing,Infant,8,0.02786864415647167
+Fracture Healing,"Infant, Newborn",1,0.0069993420927634675
+Fracture Healing,Knee Joint,1,0.006185580158543379
+Fracture Healing,Kyphosis,1,0.009216687726822183
+Fracture Healing,Lumbar Vertebrae,1,0.009978072334820828
+Fracture Healing,Observer Variation,2,0.019440394783993478
+Fracture Healing,Orthopedic Procedures,1,0.004829396564997872
+Fracture Healing,Orthopedics,1,0.006753674153942566
+Fracture Healing,Osteotomy,6,0.031219527052723132
+Fracture Healing,Pain,3,0.028306925853614894
+Fracture Healing,Postoperative Complications,21,0.10285224239224083
+Fracture Healing,Postoperative Period,1,0.009259259259259259
+Fracture Healing,Radiography,50,0.16349300663811467
+Fracture Healing,Radius Fractures,11,0.10532224809726144
+Fracture Healing,"Range of Motion, Articular",18,0.08748177652797065
+Fracture Healing,Recovery of Function,7,0.06735753140545633
+Fracture Healing,Recurrence,2,0.016323403562479726
+Fracture Healing,Reoperation,4,0.030915926384011222
+Fracture Healing,Severity of Illness Index,3,0.020361574059384203
+Fracture Healing,Spinal Fusion,1,0.005670115145331431
+Fracture Healing,Thoracic Vertebrae,1,0.008439494725697222
+Fracture Healing,Tibia,7,0.04129955231527934
+Fracture Healing,Tibial Fractures,28,0.24393057429501447
+Fracture Healing,"Tomography, X-Ray Computed",5,0.03626617832410372
+"Fractures, Bone",Growth Plate,2,0.013345795227145574
+"Fractures, Bone",Hip Dislocation,2,0.011265147726483323
+"Fractures, Bone",Hip Joint,2,0.009520787531182656
+"Fractures, Bone",Humeral Fractures,4,0.017811762496977412
+"Fractures, Bone",Humerus,3,0.021163527446959506
+"Fractures, Bone",Incidence,22,0.1125352817957842
+"Fractures, Bone",Infant,41,0.10575197201782606
+"Fractures, Bone","Infant, Newborn",12,0.06218952373559972
+"Fractures, Bone",Joint Instability,3,0.018818858920464622
+"Fractures, Bone",Knee Joint,1,0.004579933835089803
+"Fractures, Bone",Lumbar Vertebrae,2,0.014775949845901247
+"Fractures, Bone",Magnetic Resonance Imaging,3,0.012638779150651437
+"Fractures, Bone",Observer Variation,3,0.021591116651137644
+"Fractures, Bone",Orthopedic Procedures,15,0.05363680406085496
+"Fractures, Bone",Orthopedics,10,0.05000562594939676
+"Fractures, Bone",Osteotomy,3,0.01155779770041318
+"Fractures, Bone",Pain,4,0.02794539216725168
+"Fractures, Bone",Pediatrics,5,0.03562352499395482
+"Fractures, Bone",Postoperative Complications,11,0.039890172993802625
+"Fractures, Bone",Postoperative Period,1,0.00685575058158106
+"Fractures, Bone",Quality of Life,5,0.03396569837879124
+"Fractures, Bone",Radiography,40,0.09684293258969488
+"Fractures, Bone",Radius Fractures,6,0.042536078658432154
+"Fractures, Bone","Range of Motion, Articular",11,0.03958371386041901
+"Fractures, Bone",Recovery of Function,7,0.04987293499153675
+"Fractures, Bone",Recurrence,4,0.024172383628840187
+"Fractures, Bone",Reoperation,6,0.03433620460654294
+"Fractures, Bone",Scoliosis,4,0.012835223002214742
+"Fractures, Bone",Severity of Illness Index,3,0.01507613830554914
+"Fractures, Bone",Spinal Fusion,1,0.004198272682165653
+"Fractures, Bone",Spine,1,0.007089346443072025
+"Fractures, Bone",Tibia,5,0.02184218458491963
+"Fractures, Bone",Tibial Fractures,5,0.03225202411992006
+"Fractures, Bone","Tomography, X-Ray Computed",8,0.04296358767810755
+Gait,Hip Dislocation,2,0.01494035761667992
+Gait,"Hip Dislocation, Congenital",3,0.020619652471058063
+Gait,Hip Joint,16,0.10101525445522107
+Gait,Infant,11,0.03762888977654523
+Gait,Joint Instability,2,0.016638958140993042
+Gait,Knee Joint,27,0.1640012166280786
+Gait,Magnetic Resonance Imaging,2,0.011174753906691854
+Gait,Observer Variation,1,0.009545044354015157
+Gait,Orthopedic Procedures,24,0.11381695878889271
+Gait,Orthopedics,2,0.013263952726932276
+Gait,Osteotomy,17,0.08686140642703682
+Gait,Pain,3,0.027796849374791294
+Gait,Postoperative Period,8,0.07273929674533079
+Gait,Quality of Life,2,0.018018749253911177
+Gait,Radiography,13,0.04174220580298292
+Gait,"Range of Motion, Articular",42,0.2004459314343183
+Gait,Recovery of Function,6,0.056694670951384085
+Gait,Recurrence,4,0.03205852818187507
+Gait,Reoperation,1,0.007589709258986453
+Gait,Scoliosis,2,0.008511331870602443
+Gait,Severity of Illness Index,8,0.05331911679747279
+Gait,Slipped Capital Femoral Epiphyses,1,0.009746014694818131
+Gait,Tibia,10,0.057936221832415195
+Gait,"Tomography, X-Ray Computed",1,0.007122536028727372
+Growth Plate,"Hip Dislocation, Congenital",2,0.013625318655221461
+Growth Plate,Hip Joint,7,0.043804790253153904
+Growth Plate,Humeral Fractures,3,0.017560983967156763
+Growth Plate,Humerus,4,0.03709432560497715
+Growth Plate,Incidence,1,0.006724294246706929
+Growth Plate,Infant,10,0.033906682950377666
+Growth Plate,Joint Instability,3,0.024738534799764674
+Growth Plate,Knee Joint,17,0.10235022759138974
+Growth Plate,Lumbar Vertebrae,1,0.009711942445801083
+Growth Plate,Magnetic Resonance Imaging,18,0.09968666405323516
+Growth Plate,Observer Variation,1,0.009460945407607457
+Growth Plate,Orthopedic Procedures,10,0.04700589443867867
+Growth Plate,Osteotomy,10,0.05064476045523033
+Growth Plate,Pain,1,0.009183979479633063
+Growth Plate,Postoperative Complications,9,0.04290386638462706
+Growth Plate,Postoperative Period,4,0.03604920469572501
+Growth Plate,Radiography,48,0.15276711099903065
+Growth Plate,Radius Fractures,6,0.05591626286080746
+Growth Plate,"Range of Motion, Articular",3,0.014191418111411185
+Growth Plate,Recovery of Function,2,0.01873171623163388
+Growth Plate,Recurrence,3,0.023832051512367718
+Growth Plate,Reoperation,2,0.015045676540765008
+Growth Plate,Scoliosis,1,0.0042181703503518
+Growth Plate,Slipped Capital Femoral Epiphyses,13,0.12558188565128625
+Growth Plate,Spine,1,0.00931937714346791
+Growth Plate,Thoracic Vertebrae,1,0.00821440096816907
+Growth Plate,Tibia,25,0.14356440147104763
+Growth Plate,Tibial Fractures,7,0.05935614662907045
+Growth Plate,"Tomography, X-Ray Computed",6,0.042358687104367874
+Hip Dislocation,"Hip Dislocation, Congenital",30,0.17251638983558856
+Hip Dislocation,Hip Joint,38,0.20072413549802268
+Hip Dislocation,Humerus,1,0.00782780363856437
+Hip Dislocation,Incidence,14,0.07946340660763747
+Hip Dislocation,Infant,42,0.12020624478122452
+Hip Dislocation,"Infant, Newborn",9,0.05175491695067657
+Hip Dislocation,Joint Instability,7,0.048724029059099144
+Hip Dislocation,Knee Joint,1,0.005081972676135886
+Hip Dislocation,Lumbar Vertebrae,2,0.016395645894598822
+Hip Dislocation,Magnetic Resonance Imaging,10,0.046747349500422856
+Hip Dislocation,Observer Variation,5,0.03992978531249624
+Hip Dislocation,Orthopedic Procedures,10,0.03967754156680948
+Hip Dislocation,Orthopedics,5,0.027743547601154706
+Hip Dislocation,Osteotomy,57,0.2436698586202241
+Hip Dislocation,Pain,5,0.038760854559127644
+Hip Dislocation,Pediatrics,2,0.015811388300841896
+Hip Dislocation,Postoperative Complications,14,0.05633449324821942
+Hip Dislocation,Postoperative Period,6,0.045643546458763846
+Hip Dislocation,Quality of Life,4,0.030151134457776358
+Hip Dislocation,Radiography,54,0.14506906852266038
+Hip Dislocation,"Range of Motion, Articular",12,0.04791574237499549
+Hip Dislocation,Recurrence,5,0.03352761129911376
+Hip Dislocation,Reoperation,6,0.03810003810005715
+Hip Dislocation,Scoliosis,13,0.04628709246654066
+Hip Dislocation,Severity of Illness Index,9,0.050186220383865436
+Hip Dislocation,Slipped Capital Femoral Epiphyses,4,0.03261640365267211
+Hip Dislocation,Spinal Fusion,3,0.013975424859373685
+Hip Dislocation,Thoracic Vertebrae,1,0.006933752452815364
+Hip Dislocation,Tibia,1,0.004847292089559258
+Hip Dislocation,"Tomography, X-Ray Computed",12,0.07150969419341942
+"Hip Dislocation, Congenital",Hip Joint,40,0.19440394783993478
+"Hip Dislocation, Congenital",Incidence,14,0.07311328017059769
+"Hip Dislocation, Congenital",Infant,119,0.31336738271195425
+"Hip Dislocation, Congenital","Infant, Newborn",35,0.18518518518518517
+"Hip Dislocation, Congenital",Joint Instability,11,0.0704477177194065
+"Hip Dislocation, Congenital",Knee Joint,1,0.004675859089760361
+"Hip Dislocation, Congenital",Magnetic Resonance Imaging,19,0.08172213089798061
+"Hip Dislocation, Congenital",Observer Variation,6,0.044086671417740544
+"Hip Dislocation, Congenital",Orthopedic Procedures,24,0.08761633572681567
+"Hip Dislocation, Congenital",Orthopedics,5,0.025526488924709403
+"Hip Dislocation, Congenital",Osteotomy,46,0.18093137204789045
+"Hip Dislocation, Congenital",Pain,3,0.021398024625545645
+"Hip Dislocation, Congenital",Pediatrics,2,0.014547859349066158
+"Hip Dislocation, Congenital",Postoperative Complications,16,0.05923732357120093
+"Hip Dislocation, Congenital",Postoperative Period,8,0.05599473674210774
+"Hip Dislocation, Congenital",Quality of Life,2,0.013870839642941316
+"Hip Dislocation, Congenital",Radiography,38,0.09392771310389704
+"Hip Dislocation, Congenital","Range of Motion, Articular",12,0.044086671417740544
+"Hip Dislocation, Congenital",Recovery of Function,3,0.02182178902359924
+"Hip Dislocation, Congenital",Recurrence,4,0.02467866650083837
+"Hip Dislocation, Congenital",Reoperation,6,0.03505536546997459
+"Hip Dislocation, Congenital",Scoliosis,4,0.013104052657745498
+"Hip Dislocation, Congenital",Severity of Illness Index,10,0.051306344059956675
+"Hip Dislocation, Congenital",Slipped Capital Femoral Epiphyses,2,0.015004971220211456
+"Hip Dislocation, Congenital","Tomography, X-Ray Computed",11,0.06031223870464549
+Hip Joint,Incidence,5,0.02398529863916676
+Hip Joint,Infant,55,0.13303821564758142
+Hip Joint,"Infant, Newborn",11,0.05346108565598206
+Hip Joint,Joint Instability,16,0.09412416106700233
+Hip Joint,Knee Joint,17,0.07301586410405526
+Hip Joint,Lumbar Vertebrae,1,0.006928424943421166
+Hip Joint,Magnetic Resonance Imaging,28,0.11062441971717744
+Hip Joint,Observer Variation,8,0.05399492471560388
+Hip Joint,Orthopedic Procedures,22,0.07377401475918453
+Hip Joint,Orthopedics,4,0.018758061837103223
+Hip Joint,Osteotomy,46,0.166196077492123
+Hip Joint,Pain,8,0.052414241836095915
+Hip Joint,Postoperative Complications,15,0.05101214641790092
+Hip Joint,Postoperative Period,11,0.07072236873262545
+Hip Joint,Quality of Life,2,0.012741179785940639
+Hip Joint,Radiography,61,0.13849907722179958
+Hip Joint,"Range of Motion, Articular",40,0.13498731178900972
+Hip Joint,Recovery of Function,2,0.013363062095621218
+Hip Joint,Recurrence,8,0.045337605344527805
+Hip Joint,Reoperation,8,0.042933879074109185
+Hip Joint,Scoliosis,2,0.0060184204826321695
+Hip Joint,Severity of Illness Index,18,0.08483019537233376
+Hip Joint,Slipped Capital Femoral Epiphyses,25,0.172286827006241
+Hip Joint,Spine,1,0.006648371880114273
+Hip Joint,Thoracic Vertebrae,1,0.005860090386731192
+Hip Joint,Tibia,7,0.02867696673382022
+Hip Joint,"Tomography, X-Ray Computed",18,0.09065508345285528
+Humeral Fractures,Humerus,67,0.4146242836214824
+Humeral Fractures,Incidence,14,0.06282133887905209
+Humeral Fractures,Infant,50,0.11313259597749946
+Humeral Fractures,"Infant, Newborn",8,0.036369648372665396
+Humeral Fractures,Joint Instability,6,0.033016908987210894
+Humeral Fractures,Magnetic Resonance Imaging,3,0.011087107424795298
+Humeral Fractures,Observer Variation,11,0.06944798743796449
+Humeral Fractures,Orthopedic Procedures,13,0.04077820607481527
+Humeral Fractures,Orthopedics,12,0.05263968047576973
+Humeral Fractures,Osteotomy,16,0.05407380704358752
+Humeral Fractures,Pain,3,0.018385887669204754
+Humeral Fractures,Pediatrics,6,0.0375
+Humeral Fractures,Postoperative Complications,43,0.13679014836280853
+Humeral Fractures,Postoperative Period,14,0.08419691425682042
+Humeral Fractures,Radiography,82,0.17415458942033737
+Humeral Fractures,Radius Fractures,8,0.04975185951049946
+Humeral Fractures,"Range of Motion, Articular",62,0.19571705550699084
+Humeral Fractures,Recovery of Function,12,0.075
+Humeral Fractures,Recurrence,1,0.005301180810499818
+Humeral Fractures,Reoperation,17,0.0853420536958905
+Humeral Fractures,Severity of Illness Index,2,0.008816820198232479
+Humeral Fractures,Tibial Fractures,2,0.011316968255314816
+Humeral Fractures,"Tomography, X-Ray Computed",5,0.023555573795137782
+Humerus,Infant,16,0.05735319651209926
+Humerus,"Infant, Newborn",4,0.028809054380096195
+Humerus,Joint Instability,3,0.026153289048297074
+Humerus,Magnetic Resonance Imaging,6,0.035129190961214425
+Humerus,Observer Variation,6,0.06001200360120042
+Humerus,Orthopedic Procedures,1,0.004969408067935364
+Humerus,Orthopedics,3,0.020848420114464247
+Humerus,Osteotomy,12,0.06424925662032356
+Humerus,Pain,2,0.019418390934515434
+Humerus,Postoperative Complications,9,0.04535746469743801
+Humerus,Postoperative Period,7,0.06669389422208677
+Humerus,Radiography,34,0.1143983828220564
+Humerus,"Range of Motion, Articular",14,0.07001400420140048
+Humerus,Recovery of Function,2,0.019802950859533486
+Humerus,Recurrence,1,0.008398321847026383
+Humerus,Reoperation,4,0.0318122257993673
+Humerus,Tibia,2,0.012141968209867599
+Humerus,"Tomography, X-Ray Computed",4,0.029854071701326607
+Incidence,Infant,58,0.15075261685387845
+Incidence,"Infant, Newborn",21,0.10966992025589654
+Incidence,Joint Instability,3,0.018963807343765904
+Incidence,Knee Joint,8,0.036921678732131605
+Incidence,Kyphosis,3,0.020630375880391388
+Incidence,Lumbar Vertebrae,3,0.022334637879725967
+Incidence,Magnetic Resonance Imaging,13,0.055189882668981394
+Incidence,Observer Variation,1,0.007252472608097279
+Incidence,Orthopedic Procedures,27,0.09728987509177156
+Incidence,Orthopedics,4,0.020156313634458526
+Incidence,Osteotomy,13,0.050469550214804454
+Incidence,Pain,3,0.021120476888855714
+Incidence,Pediatrics,2,0.01435916317235476
+Incidence,Postoperative Complications,33,0.12059225675070155
+Incidence,Postoperative Period,6,0.04145133361448391
+Incidence,Radiography,34,0.08295051870032825
+Incidence,Radius Fractures,7,0.05000765481875323
+Incidence,"Range of Motion, Articular",3,0.010878708912145919
+Incidence,Recovery of Function,3,0.021538744758532142
+Incidence,Recurrence,2,0.01217928324225964
+Incidence,Reoperation,8,0.046134229627601074
+Incidence,Scoliosis,19,0.06143689752767177
+Incidence,Severity of Illness Index,12,0.06076903674611204
+Incidence,Slipped Capital Femoral Epiphyses,3,0.022215518961695276
+Incidence,Spinal Fusion,10,0.04230609021390079
+Incidence,Spine,7,0.05000765481875323
+Incidence,Thoracic Vertebrae,2,0.012593819210851906
+Incidence,Tibia,2,0.008804167823054444
+Incidence,Tibial Fractures,8,0.052000702014215826
+Incidence,"Tomography, X-Ray Computed",6,0.032470879463311425
+Infant,"Infant, Newborn",149,0.39236756322757294
+Infant,Joint Instability,18,0.057374033278095364
+Infant,Knee Joint,30,0.06981541159760972
+Infant,Kyphosis,14,0.048545895615864046
+Infant,Lumbar Vertebrae,10,0.03754017188099858
+Infant,Magnetic Resonance Imaging,76,0.16269278994514957
+Infant,Observer Variation,18,0.06582595950631773
+Infant,Orthopedic Procedures,80,0.1453558331092453
+Infant,Orthopedics,8,0.020327300108458405
+Infant,Osteotomy,50,0.0978801626436392
+Infant,Pain,15,0.05324910595501646
+Infant,Pediatrics,5,0.018101215356399913
+Infant,Postoperative Complications,51,0.09397541554723997
+Infant,Postoperative Period,14,0.048770127273825424
+Infant,Quality of Life,7,0.024162364327087193
+Infant,Radiography,167,0.2054448486412838
+Infant,Radius Fractures,11,0.03962504142875977
+Infant,"Range of Motion, Articular",69,0.12616642238710898
+Infant,Recovery of Function,14,0.050683402997919756
+Infant,Recurrence,51,0.15660315488632526
+Infant,Reoperation,38,0.1104982699867423
+Infant,Scoliosis,56,0.09130662674451956
+Infant,Severity of Illness Index,45,0.11490851604014111
+Infant,Spinal Fusion,20,0.04266497375409482
+Infant,Spine,14,0.050431870909330614
+Infant,Thoracic Vertebrae,17,0.0539777746976159
+Infant,Tibia,32,0.07103083025598823
+Infant,Tibial Fractures,13,0.042608982950766934
+Infant,"Tomography, X-Ray Computed",19,0.0518483569156981
+"Infant, Newborn",Joint Instability,5,0.0320216898724575
+"Infant, Newborn",Knee Joint,7,0.03273101362832253
+"Infant, Newborn",Kyphosis,1,0.006967161039117918
+"Infant, Newborn",Lumbar Vertebrae,1,0.007542713703357007
+"Infant, Newborn",Magnetic Resonance Imaging,10,0.04301164784104243
+"Infant, Newborn",Observer Variation,1,0.007347778569623423
+"Infant, Newborn",Orthopedic Procedures,10,0.03650680655283986
+"Infant, Newborn",Orthopedics,4,0.020421191139767522
+"Infant, Newborn",Osteotomy,3,0.011799872090079811
+"Infant, Newborn",Pain,5,0.03566337437590941
+"Infant, Newborn",Pediatrics,5,0.036369648372665396
+"Infant, Newborn",Postoperative Complications,8,0.029618661785600464
+"Infant, Newborn",Postoperative Period,7,0.04899539464934427
+"Infant, Newborn",Quality of Life,2,0.013870839642941316
+"Infant, Newborn",Radiography,29,0.07168167578981616
+"Infant, Newborn",Radius Fractures,2,0.014475661090264911
+"Infant, Newborn","Range of Motion, Articular",17,0.0624561178417991
+"Infant, Newborn",Recovery of Function,3,0.02182178902359924
+"Infant, Newborn",Recurrence,20,0.12339333250419185
+"Infant, Newborn",Reoperation,6,0.03505536546997459
+"Infant, Newborn",Scoliosis,9,0.029484118479927372
+"Infant, Newborn",Severity of Illness Index,21,0.10774332252590903
+"Infant, Newborn",Spinal Fusion,1,0.004286204165613664
+"Infant, Newborn",Spine,2,0.014475661090264911
+"Infant, Newborn",Thoracic Vertebrae,1,0.006379658352924606
+"Infant, Newborn",Tibia,6,0.02675959461661983
+"Infant, Newborn","Tomography, X-Ray Computed",4,0.021931723165325635
+Joint Instability,Knee Joint,22,0.12451456127293807
+Joint Instability,Lumbar Vertebrae,1,0.009129850594412946
+Joint Instability,Magnetic Resonance Imaging,28,0.1457740297916459
+Joint Instability,Observer Variation,3,0.026681691701343872
+Joint Instability,Orthopedic Procedures,15,0.06628284645582307
+Joint Instability,Osteotomy,18,0.08569679835600635
+Joint Instability,Pain,4,0.03453412578549853
+Joint Instability,Pediatrics,1,0.008804509063256237
+Joint Instability,Postoperative Complications,15,0.06722065680136818
+Joint Instability,Postoperative Period,6,0.05083285677753489
+Joint Instability,Quality of Life,4,0.03357908003395431
+Joint Instability,Radiography,22,0.06582166739726565
+Joint Instability,Radius Fractures,1,0.00876081395948087
+Joint Instability,"Range of Motion, Articular",29,0.1289615098898287
+Joint Instability,Recovery of Function,6,0.05282705437953743
+Joint Instability,Recurrence,21,0.15682562949313916
+Joint Instability,Reoperation,5,0.03535975930552322
+Joint Instability,Scoliosis,2,0.007930702904267029
+Joint Instability,Severity of Illness Index,8,0.049681774940440654
+Joint Instability,Slipped Capital Femoral Epiphyses,3,0.027243473132161772
+Joint Instability,Spinal Fusion,7,0.036316747037940265
+Joint Instability,Thoracic Vertebrae,2,0.015444130559980606
+Joint Instability,Tibia,14,0.07557747220148055
+Joint Instability,Tibial Fractures,1,0.007971227965800196
+Joint Instability,"Tomography, X-Ray Computed",10,0.06636648415023737
+Knee Joint,Magnetic Resonance Imaging,51,0.19385610231982559
+Knee Joint,Observer Variation,3,0.01948051948051948
+Knee Joint,Orthopedic Procedures,24,0.0774298299259283
+Knee Joint,Orthopedics,4,0.018046969708562368
+Knee Joint,Osteotomy,17,0.05909193145150834
+Knee Joint,Pain,10,0.06303411320741241
+Knee Joint,Pediatrics,1,0.00642824346533225
+Knee Joint,Postoperative Complications,26,0.08506913417939117
+Knee Joint,Postoperative Period,10,0.06185580158543379
+Knee Joint,Quality of Life,4,0.024516358635026988
+Knee Joint,Radiography,44,0.09611386626644254
+Knee Joint,"Range of Motion, Articular",60,0.19480519480519481
+Knee Joint,Recovery of Function,10,0.0642824346533225
+Knee Joint,Recurrence,15,0.08178547416873642
+Knee Joint,Reoperation,10,0.051632894022460435
+Knee Joint,Severity of Illness Index,12,0.054409600151325434
+Knee Joint,Slipped Capital Femoral Epiphyses,1,0.006630226886267934
+Knee Joint,Spine,1,0.006396341315729926
+Knee Joint,Tibia,61,0.2404259460953242
+Knee Joint,Tibial Fractures,9,0.052378723608911985
+Knee Joint,"Tomography, X-Ray Computed",7,0.03391829578384711
+Kyphosis,Lumbar Vertebrae,21,0.20857611384065833
+Kyphosis,Magnetic Resonance Imaging,2,0.01132749111310883
+Kyphosis,Observer Variation,1,0.009675506592551376
+Kyphosis,Orthopedic Procedures,11,0.05287911557770485
+Kyphosis,Osteotomy,5,0.02589665686416238
+Kyphosis,Pain,5,0.046961297297834034
+Kyphosis,Postoperative Complications,15,0.07312811143880878
+Kyphosis,Postoperative Period,9,0.08295018954139965
+Kyphosis,Quality of Life,7,0.06392760709681124
+Kyphosis,Radiography,32,0.10415443883001542
+Kyphosis,Reoperation,6,0.046160675161230395
+Kyphosis,Scoliosis,95,0.40981410008444275
+Kyphosis,Severity of Illness Index,7,0.04729189997244065
+Kyphosis,Spinal Fusion,64,0.3612189127885847
+Kyphosis,Spine,17,0.16202237184447343
+Kyphosis,Thoracic Vertebrae,41,0.3444283820680718
+Kyphosis,"Tomography, X-Ray Computed",4,0.02887954911289539
+Lumbar Vertebrae,Magnetic Resonance Imaging,15,0.09197435867039813
+Lumbar Vertebrae,Observer Variation,5,0.05237396965048332
+Lumbar Vertebrae,Orthopedic Procedures,7,0.036430179603867505
+Lumbar Vertebrae,Orthopedics,3,0.021833922351767
+Lumbar Vertebrae,Osteotomy,1,0.005607192585437408
+Lumbar Vertebrae,Pediatrics,1,0.010369516947304253
+Lumbar Vertebrae,Postoperative Complications,10,0.052779451597112795
+Lumbar Vertebrae,Postoperative Period,3,0.02993421700446248
+Lumbar Vertebrae,Quality of Life,1,0.009886946477802763
+Lumbar Vertebrae,Radiography,30,0.10571115901141477
+Lumbar Vertebrae,"Range of Motion, Articular",6,0.031424381790289994
+Lumbar Vertebrae,Recovery of Function,1,0.010369516947304253
+Lumbar Vertebrae,Recurrence,1,0.008795309480832313
+Lumbar Vertebrae,Reoperation,5,0.04164498221728405
+Lumbar Vertebrae,Scoliosis,50,0.23350977771444723
+Lumbar Vertebrae,Severity of Illness Index,6,0.043884559904114946
+Lumbar Vertebrae,Spinal Fusion,42,0.2566324512873683
+Lumbar Vertebrae,Spine,2,0.020636110014160974
+Lumbar Vertebrae,Thoracic Vertebrae,51,0.4638280677436403
+Lumbar Vertebrae,"Tomography, X-Ray Computed",14,0.10942844490912643
+Magnetic Resonance Imaging,Observer Variation,8,0.0477852577146909
+Magnetic Resonance Imaging,Orthopedic Procedures,19,0.05638652504941243
+Magnetic Resonance Imaging,Orthopedics,5,0.020750997057484753
+Magnetic Resonance Imaging,Osteotomy,11,0.03517196364351457
+Magnetic Resonance Imaging,Pain,6,0.0347897705282035
+Magnetic Resonance Imaging,Pediatrics,5,0.02956561979945413
+Magnetic Resonance Imaging,Postoperative Complications,9,0.027087307660838313
+Magnetic Resonance Imaging,Postoperative Period,6,0.03413943709994594
+Magnetic Resonance Imaging,Quality of Life,3,0.01691382744398297
+Magnetic Resonance Imaging,Radiography,49,0.09845870457734822
+Magnetic Resonance Imaging,"Range of Motion, Articular",23,0.06869130796486818
+Magnetic Resonance Imaging,Recovery of Function,5,0.02956561979945413
+Magnetic Resonance Imaging,Recurrence,10,0.050154462826047914
+Magnetic Resonance Imaging,Reoperation,5,0.02374767729390398
+Magnetic Resonance Imaging,Scoliosis,17,0.0452733305983508
+Magnetic Resonance Imaging,Severity of Illness Index,12,0.05004955273364914
+Magnetic Resonance Imaging,Slipped Capital Femoral Epiphyses,4,0.024395686735973313
+Magnetic Resonance Imaging,Spinal Fusion,10,0.03484341708362878
+Magnetic Resonance Imaging,Spine,3,0.017651334751239395
+Magnetic Resonance Imaging,Thoracic Vertebrae,10,0.051861527881787856
+Magnetic Resonance Imaging,Tibia,24,0.08701365405744448
+Magnetic Resonance Imaging,Tibial Fractures,10,0.053534908915060735
+Magnetic Resonance Imaging,"Tomography, X-Ray Computed",42,0.18720176535917565
+Observer Variation,Orthopedic Procedures,4,0.020279241171076462
+Observer Variation,Orthopedics,11,0.07798869052628739
+Observer Variation,Osteotomy,4,0.021849117511482073
+Observer Variation,Pediatrics,4,0.04040610178208843
+Observer Variation,Postoperative Complications,1,0.005141541076776389
+Observer Variation,Postoperative Period,1,0.009720197391996739
+Observer Variation,Radiography,55,0.1887950944519407
+Observer Variation,Radius Fractures,2,0.020102786992294053
+Observer Variation,"Range of Motion, Articular",6,0.030612244897959183
+Observer Variation,Reoperation,1,0.008113740489243784
+Observer Variation,Scoliosis,16,0.07279197203411222
+Observer Variation,Severity of Illness Index,7,0.049875466805381644
+Observer Variation,Slipped Capital Femoral Epiphyses,2,0.020837855928270654
+Observer Variation,Spinal Fusion,3,0.017857142857142856
+Observer Variation,Spine,4,0.04020557398458811
+Observer Variation,Thoracic Vertebrae,4,0.0354384955969167
+Observer Variation,Tibia,7,0.043355498476206004
+Observer Variation,Tibial Fractures,4,0.036581965695113135
+Observer Variation,"Tomography, X-Ray Computed",7,0.05330017908890261
+Orthopedic Procedures,Orthopedics,35,0.1232891254734242
+Orthopedic Procedures,Osteotomy,18,0.04884995845380647
+Orthopedic Procedures,Pain,4,0.019685573349566002
+Orthopedic Procedures,Pediatrics,16,0.0803016981165593
+Orthopedic Procedures,Postoperative Complications,51,0.13028105608293722
+Orthopedic Procedures,Postoperative Period,19,0.09175853473495957
+Orthopedic Procedures,Quality of Life,10,0.04785291562939533
+Orthopedic Procedures,Radiography,78,0.1330271856937964
+Orthopedic Procedures,Radius Fractures,2,0.009987897007873992
+Orthopedic Procedures,"Range of Motion, Articular",56,0.14195468819753523
+Orthopedic Procedures,Recovery of Function,17,0.08532055424884426
+Orthopedic Procedures,Recurrence,19,0.08088182601015018
+Orthopedic Procedures,Reoperation,17,0.06853111832534593
+Orthopedic Procedures,Scoliosis,43,0.09719630217841306
+Orthopedic Procedures,Severity of Illness Index,24,0.08496067606877364
+Orthopedic Procedures,Slipped Capital Femoral Epiphyses,20,0.10353109693509874
+Orthopedic Procedures,Spinal Fusion,10,0.029573893374486505
+Orthopedic Procedures,Spine,19,0.09488502157480293
+Orthopedic Procedures,Thoracic Vertebrae,14,0.06162559225996293
+Orthopedic Procedures,Tibia,21,0.06462242081230463
+Orthopedic Procedures,Tibial Fractures,1,0.004543858842164876
+Orthopedic Procedures,"Tomography, X-Ray Computed",12,0.045397261820627734
+Orthopedics,Osteotomy,2,0.00759047446635433
+Orthopedics,Pain,4,0.02752930850617836
+Orthopedics,Pediatrics,73,0.5123595566308253
+Orthopedics,Postoperative Complications,2,0.007144771177229273
+Orthopedics,Quality of Life,5,0.03345997736232537
+Orthopedics,Radiography,21,0.050085536455280376
+Orthopedics,Radius Fractures,9,0.06285412770499384
+Orthopedics,"Range of Motion, Articular",1,0.0035449404784676083
+Orthopedics,Recurrence,2,0.011906238464383677
+Orthopedics,Reoperation,4,0.02254997804020786
+Orthopedics,Scoliosis,9,0.028449263700875523
+Orthopedics,Slipped Capital Femoral Epiphyses,1,0.007239157978531079
+Orthopedics,Spinal Fusion,2,0.008271527783091086
+Orthopedics,Spine,4,0.02793516786888615
+Orthopedics,Thoracic Vertebrae,1,0.006155740519337799
+Orthopedics,Tibia,2,0.008606789044696828
+Orthopedics,Tibial Fractures,4,0.02541745463100592
+Orthopedics,"Tomography, X-Ray Computed",3,0.01587146083839318
+Osteotomy,Pain,6,0.031814238148788886
+Osteotomy,Postoperative Complications,59,0.16238477439777443
+Osteotomy,Postoperative Period,23,0.11967485370210534
+Osteotomy,Quality of Life,7,0.03609014645190185
+Osteotomy,Radiography,110,0.20212530400931866
+Osteotomy,Radius Fractures,6,0.03228326941476506
+Osteotomy,"Range of Motion, Articular",51,0.13928812413569822
+Osteotomy,Recovery of Function,16,0.08651809126974001
+Osteotomy,Recurrence,24,0.11007553084805223
+Osteotomy,Reoperation,28,0.12161275561331002
+Osteotomy,Scoliosis,10,0.024353617872633095
+Osteotomy,Severity of Illness Index,24,0.0915377345543478
+Osteotomy,Slipped Capital Femoral Epiphyses,11,0.06135016079594001
+Osteotomy,Spinal Fusion,9,0.028676966733820218
+Osteotomy,Spine,3,0.01614163470738253
+Osteotomy,Thoracic Vertebrae,1,0.004742586610203935
+Osteotomy,Tibia,53,0.1757203251709565
+Osteotomy,Tibial Fractures,5,0.024478062310251944
+Osteotomy,"Tomography, X-Ray Computed",20,0.08151933134075308
+Pain,Postoperative Complications,6,0.02994614536397336
+Pain,Postoperative Period,2,0.01887128390240993
+Pain,Quality of Life,17,0.1589409883014377
+Pain,Radiography,19,0.06331082681757882
+Pain,Radius Fractures,2,0.019514284806274117
+Pain,"Range of Motion, Articular",18,0.08914824582191182
+Pain,Recovery of Function,1,0.009805806756909202
+Pain,Recurrence,2,0.016634353475582883
+Pain,Reoperation,4,0.03150485409052879
+Pain,Scoliosis,12,0.05299575903686327
+Pain,Severity of Illness Index,5,0.03458241402971263
+Pain,Slipped Capital Femoral Epiphyses,1,0.010113917425784186
+Pain,Spinal Fusion,10,0.05778127044012803
+Pain,Thoracic Vertebrae,1,0.008600261451922268
+Pain,Tibia,3,0.01803697763414557
+Pain,Tibial Fractures,2,0.017755520605710874
+Pain,"Tomography, X-Ray Computed",1,0.007391404949863532
+Pediatrics,Postoperative Complications,1,0.005089865985592876
+Pediatrics,Quality of Life,1,0.009534625892455923
+Pediatrics,Radiography,8,0.02718510664122339
+Pediatrics,Radius Fractures,7,0.06965260331469925
+Pediatrics,"Range of Motion, Articular",4,0.020203050891044214
+Pediatrics,Recovery of Function,1,0.01
+Pediatrics,Scoliosis,3,0.013511320473331348
+Pediatrics,Spinal Fusion,1,0.005892556509887896
+Pediatrics,Spine,1,0.00995037190209989
+Pediatrics,Thoracic Vertebrae,1,0.008770580193070292
+Pediatrics,Tibia,1,0.006131393394849659
+Pediatrics,Tibial Fractures,3,0.02716072381275556
+Pediatrics,"Tomography, X-Ray Computed",2,0.015075567228888179
+Postoperative Complications,Postoperative Period,15,0.07346588742302917
+Postoperative Complications,Quality of Life,5,0.02426498400768226
+Postoperative Complications,Radiography,99,0.17123108013974894
+Postoperative Complications,Radius Fractures,9,0.04558145353964759
+Postoperative Complications,"Range of Motion, Articular",43,0.11054313315069238
+Postoperative Complications,Recovery of Function,15,0.07634798978389314
+Postoperative Complications,Recurrence,12,0.05180601579041414
+Postoperative Complications,Reoperation,51,0.20850221579872985
+Postoperative Complications,Scoliosis,58,0.13295690029546414
+Postoperative Complications,Severity of Illness Index,16,0.05744183453193181
+Postoperative Complications,Slipped Capital Femoral Epiphyses,12,0.06299755101780535
+Postoperative Complications,Spinal Fusion,55,0.1649577762132425
+Postoperative Complications,Spine,17,0.08609830113044545
+Postoperative Complications,Thoracic Vertebrae,14,0.062497508918072306
+Postoperative Complications,Tibia,37,0.11546949153351618
+Postoperative Complications,Tibial Fractures,21,0.09677111099503888
+Postoperative Complications,"Tomography, X-Ray Computed",9,0.03452967758332647
+Postoperative Period,Quality of Life,5,0.04587349021359836
+Postoperative Period,Radiography,44,0.1438738458415409
+Postoperative Period,"Range of Motion, Articular",20,0.09720197391996739
+Postoperative Period,Recovery of Function,3,0.028867513459481287
+Postoperative Period,Recurrence,6,0.048970210687439175
+Postoperative Period,Reoperation,8,0.061831852768022444
+Postoperative Period,Scoliosis,23,0.09967643543603256
+Postoperative Period,Severity of Illness Index,2,0.013574382706256136
+Postoperative Period,Slipped Capital Femoral Epiphyses,4,0.03969942227836091
+Postoperative Period,Spinal Fusion,23,0.13041264834262292
+Postoperative Period,Spine,3,0.028724249481071305
+Postoperative Period,Thoracic Vertebrae,10,0.08439494725697222
+Postoperative Period,Tibia,7,0.04129955231527934
+Postoperative Period,"Tomography, X-Ray Computed",6,0.04351941398892446
+Quality of Life,Radiography,12,0.038879973250587604
+Quality of Life,"Range of Motion, Articular",8,0.038525706426470976
+Quality of Life,Recovery of Function,5,0.04767312946227961
+Quality of Life,Recurrence,1,0.008087164130621128
+Quality of Life,Reoperation,3,0.022975187432024508
+Quality of Life,Scoliosis,41,0.17606136090260302
+Quality of Life,Severity of Illness Index,13,0.08742768543724358
+Quality of Life,Slipped Capital Femoral Epiphyses,1,0.009834215720608249
+Quality of Life,Spinal Fusion,16,0.08989331499509895
+Quality of Life,Spine,1,0.009487307357732752
+Quality of Life,Thoracic Vertebrae,3,0.025087260300212723
+Quality of Life,Tibia,6,0.03507632533162006
+Quality of Life,Tibial Fractures,1,0.00863224468409811
+Quality of Life,"Tomography, X-Ray Computed",1,0.007186994682200862
+Radiography,Radius Fractures,48,0.16230115276705104
+Radiography,"Range of Motion, Articular",94,0.1613339898043857
+Radiography,Recovery of Function,30,0.10194414990458772
+Radiography,Recurrence,35,0.10087921596049122
+Radiography,Reoperation,43,0.11736636672972146
+Radiography,Scoliosis,121,0.18518378849867576
+Radiography,Severity of Illness Index,53,0.12703368458248443
+Radiography,Slipped Capital Femoral Epiphyses,26,0.09112771385759871
+Radiography,Spinal Fusion,64,0.12815182168859007
+Radiography,Spine,32,0.10820076851136737
+Radiography,Thoracic Vertebrae,49,0.14603785918558576
+Radiography,Tibia,88,0.18335084162810875
+Radiography,Tibial Fractures,33,0.10152548632910413
+Radiography,"Tomography, X-Ray Computed",22,0.056351749134210455
+Radius Fractures,"Range of Motion, Articular",16,0.08041114796917621
+Radius Fractures,Recovery of Function,3,0.029851115706299676
+Radius Fractures,Recurrence,7,0.05907856705491834
+Radius Fractures,Reoperation,2,0.015984662083069912
+Radius Fractures,Severity of Illness Index,1,0.00701845119730874
+Radius Fractures,Tibial Fractures,5,0.04504321717785639
+"Range of Motion, Articular",Recovery of Function,43,0.21718279707872531
+"Range of Motion, Articular",Recurrence,16,0.0685440164461791
+"Range of Motion, Articular",Reoperation,17,0.06896679415857215
+"Range of Motion, Articular",Scoliosis,7,0.01592324388246205
+"Range of Motion, Articular",Severity of Illness Index,34,0.12112613367021255
+"Range of Motion, Articular",Slipped Capital Femoral Epiphyses,6,0.03125678389240598
+"Range of Motion, Articular",Spinal Fusion,5,0.01488095238095238
+"Range of Motion, Articular",Spine,1,0.005025696748073513
+"Range of Motion, Articular",Thoracic Vertebrae,4,0.01771924779845835
+"Range of Motion, Articular",Tibia,8,0.024774570557832002
+"Range of Motion, Articular",Tibial Fractures,10,0.045727457118891424
+"Range of Motion, Articular","Tomography, X-Ray Computed",16,0.06091449038731726
+Recovery of Function,Recurrence,1,0.00848188929679971
+Recovery of Function,Reoperation,7,0.05622535302317492
+Recovery of Function,Scoliosis,2,0.0090075469822209
+Recovery of Function,Severity of Illness Index,8,0.05642764926868786
+Recovery of Function,Spinal Fusion,2,0.011785113019775792
+Recovery of Function,Tibia,6,0.03678836036909795
+Recovery of Function,Tibial Fractures,4,0.036214298417007414
+Recovery of Function,"Tomography, X-Ray Computed",5,0.03768891807222045
+Recurrence,Reoperation,15,0.10219226143201125
+Recurrence,Severity of Illness Index,12,0.07179196115634773
+Recurrence,Tibia,15,0.07800870001536563
+Recurrence,Tibial Fractures,1,0.007679141753358146
+Recurrence,"Tomography, X-Ray Computed",4,0.02557385846437822
+Reoperation,Scoliosis,24,0.0868204301054064
+Reoperation,Severity of Illness Index,4,0.022661889288570523
+Reoperation,Slipped Capital Femoral Epiphyses,2,0.01656914962471534
+Reoperation,Spinal Fusion,20,0.09466030570784414
+Reoperation,Spine,5,0.03996165520767478
+Reoperation,Thoracic Vertebrae,7,0.04931289675734428
+Reoperation,Tibia,16,0.07879765900557371
+Reoperation,Tibial Fractures,6,0.04363203670677528
+Reoperation,"Tomography, X-Ray Computed",6,0.03632696097723621
+Scoliosis,Severity of Illness Index,45,0.14295225990487181
+Scoliosis,Slipped Capital Femoral Epiphyses,2,0.009290575334136915
+Scoliosis,Spinal Fusion,224,0.5944677716119166
+Scoliosis,Spine,76,0.34058808111519495
+Scoliosis,Thoracic Vertebrae,107,0.4226575603547294
+Scoliosis,Tibia,1,0.0027614407035293598
+Scoliosis,"Tomography, X-Ray Computed",27,0.09166086906604201
+Severity of Illness Index,Slipped Capital Femoral Epiphyses,7,0.05092559179064361
+Severity of Illness Index,Spinal Fusion,16,0.06650062240717552
+Severity of Illness Index,Spine,7,0.04912915838116118
+Severity of Illness Index,Thoracic Vertebrae,9,0.0556766125894655
+Severity of Illness Index,Tibia,6,0.02594850870096944
+Severity of Illness Index,"Tomography, X-Ray Computed",15,0.07975113938608377
+Slipped Capital Femoral Epiphyses,Tibia,1,0.006324049416618769
+Slipped Capital Femoral Epiphyses,"Tomography, X-Ray Computed",7,0.054422411187473256
+Spinal Fusion,Spine,29,0.17003607330982054
+Spinal Fusion,Thoracic Vertebrae,77,0.3979447734737105
+Spinal Fusion,"Tomography, X-Ray Computed",20,0.08883363181483768
+Spine,Thoracic Vertebrae,4,0.034908213887296195
+Spine,Tibia,1,0.006100964455683291
+Spine,"Tomography, X-Ray Computed",6,0.045002250168764066
+Thoracic Vertebrae,"Tomography, X-Ray Computed",17,0.11238825063643833
+Tibia,Tibial Fractures,29,0.1609819798320364
+Tibia,"Tomography, X-Ray Computed",10,0.046217116665408474
+Tibial Fractures,"Tomography, X-Ray Computed",11,0.07506827493448444
