@@ -9,7 +9,7 @@ for name in ['Arial','Arial Bold']:
 plt.rcParams.update({'font.family':['Arial','DejaVu Sans'],'pdf.fonttype':42})
 R=Path('results')
 d=pd.read_csv(R/'screen.csv')
-r=pd.read_csv(R/'trends.csv')
+r=pd.read_csv(R/'raw_trends.csv')
 a=pd.read_csv(R/'assignments.csv')
 raw=pd.read_csv(R/'raw_assignments.csv')
 c=d.reason.value_counts()
@@ -32,7 +32,7 @@ for y,z in [(120,145),(207,232),(296,323)]:arrow(204,y,204,z)
 arrow(395,264,417,264)
 title(461,'B. Analysis pipeline')
 left=['Input\n3,902 titles and abstracts\n457 documents required two windows','Semantic embedding\nPubMedBERT (abstract-only)\n768 dimensions per document','Dimensionality reduction\nUMAP, 768 to 5 dimensions\n10 neighbors, cosine distance',f'Density-based clustering\nHDBSCAN, minimum cluster size of 20\n{raw.topic.nunique()-1} clusters, {100*a.topic.eq(-1).mean():.1f}% unassigned']
-right=['Topic representation\nClass-based TF–IDF\n10 terms and 15 articles per topic',f'Clinical review and labeling\nFracture management topics combined\n{len(r)} topics for analysis','Temporal modeling, 2006–2025\nAnnual publication share with 95% CIs\nNegative binomial sensitivity analysis',f'Benjamini–Hochberg correction\n{x.get("Emerging",0)} Emerging, {x.get("Hot",0)} Hot, {x.get("Stable",0)} Stable, {x.get("Cold",0)} Cold\n10 clustering configurations']
+right=['Topic representation\nClass-based TF–IDF\n10 terms and 15 articles per topic','Primary analysis of 40 topics\nAnnual publication share with 95% CIs\nNegative binomial sensitivity analysis',f'Benjamini–Hochberg correction\n{x.get("Emerging",0)} Emerging, {x.get("Hot",0)} Hot, {x.get("Stable",0)} Stable, {x.get("Cold",0)} Cold\n10 clustering configurations','Clinical presentation only\nTwo fracture topics combined\n39 groups for tables and figures']
 for cx,lines in [(174,left),(546,right)]:
  for i,line in enumerate(lines):
   y=548+i*99

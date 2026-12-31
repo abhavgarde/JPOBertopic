@@ -17,6 +17,8 @@ python trends.py
 python review.py
 python verify.py
 python diagnostics.py
+python primary.py
+"${METRICS_PYTHON:-.metrics/bin/python}" compare_metrics.py
 python flow.py
 python figures.py
 python explorer.py
