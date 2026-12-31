@@ -22,7 +22,7 @@ body{background:#f2f6f6;color:#143449;font:16px/1.5 system-ui;margin:4vw auto;wi
 <b>JPO &nbsp; / &nbsp; 2006–2025</b><h1>Explore TOPICNUM research topics</h1>
 COVERAGE
 <main><aside><input id="search" aria-label="Search" placeholder="Find a topic or term"><select id="trend" aria-label="Trend"><option>All trends</option><option>Emerging</option><option>Hot</option><option>Stable</option><option>Cold</option></select><div id="list"></div></aside><article id="detail"></article></main>
-<p>Exploratory model. Labels are provisional. Stable indicates insufficient evidence of a linear change after adjustment for multiple tests. The full article titles and abstracts were used for the primary analysis.</p>
+<p>Exploratory model. Labels summarize each group and may span multiple conditions. Stable indicates insufficient evidence of a linear change after adjustment for multiple tests. The full article titles and abstracts were used for the primary analysis.</p>
 <script>
 const data=DATASET, el=id=>document.getElementById(id);
 function show(d){

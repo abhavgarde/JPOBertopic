@@ -2,7 +2,7 @@ topic,label,domain
 0,Fracture management and outcomes,Trauma
 1,Scoliosis and spinal deformity correction,Spine
 2,Hip dysplasia and femoral head disorders,Hip
-3,Surgeon surveys and practice variation,Practice and research
+3,"Orthopaedic practice, education and care delivery",Practice and research
 4,Limb reconstruction and guided growth,Limb deformity
 5,Sports injuries and joint reconstruction,Sports medicine
 6,Gait in cerebral palsy,Neuromuscular
@@ -16,25 +16,25 @@ topic,label,domain
 14,Fixation biomechanics and stability,Trauma
 15,Bone and soft tissue lesions,Other conditions
 16,Radiographic anatomy and landmarks,Measurement
-17,Cervical spine and spinal fixation,Spine
+17,Spine surgery and orthopaedic complications (mixed),Spine
 18,Publication and research practices,Practice and research
 19,Angular correction and growth modulation,Limb deformity
-20,Fracture reduction techniques,Trauma
+20,Fracture reduction and fixation techniques,Trauma
 21,Validation of patient-reported measures,Measurement
 22,Elbow trauma and range of motion,Trauma
 23,Skeletal maturation and joint development,Measurement
 24,Ponseti treatment and clubfoot relapse,Foot and ankle
 25,Hip reconstruction and dislocation,Hip
-26,Polydactyly and digit reconstruction,Other conditions
+26,Polydactyly and other digit disorders,Other conditions
 27,Cast materials and cast saw safety,Trauma
 28,Skeletal maturity and growth prediction,Measurement
 29,Physeal growth and implants,Limb deformity
 30,Systematic reviews and meta-analyses,Practice and research
-31,Hip complications and other risks (mixed),Other conditions
+31,Mixed orthopaedic conditions and outcomes,Other conditions
 32,Limb lengthening and nonunion,Limb deformity
 33,Clubfoot function and gait,Foot and ankle
-34,Opioid use and perioperative care (mixed),Perioperative care
+34,Perioperative care and outpatient fracture management,Perioperative care
 35,Clinical literature updates,Practice and research
 36,Radiographic measurement reliability,Measurement
-37,Foot deformity correction,Foot and ankle
+37,Foot and ankle disorders and limb reconstruction (mixed),Foot and ankle
 38,MRI and diagnostic imaging,Measurement

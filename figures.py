@@ -104,7 +104,7 @@ for ax, i in zip(axs.flat, top):
         ls="--" if r.loc[i, "class"] == "Cold" else "-",
     )
     ax.set_title(
-        labels[i] + "   /   " + r.loc[i, "class"], loc="left", size=10, weight="bold"
+        labels[i] + "   /   " + r.loc[i, "class"], loc="left", size=8.4 if i==3 else 10, weight="bold"
     )
     ax.set_ylim(0, s[top].max().max() * 1.08)
     ticks(ax)
@@ -167,7 +167,7 @@ g = g.div(g.sum(axis=1), axis=0) * 100
 g.to_csv(R / "domains.csv")
 fig, ax = new(
     "Clinical domains across 20 years",
-    "Share of clustered publications only. Topic-to-domain assignments are provisional.",
+    "Share of clustered publications only. Each topic contributes to one clinical domain.",
     12,
 )
 ax.stackplot(
@@ -250,7 +250,7 @@ fig.text(0.04, 0.948, "Class-based TF–IDF weights, displayed within each topic
 for ax, i in zip(axs.flat, top):
     z = terms[terms.topic == i].head(6).iloc[::-1]
     ax.barh(z.term, z.weight, color=colors[i])
-    ax.set_title(labels[i], loc="left", size=10, weight="bold")
+    ax.set_title(labels[i], loc="left", size=8.4 if i==3 else 10, weight="bold")
 save(fig, "S6_terms")
 book = fitz.open()
 for path in sorted(R.glob("*.pdf")):
