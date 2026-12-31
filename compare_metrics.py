@@ -12,7 +12,7 @@ t=re.compile(r"[a-z0-9]+(?:[-'][a-z0-9]+)*")
 texts=[t.findall((d['title']+'. '+d['abstract']).lower()) for d in docs]
 dictionary=Dictionary(texts)
 rows=[]
-for prefix,role in [('raw_','Primary'),('','Clinical presentation')]:
+for prefix,role in [('raw_','Primary'),('','Clinical consolidation')]:
  a=list(csv.DictReader(open(R/(prefix+'assignments.csv'))))
  assert all(str(d['pmid'])==r['pmid'] for d,r in zip(docs,a,strict=True))
  y=np.array([int(row['topic']) for row in a])

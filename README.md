@@ -2,11 +2,11 @@
 
 This study applies the AJSM BERTopic workflow to JPO. It measures the share of eligible journal publications devoted to each topic. It cannot establish changes in disease burden, clinical importance, or effectiveness of treatment.
 
-## Primary analysis and clinical presentation
+## Primary analysis and clinical consolidation
 
-The 40 unsupervised topics are the primary analysis. The [primary table and clinical mapping](data/Supplementary_Table_S2_JPO_primary_topics.csv) reports every topic’s slope, 95% confidence limits, adjusted P value, trend and presentation group. The complete primary estimates are in results/raw_trends.csv. The primary models agreed on 37 of 40 classifications. Four topics were Emerging, 28 Stable and 8 Cold. None were Hot.
+The 40 unsupervised topics are the primary analysis. The [primary table and clinical mapping](data/Supplementary_Table_S2_JPO_primary_topics.csv) reports every topic’s slope, 95% confidence limits, adjusted P value, trend and clinical group. The complete primary estimates are in results/raw_trends.csv. The primary models agreed on 37 of 40 classifications. Four topics were Emerging, 28 Stable and 8 Cold. None were Hot.
 
-The 39 clinical groups are used for presentation and a separate sensitivity analysis. The two Stable fracture topics had 272 and 66 articles. Combining them left 27 Stable groups, with no reclassification of the other 38 topics. The main figures, clinical review site and unprefixed topic files describe this grouping. Tables 4 and 5 use adjusted P values from the 40 primary tests. See [validation comparison](results/validation_comparison.csv) for both groupings, including the same 338 fracture articles before and after consolidation.
+After clinical review, we consolidated two fracture topics and repeated the analysis across 39 clinical groups. The two Stable fracture topics had 272 and 66 articles. Combining them left 27 Stable groups, with no reclassification of the other 38 topics. The main figures, clinical review site and unprefixed topic files describe this grouping. Tables 4 and 5 use adjusted P values from the 40 primary tests. See [validation comparison](results/validation_comparison.csv) for both groupings, including the same 338 fracture articles before and after consolidation.
 
 ## Read the study
 
@@ -24,7 +24,7 @@ Of 233 supplement records identified in PubMed volume or issue fields, 40 had al
 
 UMAP and HDBSCAN were refitted from the 3,902 matching title and abstract vectors. The archived refit reused unchanged individual PubMedBERT embeddings after verifying PMID order and text equality. A clean rerun rebuilds them from source. The 40 clusters before consolidation and 1,328 unassigned articles are documented in results/raw_assignments.csv. The study team's clinical review called for combining original topics 00 and 10. Among retained articles the closest clusters by Jaccard overlap were refit clusters 0 and 9. Both entire clusters were combined into reported topic 0 (338 articles). The remaining IDs were renumbered consecutively. See results/topic_crosswalk.csv and results/old_to_refit.csv. The raw membership score refers to the original HDBSCAN fit, not a probability of membership in a combined topic.
 
-The 39 presentation groups include 4 Emerging, 27 Stable and 8 Cold topics. Terms, representatives, trends, and multiplicity adjustments were recalculated after consolidation. The primary unmerged model is the reference for the 10-configuration sensitivity table and raw_window_check.csv. Reported-topic overlap against the nine unmerged alternatives is in alternative_matches.csv. A zero match means no shared assigned articles. Figures 1 and 6 are the study flow and the clinical domain distribution. The [public reviewer page](https://abhavgarde.github.io/JPO-Topic-Review/) contains 585 links.
+The 39 clinical groups include 4 Emerging, 27 Stable and 8 Cold topics. Terms, representatives, trends, and multiplicity adjustments were recalculated after consolidation. The primary unmerged model is the reference for the 10-configuration sensitivity table and raw_window_check.csv. Reported-topic overlap against the nine unmerged alternatives is in alternative_matches.csv. A zero match means no shared assigned articles. Figures 1 and 6 are the study flow and the clinical domain distribution. The [public reviewer page](https://abhavgarde.github.io/JPO-Topic-Review/) contains 585 links.
 
 ## Reproduce the analyses
 

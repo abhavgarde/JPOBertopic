@@ -1,4 +1,4 @@
-"""Export primary estimates and link them to the clinical presentation."""
+"""Export primary estimates and link them to the clinical consolidation."""
 import pandas as pd, numpy as np
 from pathlib import Path
 from sklearn.metrics import adjusted_rand_score
