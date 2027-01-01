@@ -1,4 +1,5 @@
 from pathlib import Path
+import textwrap
 import pandas as pd,numpy as np,matplotlib.pyplot as plt,json
 from matplotlib.patches import Patch
 from matplotlib.colors import ListedColormap
@@ -26,7 +27,7 @@ def save(fig,i):
 for i in [1,2,4]:
  a=r.sort_values('n',ascending=False) if i==1 else r.sort_values('slope',ascending=False) if i==2 else r
  y=np.arange(len(a));fig,ax=plt.subplots(figsize=(7.25,9.05))
- fig.subplots_adjust(left=.385,right=.965 if i!=4 else .875,bottom=.113,top=.994)
+ fig.subplots_adjust(left=.414,right=.965 if i!=4 else .875,bottom=.113,top=.994)
  colors=a['class'].map(cols)
  if i==4:
   v=np.array([c.loc[j:j+3,a.index].sum()/a.n*100 for j in range(2006,2026,4)]).T
@@ -47,17 +48,17 @@ for i in [1,2,4]:
    bars=ax.barh(y,a.slope,color=colors,height=.73)
    ax.bar_label(bars,labels=['*' if q<.05 else '' for q in a.q],padding=1,fontsize=9)
    ax.set(xlim=(a.slope.min()*1.18,a.slope.max()*1.18),xlabel='Annual change in publication share (percentage points)')
- ax.set_yticks(y,a.label,fontsize=8.05);ax.set_ylim(len(a)-.35,-.65)
+ ax.set_yticks(y,[textwrap.fill(v,43,break_on_hyphens=False) for v in a.label],fontsize=6.65,linespacing=0.94);ax.set_ylim(len(a)-.35,-.65)
  legend(fig);save(fig,i)
 fig,ax=plt.subplots(figsize=(7.3,5.35))
-fig.subplots_adjust(left=.10,right=.98,top=.99,bottom=.34)
+fig.subplots_adjust(left=.10,right=.98,top=.99,bottom=.39)
 for j,t in enumerate(r.nlargest(10,'n').index):
- ax.plot(c.index,s[t],label=r.at[t,'label'],marker='o',ms=3,lw=1.35,ls='--' if r.at[t,'class']=='Cold' else '-')
+ ax.plot(c.index,s[t],label=textwrap.fill(r.at[t,'label'],50,break_on_hyphens=False),marker='o',ms=3,lw=1.35,ls='--' if r.at[t,'class']=='Cold' else '-')
 ax.set(xlim=(2005.6,2025.4),ylim=(0,s[r.nlargest(10,"n").index].max().max()*1.1),xlabel='Year',ylabel='Annual publication share (%)')
 print('peak',s[r.nlargest(10,'n').index].max().max())
 ax.set_xticks([2006,2008,2010,2012,2014,2016,2018,2020,2022,2025])
 ax.grid(color='#ebebeb',lw=.55)
-fig.legend(loc='lower center',ncol=2,fontsize=8.3,frameon=True,fancybox=False,columnspacing=1.4)
+fig.legend(loc='lower center',ncol=2,fontsize=6.75,frameon=True,fancybox=False,columnspacing=1.4)
 save(fig,3)
 from shutil import copyfile
 for ext in ['pdf','png']:

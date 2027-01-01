@@ -17,7 +17,7 @@ t = pd.read_csv(R / "trends.csv")
 assert t.n.sum() + a.topic.eq(-1).sum() == len(c)
 assert t.q.between(0, 1).all() and t.q_nb.between(0, 1).all()
 assert np.allclose(t.slope, [np.polyfit(s.index, s[str(i)], 1)[0] for i in t.topic])
-assert len(pd.read_csv(R / "representatives.csv")) == 15 * len(t)
+assert len(pd.read_csv(R / "representatives.csv")) == t.n.clip(upper=15).sum()
 print(
     "Verified screening, year denominators, topic assignments, slopes and adjusted tests."
 )
@@ -31,9 +31,12 @@ key=docs.title.str.lower().str.replace(r'\W+','',regex=True)
 assert set(docs.loc[key.duplicated(False),'pmid'])=={28430703,30074590}
 print('Verified publisher dates and duplicate audit among included articles.')
 assert not c.supplement.any() and d.supplement.sum()==233 and d.reason.eq('supplement').sum()==193
-assert t['class'].value_counts().to_dict()=={'Stable':27,'Cold':8,'Emerging':4}
-assert (a.topic.eq(0)==a.raw_topic.isin([0,9])).all() and a.topic.eq(0).sum()==338
-assert a.topic.eq(-1).sum()==1328
+assert len(t)==38 and t.n.sum()==2565 and 31 not in t.topic.values
+moves=pd.read_csv('data/clinical_moves.csv').set_index('pmid')
+assert set(a.loc[a.topic!=a.pre_review_topic,'pmid'])==set(moves.index)
+assert a.set_index('pmid').loc[moves.index,'topic'].equals(moves.to_topic)
+assert (a.pre_review_topic.eq(0)==a.raw_topic.isin([0,9])).all() and a.pre_review_topic.eq(0).sum()==338
+assert a.topic.eq(-1).sum()==1337 and a.raw_topic.eq(-1).sum()==1328
 assert len(pd.read_csv(R/'sensitivity.csv'))==10
 assert set(pd.read_csv(R/'representatives.csv').pmid)<=set(c.pmid)
 print('Verified supplement exclusions, clinical consolidation and reported classes.')

@@ -46,5 +46,5 @@ if(hits.length)show(hits[0]);else el('detail').textContent='No matching topics.'
 el('search').oninput=filter;el('trend').onchange=filter;filter();
 </script></html>"""
 (R / "explorer.html").write_text(
-    page.replace("TOPICNUM",str(len(r))).replace("COVERAGE",f"{len(pd.read_csv(R/'assignments.csv')):,} eligible publications · {r.n.sum():,} clustered · {len(pd.read_csv(R/'assignments.csv'))-r.n.sum():,} unclustered").replace("DATASET", r.to_json(orient="records", double_precision=15))
+    page.replace("TOPICNUM",str(len(r))).replace("COVERAGE",f"{len(pd.read_csv(R/'assignments.csv')):,} eligible publications · {r.n.sum():,} clinically assigned · {len(pd.read_csv(R/'assignments.csv'))-r.n.sum():,} unmatched").replace("DATASET", r.to_json(orient="records", double_precision=15))
 )

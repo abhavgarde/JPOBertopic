@@ -1,40 +1,39 @@
 topic,n,keywords
-0,338,fractures | fracture | reduction | pediatric | treated | fixation | complications | closed | open | supracondylar
-1,246,scoliosis | curve | degrees | spinal | thoracic | fusion | correction | curves | eos | growing
-2,224,hips | hip | femoral | dysplasia | acetabular | ddh | femoral head | head | scfe | reduction
-3,172,pediatric | orthopaedic | surgeons | pediatric orthopaedic | survey | practice | care | orthopaedic surgeons | posna | respondents
-4,136,degrees | correction | deformity | lengthening | varus | tibial | osteotomy | growth | tibia | deformities
-5,126,acl | knee | lesions | reconstruction | meniscal | arthroscopic | tears | adolescent | athletes | anterior
-6,117,gait | knee | children | flexion | cp | palsy | cerebral palsy | cerebral | stance | gmfcs
-7,86,insurance | vte | coi | pediatric | socioeconomic | scoliosis | health | incidence | care | status
+0,354,fractures | fracture | reduction | pediatric | treated | fixation | complications | closed | open | children
+1,247,scoliosis | curve | degrees | spinal | thoracic | fusion | correction | curves | eos | growing
+2,230,hips | hip | femoral | dysplasia | acetabular | ddh | femoral head | head | scfe | reduction
+3,173,pediatric | orthopaedic | surgeons | pediatric orthopaedic | survey | practice | care | orthopaedic surgeons | posna | respondents
+4,146,degrees | correction | deformity | lengthening | tibial | varus | osteotomy | growth | tibia | deformities
+5,134,acl | knee | lesions | reconstruction | meniscal | arthroscopic | mri | athletes | adolescent | tears
+6,71,gait | knee | cp | children | cerebral palsy | cerebral | palsy | gmfcs | flexion | stance
+7,87,insurance | vte | coi | pediatric | socioeconomic | scoliosis | health | care | incidence | status
 8,76,pediatric | children | fractures | database | united states | united | trauma | states | incidence | abuse
-9,62,septic | arthritis | septic arthritis | osteomyelitis | infections | mrsa | culture | infection | children | cultures
-10,56,syndrome | spinal | hip | dysplasia | case | spine | mutations | genetic | hip dysplasia | orthopaedic
-11,54,reliability | agreement | classification | intraobserver | interobserver | interrater | intrarater | intraobserver reliability | radiographs | method
-12,51,pain | txa | blood | transfusion | anesthesia | use | blood loss | analgesia | epidural | undergoing
-13,50,function | podci | children | promis | domains | mobility | instrument | functional | extremity | collection instrument
+9,66,septic | arthritis | septic arthritis | osteomyelitis | infections | infection | mrsa | culture | children | cultures
+10,67,syndrome | spinal | hip | case | dysplasia | spine | mutations | orthopaedic | children | cervical
+11,57,reliability | agreement | classification | interobserver | intraobserver | interrater | intrarater | intraobserver reliability | radiographs | method
+12,52,pain | txa | blood | transfusion | anesthesia | use | blood loss | analgesia | epidural | undergoing
+13,61,function | podci | children | promis | domains | mobility | functional | instrument | extremity | impairment
 14,50,stiffness | biomechanical | pin | pins | fixation | stability | screw | configurations | bending | failure
-15,46,lesions | curettage | biopsy | recurrence | bone | cysts | lesion | tumors | tumor | intralesional
-16,45,displacement | line | femoral | capitellum | lateral | medial | ap | rcl | physis | cm
-17,44,cervical | screw | pediatric | complications | cervical spine | spinal | screws | intraoperative | spine | itb
-18,40,abstracts | orthopaedic | articles | publication | pediatric orthopaedic | journal | pediatric | orthopaedics | quality | published
-19,37,growth | correction | deformity | distal | proximal | proximal tibial | tibia | tibial | mechanical | technique
-20,36,reduction | fractures | fixation | radial | fracture | supracondylar | open reduction | open | elbow | technique
-21,36,promis | validity | podci | domains | correlation | items | questionnaire | reliability | instrument | questionnaires
-22,35,elbow | fractures | motion | degrees | radial | fracture | fixation | radial head | nonunion | intraarticular
-23,31,skeletal | maturity | physeal | skeletal maturity | knee | females | radiographs | stage | mri | gp
-24,30,clubfoot | ponseti | clubfeet | ponseti method | method | idiopathic | recurrence | feet | idiopathic clubfoot | casts
-25,29,hip | hips | femoral | osteotomy | limp | reduction | necrosis | dunn | modified dunn | dislocation
-26,29,polydactyly | thumbs | thumb | foot | feet | radial polydactyly | joint | classification | wassel | trigger
-27,29,cast | casts | fiberglass | saw | cast saw | pressure | blade | padding | plaster | casting
-28,28,skeletal | maturity | skeletal maturity | height | fels | modified fels | radiographs | growth | gp | parameters
-29,28,growth | plate | physis | femoral | distraction | physeal | growth plate | model | proximal | limbs
-30,26,metaanalysis | pediatric | nerve | reporting | complications | fractures | mmrls | articles | sleep | pooled
-31,24,avn | cd | gmfcs | scfe | vdro | fv | vitamin | children | hip | risser
-32,24,lengthening | bone | intramedullary | tibia | union | pseudarthrosis | cpt | nails | congenital pseudarthrosis | children
-33,23,clubfoot | ponseti | feet | idiopathic clubfoot | foot | clubfeet | idiopathic | pt | gait | pressure
-34,23,opioid | pain | doses | perforations | protocol | sgs | dgs | gloves | care | nhgb
-35,23,papers | pediatric | articles | pubmed | whats | papers selected | fractures | orthopaedic | search | published
-36,22,reliability | interobserver | intraobserver | measurements | interobserver reliability | measurement | method | intraobserver interobserver | radiographs | intraobserver reliability
-37,21,deformity | feet | recurrence | children | lld | talonavicular | clubfoot | pmlr | toe | ar
-38,21,mri | imaging | pain | diagnosis | ct | magnetic resonance | resonance | magnetic | scan | resonance imaging
+15,50,lesions | curettage | bone | biopsy | recurrence | tumors | cysts | benign | lesion | excision
+16,47,displacement | medial | femoral | line | capitellum | lateral | ap | rcl | physis | cm
+17,32,cervical | cervical spine | screw | spinal | spine | screws | pediatric | fusion | pediatric cervical | instrumentation
+18,38,abstracts | orthopaedic | publication | articles | journal | pediatric orthopaedic | pediatric | orthopaedics | quality | published
+19,39,correction | growth | deformity | distal | proximal | proximal tibial | tibial | mechanical | guided growth | guided
+20,21,reduction | radial | fractures | supracondylar | radial neck | nerve | elbow | ulnar | fixation | open reduction
+21,37,promis | validity | podci | domains | correlation | items | questionnaire | reliability | instrument | questionnaires
+22,38,elbow | fractures | degrees | motion | radial | radial head | fracture | fixation | humeral | reduction
+23,33,skeletal | maturity | knee | physeal | skeletal maturity | females | radiographs | stage | mri | gp
+24,33,clubfoot | ponseti | clubfeet | ponseti method | recurrence | method | idiopathic | feet | idiopathic clubfoot | casts
+25,36,hip | hips | iliopsoas | femoral | osteotomy | operated | muscles | avn | reattachment | reduction
+26,21,polydactyly | thumbs | thumb | radial polydactyly | joint | wassel | trigger | radial | classification | preaxial
+27,28,cast | casts | fiberglass | saw | cast saw | pressure | blade | padding | plaster | casting
+28,29,skeletal | maturity | skeletal maturity | height | fels | modified fels | radiographs | growth | gp | parameters
+29,21,growth | plate | physis | femoral | physeal | growth plate | model | proximal | epiphyseal | arrest
+30,28,metaanalysis | pediatric | articles | reporting | nerve | fractures | complications | mmrls | databases | sleep
+32,29,lengthening | tibia | distraction | bone | pseudarthrosis | intramedullary | union | muscle | congenital pseudarthrosis | pseudarthrosis tibia
+33,24,clubfoot | ponseti | feet | idiopathic clubfoot | foot | clubfeet | idiopathic | gait | children | pt
+34,27,opioid | pain | doses | acs | perforations | fasciotomy | protocol | sgs | care | dgs
+35,21,papers | pediatric | whats | papers selected | orthopaedic | fractures | pubmed | search | findings | published
+36,21,reliability | interobserver | intraobserver | measurements | measurement | interobserver reliability | method | intraobserver interobserver | variability | radiographs
+37,19,feet | foot | deformity | toe | talonavicular | arthrodesis | idiopathic toe | joint | ankle | metatarsal
+38,22,mri | imaging | pain | diagnosis | ct | magnetic resonance | resonance | magnetic | scan | resonance imaging

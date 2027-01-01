@@ -1,4 +1,5 @@
 from collect import R, P
+import textwrap
 import pandas as pd, numpy as np, matplotlib.pyplot as plt
 from matplotlib.patches import Patch
 from matplotlib.backends.backend_pdf import PdfPages
@@ -104,7 +105,7 @@ for ax, i in zip(axs.flat, top):
         ls="--" if r.loc[i, "class"] == "Cold" else "-",
     )
     ax.set_title(
-        labels[i] + "   /   " + r.loc[i, "class"], loc="left", size=8.4 if i==3 else 10, weight="bold"
+        textwrap.fill(labels[i] + "   /   " + r.loc[i, "class"],53), loc="left", size=8.6, weight="bold"
     )
     ax.set_ylim(0, s[top].max().max() * 1.08)
     ticks(ax)
@@ -120,7 +121,7 @@ for kind in ["03_size", "04_slopes", "05_periods"]:
     title, sub = {
         "03_size": (
             "Publications per topic",
-            "Total assigned documents across 20 years. Unclustered publications are excluded here.",
+            "Total assigned documents across 20 years. Unmatched publications are excluded here.",
         ),
         "04_slopes": (
             "Annual change in publication share",
@@ -131,7 +132,7 @@ for kind in ["03_size", "04_slopes", "05_periods"]:
             "Each row sums to 100% before rounding. Darker cells indicate a larger share of that topic’s publications.",
         ),
     }[kind]
-    fig, ax = new(title, sub, 11, 2.3 + 0.235 * len(r))
+    fig, ax = new(title, sub, 13.5, 2.3 + 0.235 * len(r))
     if kind == "03_size":
         bars = ax.barh(y, a.n, color=colors[order])
         ax.bar_label(bars, padding=3, size=8)
@@ -181,15 +182,15 @@ ticks(ax)
 ax.legend(loc="center left", bbox_to_anchor=(1, 0.5), frameon=False, reverse=True)
 save(fig, "06_domains")
 fig, ax = new(
-    "Unclustered publications",
-    "Annual share of all eligible JPO publications assigned HDBSCAN label −1",
+    "Unmatched publications",
+    "Annual share without a clinical group, including nine additional unmatched records",
 )
 noise = s.get(-1, pd.Series(0, index=years))
 ax.plot(years, noise, "o-", color="#196A77")
 ax.plot(years, np.polyval(np.polyfit(years, noise, 1), years), "--", color="#BA5540")
 ax.set_ylim(bottom=0)
 ticks(ax)
-ax.set_ylabel("Unclustered (%)")
+ax.set_ylabel("Unmatched (%)")
 save(fig, "S1_noise")
 fig, ax = new(
     "Agreement between trend models",
@@ -213,13 +214,13 @@ distance = np.clip(1 - similarity, 0, 1)
 fig, ax = new(
     "Topic hierarchy",
     "Average linkage on cosine distance between topic term profiles",
-    11,
+    13.5,
     2 + 0.24 * len(r),
 )
 dendrogram(
     linkage(squareform(distance, checks=False), method="average"),
     orientation="right",
-    labels=[labels[i] for i in range(len(r))],
+    labels=[labels[i] for i in r.index],
     leaf_font_size=9,
     ax=ax,
     color_threshold=0,
@@ -237,7 +238,7 @@ fig, ax = new(
 )
 ax.scatter(*xy.T, s=r.n * 4, c=colors, alpha=0.55)
 for i, (x, y) in enumerate(xy):
-    ax.text(x, y, str(i), ha="center", va="center", size=8)
+    ax.text(x, y, str(r.index[i]), ha="center", va="center", size=8)
 ax.axis("off")
 legend(ax)
 save(fig, "S5_map")
@@ -250,7 +251,7 @@ fig.text(0.04, 0.948, "Class-based TF–IDF weights, displayed within each topic
 for ax, i in zip(axs.flat, top):
     z = terms[terms.topic == i].head(6).iloc[::-1]
     ax.barh(z.term, z.weight, color=colors[i])
-    ax.set_title(labels[i], loc="left", size=8.4 if i==3 else 10, weight="bold")
+    ax.set_title(textwrap.fill(labels[i],52), loc="left", size=8.6, weight="bold")
 save(fig, "S6_terms")
 book = fitz.open()
 for path in sorted(R.glob("*.pdf")):

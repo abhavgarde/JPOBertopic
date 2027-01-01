@@ -4,8 +4,10 @@ from collect import R,P
 from model import make
 from sklearn.metrics import silhouette_score
 from sklearn.metrics.pairwise import cosine_similarity
-for f in ['assignments','keywords','representatives','terms','trends','counts','shares','window_check']:
- shutil.copyfile(R/f'{f}.csv',R/f'raw_{f}.csv')
+import sys
+if "--from-raw" not in sys.argv:
+ for f in ['assignments','keywords','representatives','terms','trends','counts','shares','window_check']:
+  shutil.copyfile(R/f'{f}.csv',R/f'raw_{f}.csv')
 a=pd.read_csv(R/'raw_assignments.csv')
 old=pd.read_csv('data/original_assignments.csv').set_index('pmid').topic.reindex(a.pmid).reset_index(drop=True)
 assert old.notna().all()
@@ -19,9 +21,15 @@ pair=match(a.topic)
 assert pair==[0,9],pair
 a['raw_topic']=a.topic
 a.topic=a.topic.replace({9:0})-(a.topic>9).astype(int)
+a['pre_review_topic']=a.topic
+moves=pd.read_csv('data/clinical_moves.csv').set_index('pmid')
+assert moves.index.is_unique and a.pmid.is_unique
+assert a.set_index('pmid').loc[moves.index,'topic'].equals(moves.from_topic)
+assert moves.to_topic.between(-1,38).all() and (moves.from_topic!=moves.to_topic).all()
+a.topic=a.pmid.map(moves.to_topic).fillna(a.topic).astype(int)
 a.rename(columns={'membership':'raw_membership'},inplace=True)
 a.to_csv(R/'assignments.csv',index=False)
-cross=a[['pmid','year','raw_topic','topic']].assign(original_topic=old)
+cross=a[['pmid','year','raw_topic','pre_review_topic','topic']].assign(original_topic=old)
 cross.to_csv(R/'topic_crosswalk.csv',index=False)
 d=pd.read_json(P/'corpus.jsonl',lines=True)
 assert d.pmid.equals(a.pmid)
@@ -45,6 +53,6 @@ keep=a.topic>=0
 sil=silhouette_score(np.load(P/'projection.npy')[keep],a.topic[keep])
 print(len(names),sil)
 (R/'reported_metrics.json').write_text(json.dumps({'silhouette_5d':float(sil),'clusters_merged':pair}))
-w=pd.read_csv(R/'window_check.csv')
+w=pd.read_csv(R/'raw_window_check.csv')
 w['topic']=a.topic
 w.to_csv(R/'window_check.csv',index=False)

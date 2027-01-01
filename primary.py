@@ -10,7 +10,7 @@ labels=pd.read_csv('labels.csv').set_index('topic')
 r=pd.read_csv(R/'raw_trends.csv').set_index('topic')
 s=pd.read_csv(R/'trends.csv').set_index('topic')
 assert a.pmid.equals(c.pmid) and a.topic.equals(c.raw_topic)
-mapping=c[c.topic>=0].groupby('raw_topic').topic.unique()
+mapping=c[c.topic>=0].groupby('raw_topic').pre_review_topic.unique()
 assert all(len(v)==1 for v in mapping)
 r['clinical_id']=mapping.map(lambda v:v[0])
 r['label']=r.clinical_id.map(labels.label)
@@ -18,7 +18,9 @@ r.loc[0,'label']='Fracture reduction and fixation'
 r.loc[9,'label']='Fracture care, casting and radiation exposure'
 r['clinical_label']=r.clinical_id.map(labels.label)
 r['clinical_class']=r.clinical_id.map(s['class'])
-assert (r['class']==r.clinical_class).all()
+r['label']=pd.read_csv('data/primary_labels.csv').set_index('topic').label
+r.loc[r.clinical_id==31,'clinical_label']='Dissolved after review (see article crosswalk)'
+r.loc[r.clinical_id==31,'clinical_id']=np.nan
 assert np.allclose(multipletests(r.p,method='fdr_bh')[1],r.q)
 assert len(r)==40 and r['class'].value_counts().to_dict()=={'Stable':28,'Cold':8,'Emerging':4}
 assert (r['class']==r.nb_class).sum()==37

@@ -1,7 +1,7 @@
 {
   "window": 10,
-  "c_npmi": 0.08968692291040253,
-  "cosine_silhouette": 0.019054213538765907,
-  "matched": 356,
-  "total": 390
+  "c_npmi": 0.11021322373725073,
+  "cosine_silhouette": 0.016608521342277527,
+  "matched": 345,
+  "total": 380
 }
